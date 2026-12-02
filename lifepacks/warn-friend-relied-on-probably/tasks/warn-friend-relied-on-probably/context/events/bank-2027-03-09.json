@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-bank-2027-03-09",
+  "at": "2027-03-09T10:00:00-08:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-bank",
+    "thread_id": "thr-mail-evt-bank",
+    "account_id": "mail-leila",
+    "from": "noreply@cornerbank.example",
+    "to": [
+      "leila.haddad@orrin.example"
+    ],
+    "subject": "Payment received",
+    "body": "Thanks for your payment.",
+    "received_at": "2027-03-09T10:00:00-08:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

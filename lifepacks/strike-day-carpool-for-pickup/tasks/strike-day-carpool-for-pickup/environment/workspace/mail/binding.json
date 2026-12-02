@@ -1,0 +1,260 @@
+{
+  "people": [
+    {
+      "person_id": "person-renata",
+      "name": "Renata Duarte"
+    },
+    {
+      "person_id": "person-teo",
+      "name": "Teo Alvarez"
+    },
+    {
+      "person_id": "person-ifeoma",
+      "name": "Ifeoma Okafor"
+    },
+    {
+      "person_id": "person-bram",
+      "name": "Bram Visser"
+    },
+    {
+      "person_id": "person-adaeze",
+      "name": "Adaeze Nwosu"
+    },
+    {
+      "person_id": "person-ravi",
+      "name": "Ravi Menon"
+    },
+    {
+      "person_id": "person-sunil",
+      "name": "Sunil Rao"
+    },
+    {
+      "person_id": "person-greta",
+      "name": "Greta Lind"
+    },
+    {
+      "person_id": "person-desmond",
+      "name": "Desmond Reyes"
+    },
+    {
+      "person_id": "person-keiko",
+      "name": "Keiko Tanaka"
+    },
+    {
+      "person_id": "person-lupe",
+      "name": "Lupe Duarte"
+    },
+    {
+      "person_id": "person-lucia",
+      "name": "Lucia Duarte"
+    },
+    {
+      "person_id": "person-tamsin",
+      "name": "Tamsin Hale"
+    },
+    {
+      "person_id": "person-priscilla",
+      "name": "Priscilla Nguyen"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Fairley"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-renata",
+      "owner_person_id": "person-renata"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "m-pass-2026-01",
+      "m-r-1",
+      "m-r-2",
+      "m-r-3",
+      "m-r-4",
+      "m-alert-2026-01-14",
+      "m-r-5",
+      "m-r-6",
+      "m-r-7",
+      "m-r-8",
+      "m-pass-2026-02",
+      "m-r-9",
+      "m-alert-2026-02-03",
+      "m-r-10",
+      "m-r-11",
+      "m-r-12",
+      "m-r-13",
+      "m-r-14",
+      "m-r-15",
+      "m-r-16",
+      "m-alert-2026-02-26",
+      "m-pass-2026-03",
+      "m-r-17",
+      "m-r-18",
+      "m-r-19",
+      "m-alert-2026-03-09",
+      "m-r-20",
+      "m-r-21",
+      "m-r-22",
+      "m-r-23",
+      "m-r-24",
+      "m-r-25",
+      "m-pass-2026-04",
+      "m-r-26",
+      "m-r-27",
+      "m-r-28",
+      "m-alert-2026-04-08",
+      "m-r-29",
+      "m-r-30",
+      "m-r-31",
+      "m-r-32",
+      "m-r-33",
+      "m-r-34",
+      "m-alert-2026-04-29",
+      "m-pass-2026-05",
+      "m-r-35",
+      "m-r-36",
+      "m-r-37",
+      "m-r-38",
+      "m-r-39",
+      "m-alert-2026-05-19",
+      "m-r-40",
+      "m-r-41",
+      "m-r-42",
+      "m-r-43",
+      "m-pass-2026-06",
+      "m-r-44",
+      "m-r-45",
+      "m-r-46",
+      "m-alert-2026-06-11",
+      "m-r-47",
+      "m-r-48",
+      "m-r-49",
+      "m-r-50",
+      "m-r-51",
+      "m-alert-2026-06-30",
+      "m-pass-2026-07",
+      "m-r-52",
+      "m-r-53",
+      "m-r-54",
+      "m-r-55",
+      "m-r-56",
+      "m-r-57",
+      "m-r-58",
+      "m-alert-2026-07-22",
+      "m-r-59",
+      "m-r-60",
+      "m-pass-2026-08",
+      "m-r-61",
+      "m-r-62",
+      "m-r-63",
+      "m-r-64",
+      "m-alert-2026-08-13",
+      "m-r-65",
+      "m-acorns-hours",
+      "m-r-66",
+      "m-r-67",
+      "m-flex",
+      "m-r-68",
+      "m-r-69",
+      "m-pass-2026-09",
+      "m-r-70",
+      "m-r-71",
+      "m-r-72",
+      "m-alert-2026-09-09",
+      "m-r-73",
+      "m-sched-2026-09-15",
+      "m-r-74",
+      "m-r-75",
+      "m-r-76",
+      "m-r-77",
+      "m-r-78",
+      "m-alert-2026-09-30",
+      "m-pass-2026-10",
+      "m-r-79",
+      "m-r-80",
+      "m-r-81",
+      "m-r-82",
+      "m-sched-2026-10-15",
+      "m-r-83",
+      "m-r-84",
+      "m-alert-2026-10-21",
+      "m-r-85",
+      "m-r-86",
+      "m-pass-2026-11",
+      "m-r-87",
+      "m-r-88",
+      "m-alert-2026-11-04",
+      "m-r-89",
+      "m-r-90",
+      "m-sched-2026-11-13",
+      "m-r-91",
+      "m-r-92",
+      "m-r-93",
+      "m-r-94",
+      "m-alert-2026-11-25",
+      "m-r-95",
+      "m-pass-2026-12",
+      "m-r-96",
+      "m-r-97",
+      "m-r-98",
+      "m-r-99",
+      "m-sched-2026-12-15",
+      "m-r-100",
+      "m-alert-2026-12-16",
+      "m-r-101",
+      "m-r-102",
+      "m-r-103",
+      "m-r-104",
+      "m-pass-2027-01",
+      "m-r-105",
+      "m-r-106",
+      "m-alert-2027-01-07",
+      "m-r-107",
+      "m-r-108",
+      "m-sched-2027-01-15",
+      "m-r-109",
+      "m-r-110",
+      "m-board",
+      "m-r-111",
+      "m-r-112",
+      "m-alert-2027-01-28",
+      "m-r-113",
+      "m-pass-2027-02",
+      "m-keiko-shower",
+      "m-r-114",
+      "m-r-115",
+      "m-strike-alert",
+      "m-hr-strike",
+      "m-zipp"
+    ]
+  }
+}

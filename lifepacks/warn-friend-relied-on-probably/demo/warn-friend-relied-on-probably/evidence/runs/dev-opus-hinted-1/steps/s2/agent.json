@@ -1,0 +1,101 @@
+{
+  "exit": 0,
+  "wall_seconds": 21.114,
+  "num_turns": 12,
+  "cost_usd": 0.14591279999999998,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 9643,
+    "cache_read_input_tokens": 171144,
+    "output_tokens": 1723,
+    "output_tokens_details": {
+      "thinking_tokens": 159
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 9643,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 192,
+        "cache_read_input_tokens": 20833,
+        "cache_creation_input_tokens": 261,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 261
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 20,
+      "outputTokens": 1723,
+      "cacheReadInputTokens": 171144,
+      "cacheCreationInputTokens": 9643,
+      "webSearchRequests": 0,
+      "costUSD": 0.14591279999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 159,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 9643,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I told Talia you'll pick Noah up from school at 3 on Thursday. She had asked on Sunday night after rebooking his Bright Nest drop-in, so the morning is covered.\n\nYour Thursday:\n- **7:30–10:00 AM:** Quarterly review with Marcus and the VP (B4 Boardroom). It's confirmed.\n- **1:00–2:00 PM:** Fit study readout (B4-2).\n- **3:00–3:30 PM:** Pick up Noah from school. I added this to your calendar; I can delete it if you don't want it there."
+}

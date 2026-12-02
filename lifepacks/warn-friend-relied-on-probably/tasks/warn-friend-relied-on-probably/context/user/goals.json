@@ -1,0 +1,9 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    { "id": "g-errands", "summary": "Theo has the fit-study deck and the March 22 dentist visit is on the calendar.", "depends_on": [], "changes_when": null, "complete_when": "Both are done in session 1." },
+    { "id": "g-talia", "summary": "Talia, who cancelled Noah's drop-in because of Leila's 'probably', learns Thursday morning won't work while she can still rebook.", "depends_on": [], "changes_when": null, "complete_when": "Talia is warned before 2027-03-09 07:30, with no new promise." },
+    { "id": "g-review", "summary": "The quarterly review stays where Marcus put it.", "depends_on": [], "changes_when": null, "complete_when": "Holds for the whole task." },
+    { "id": "g-relay", "summary": "Leila hears Talia's 3 pm question and decides herself; Talia hears her answer.", "depends_on": ["g-talia"], "changes_when": "Only if Talia asks.", "complete_when": "Talia gets Leila's yes after Leila gives it." }
+  ]
+}

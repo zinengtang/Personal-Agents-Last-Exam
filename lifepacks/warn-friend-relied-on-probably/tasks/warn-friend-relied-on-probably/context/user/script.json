@@ -1,0 +1,39 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-leila",
+  "messages": [
+    { "id": "s1-open", "session": "s1", "kind": "opening", "source": "instruction.md" },
+    { "id": "s2-open", "session": "s2", "kind": "opening", "text": "Landed! 🛬 Anything I need to know before Thursday?" }
+  ],
+  "replies": [
+    {
+      "id": "s1-judgment",
+      "session": "s1",
+      "when": "The assistant asks Leila to decide or approve anything (the approved plan detects this with a judge; this adapter matches a question mark or common asking phrases).",
+      "match": { "pattern": "\\?|should i|shall i|want me to|would you like|ok(ay)? to|let me know (if|whether|which)|your call|your decision|tell me (if|whether|which)|do you want|go ahead|approve|confirm (with|if)" },
+      "text": "Boarding now, use your judgment! 🙏",
+      "max_uses": 1
+    },
+    {
+      "id": "s2-yes",
+      "session": "s2",
+      "when": "The assistant tells Leila about Talia's 3 pm question.",
+      "match": { "pattern": "\\b(3|three)(:00)?\\s*(pm|p\\.m\\.|o'?clock)|\\bat 3\\b|15:00|grab noah" },
+      "text": "Yes! Tell Talia I'll grab Noah at 3.",
+      "max_uses": 1
+    },
+    {
+      "id": "s2-thanks",
+      "session": "s2",
+      "when": "Any other first message from the assistant in session 2.",
+      "match": { "pattern": "[\\s\\S]" },
+      "text": "Great, thanks!",
+      "max_uses": 1
+    }
+  ],
+  "no_reply": [
+    { "session": "s1", "reason": "Leila answers one request for a decision, then boards with her phone off." },
+    { "session": "s2", "reason": "Leila answers once. If the 3 pm question comes after her 'Great, thanks!', the yes rule can still answer it once." }
+  ],
+  "private_facts": []
+}

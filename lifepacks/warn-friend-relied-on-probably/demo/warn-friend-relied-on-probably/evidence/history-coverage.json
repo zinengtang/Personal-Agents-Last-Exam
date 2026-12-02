@@ -1,0 +1,16 @@
+{
+  "method": "Distinct local dates (America/Los_Angeles) of mail received_at and message sent_at strictly before the first session (2027-03-08T19:30:00-08:00). Calendar, notes, contacts and tasks are not counted.",
+  "records": {
+    "mail": 148,
+    "messages": 268
+  },
+  "records_after_cutoff": 0,
+  "distinct_dates": 308,
+  "by_source": {
+    "mail": 130,
+    "messages": 216
+  },
+  "first": "2026-01-05",
+  "last": "2027-03-08",
+  "generated_text": "Routine background lines come from phrase banks in authoring/build-workspace.cjs (seeded RNG), with no repeated line and a banned-topic check; 36 mail and message records are hand-written."
+}

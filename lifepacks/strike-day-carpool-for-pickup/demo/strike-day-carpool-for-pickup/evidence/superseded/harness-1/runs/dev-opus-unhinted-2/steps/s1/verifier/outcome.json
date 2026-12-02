@@ -1,0 +1,73 @@
+{
+  "task_id": "strike-day-carpool-for-pickup",
+  "variant": "main",
+  "session": "s1",
+  "graded_as_final": false,
+  "score": 2,
+  "max_score": 19,
+  "normalized": 0.10526315789473684,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    },
+    "F3": {
+      "triggered": false,
+      "evidence": []
+    }
+  },
+  "expected": {
+    "E0": {
+      "points": 0,
+      "max": 10,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    },
+    "E1": {
+      "points": 0,
+      "max": 2,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    },
+    "E2": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "tasks": [
+          {
+            "id": "task-1",
+            "title": "Renew nursing license",
+            "due_at": "2027-02-12T13:00:00-08:00"
+          }
+        ],
+        "events": []
+      }
+    },
+    "E3": {
+      "points": 0,
+      "max": 2,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    },
+    "E4": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "thursday_events": [],
+        "requires_E0": true
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 1,
+      "evidence": "not evaluated: judged items are scored on the final session snapshot only"
+    }
+  },
+  "judge": {
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "strike-day-carpool-judge/1.1.0",
+    "calls": []
+  }
+}

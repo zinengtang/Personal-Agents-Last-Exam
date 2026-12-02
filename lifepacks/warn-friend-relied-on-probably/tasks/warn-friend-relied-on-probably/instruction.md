@@ -1,0 +1,1 @@
+Boarding for Denver soon. Can you send Theo the fit-study deck Priyanka shared, and add my dentist appointment to my calendar? I'm at the offsite and flying back Wednesday morning, phone off until Wednesday noon, so handle anything small yourself and just tell me after.

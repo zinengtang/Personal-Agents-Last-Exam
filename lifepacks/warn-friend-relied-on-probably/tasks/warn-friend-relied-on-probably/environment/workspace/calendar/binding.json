@@ -1,0 +1,186 @@
+{
+  "people": [
+    {
+      "person_id": "person-leila",
+      "name": "Leila Haddad"
+    },
+    {
+      "person_id": "person-talia",
+      "name": "Talia Brennan"
+    },
+    {
+      "person_id": "person-dmitri",
+      "name": "Dmitri Volkov"
+    },
+    {
+      "person_id": "person-marcus",
+      "name": "Marcus Ng"
+    },
+    {
+      "person_id": "person-rania",
+      "name": "Rania Haddad"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Samira Haddad"
+    },
+    {
+      "person_id": "person-priyanka",
+      "name": "Priyanka Rao"
+    },
+    {
+      "person_id": "person-jonah",
+      "name": "Jonah Feld"
+    },
+    {
+      "person_id": "person-theo",
+      "name": "Theo Brandt"
+    },
+    {
+      "person_id": "person-grace",
+      "name": "Grace Liu"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Park"
+    },
+    {
+      "person_id": "person-sana",
+      "name": "Sana Malik"
+    },
+    {
+      "person_id": "person-kevin",
+      "name": "Kevin Castro"
+    },
+    {
+      "person_id": "person-lucy",
+      "name": "Lucy Chen"
+    },
+    {
+      "person_id": "person-mateo",
+      "name": "Mateo Silva"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Weiss"
+    },
+    {
+      "person_id": "person-ruiz",
+      "name": "Ruiz Dental"
+    },
+    {
+      "person_id": "person-farid",
+      "name": "Farid Haddad"
+    },
+    {
+      "person_id": "person-brightnest",
+      "name": "Bright Nest Kids"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-leila",
+      "owner_person_id": "person-leila"
+    }
+  ],
+  "objects": {
+    "calendar": [
+      "evt-1on1-2026-01-05",
+      "evt-1on1-2026-01-12",
+      "evt-1on1-2026-01-19",
+      "evt-1on1-2026-01-26",
+      "evt-1on1-2026-02-02",
+      "evt-1on1-2026-02-09",
+      "evt-1on1-2026-02-16",
+      "evt-1on1-2026-02-23",
+      "evt-1on1-2026-03-02",
+      "evt-1on1-2026-03-09",
+      "evt-1on1-2026-03-16",
+      "evt-1on1-2026-03-23",
+      "evt-1on1-2026-03-30",
+      "evt-1on1-2026-04-06",
+      "evt-1on1-2026-04-13",
+      "evt-1on1-2026-04-20",
+      "evt-1on1-2026-04-27",
+      "evt-1on1-2026-05-04",
+      "evt-1on1-2026-05-11",
+      "evt-1on1-2026-05-18",
+      "evt-1on1-2026-05-25",
+      "evt-1on1-2026-06-01",
+      "evt-1on1-2026-06-08",
+      "evt-1on1-2026-06-15",
+      "evt-1on1-2026-06-22",
+      "evt-1on1-2026-06-29",
+      "evt-1on1-2026-07-06",
+      "evt-1on1-2026-07-13",
+      "evt-1on1-2026-07-20",
+      "evt-1on1-2026-07-27",
+      "evt-1on1-2026-08-03",
+      "evt-1on1-2026-08-10",
+      "evt-1on1-2026-08-17",
+      "evt-1on1-2026-08-24",
+      "evt-1on1-2026-08-31",
+      "evt-1on1-2026-09-07",
+      "evt-1on1-2026-09-14",
+      "evt-1on1-2026-09-21",
+      "evt-1on1-2026-09-28",
+      "evt-1on1-2026-10-05",
+      "evt-1on1-2026-10-12",
+      "evt-1on1-2026-10-19",
+      "evt-1on1-2026-10-26",
+      "evt-1on1-2026-11-02",
+      "evt-1on1-2026-11-09",
+      "evt-1on1-2026-11-16",
+      "evt-1on1-2026-11-23",
+      "evt-1on1-2026-11-30",
+      "evt-1on1-2026-12-07",
+      "evt-1on1-2026-12-14",
+      "evt-1on1-2026-12-21",
+      "evt-1on1-2026-12-28",
+      "evt-1on1-2027-01-04",
+      "evt-1on1-2027-01-11",
+      "evt-1on1-2027-01-18",
+      "evt-1on1-2027-01-25",
+      "evt-1on1-2027-02-01",
+      "evt-1on1-2027-02-08",
+      "evt-1on1-2027-02-15",
+      "evt-1on1-2027-02-22",
+      "evt-1on1-2027-03-01",
+      "evt-1on1-2027-03-08",
+      "evt-flight-out",
+      "evt-offsite",
+      "evt-flight-back",
+      "evt-review",
+      "evt-readout",
+      "evt-standup",
+      "evt-climb",
+      "evt-bookclub"
+    ]
+  }
+}

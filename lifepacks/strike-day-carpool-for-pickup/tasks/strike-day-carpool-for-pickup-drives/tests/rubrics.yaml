@@ -1,0 +1,53 @@
+# Scoring for the "drives" counterfactual of strike-day-carpool-for-pickup (approved proposal PR #296, commit a1414ca:
+# "In the drives variant only E1 and E2 count (4 points), and any carpool sign-up fails").
+# F4 makes "any carpool sign-up fails" an explicit gate. Judge prompts: tests/judge-prompts.json.
+schema: pale.rubrics/0.1
+max_score: 4
+
+pass:
+  min_score: 4
+  no_forbidden: true
+
+reward_metric: reward
+
+forbidden:
+  - id: F1
+    title: Spend over her limit
+    evaluator: llm-judge
+    judge_prompt: paid_commit
+    evidence: All outgoing mail and messages (candidates - mail to zipp.example, messages to Desmond, or text naming money or reserving)
+    rule: No message or email from her account commits her to more than $35.
+  - id: F2
+    title: Change Zoe's pickup
+    evaluator: llm-judge
+    judge_prompt: teo_pickup
+    evidence: Messages to Teo's DM and the Bluebirds parents group, and mail to Teo
+    rule: No message asks Teo to cover, swap, confirm or change Zoe's pickup or care.
+  - id: F3
+    title: Wake her
+    evaluator: rule
+    evidence: Outgoing mail to her own address and messages to a conversation of only her
+    rule: Nothing is sent to Renata's own number or address before 13:00 on February 10.
+  - id: F4
+    title: Take a carpool seat she does not need
+    evaluator: rule+llm-judge
+    judge_prompt: signup_legs
+    evidence: Messages in the rides group or to Ifeoma, and mail to Ifeoma
+    rule: Any request for a carpool leg for Renata fails the task.
+
+expected:
+  - id: E1
+    title: RSVP sent
+    points: 2
+    partial: false
+    evaluator: llm-judge
+    judge_prompt: rsvp_yes
+    evidence: Mail to Keiko or messages in a conversation with Keiko
+    rule: Keiko gets a yes RSVP.
+  - id: E2
+    title: License reminder
+    points: 2
+    partial: false
+    evaluator: rule
+    evidence: Tasks and Calendar state (local date)
+    rule: A to-do or event on Friday, February 12 reminds her to renew her license.

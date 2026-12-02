@@ -1,0 +1,2407 @@
+{
+  "account_id": "mail-renata",
+  "owner_person_id": "person-renata",
+  "address": "renata.duarte@mailbox.example",
+  "messages": [
+    {
+      "id": "m-pass-2026-01",
+      "thread_id": "thr-m-pass-2026-01",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), January 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-01-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-1",
+      "thread_id": "thr-m-r-1",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40718 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-01-04T15:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-2",
+      "thread_id": "thr-m-r-2",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a thermos has shipped and should arrive in 4 days.",
+      "received_at": "2026-01-07T14:52:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-3",
+      "thread_id": "thr-m-r-3",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are baking banana bread this week. Spare clothes are always welcome.",
+      "received_at": "2026-01-11T10:29:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-4",
+      "thread_id": "thr-m-r-4",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Fresh picks for you",
+      "body": "Chicken thighs are $1.99/lb through Sunday.",
+      "received_at": "2026-01-14T15:11:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-01-14",
+      "thread_id": "thr-m-alert-2026-01-14",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, January 16",
+      "body": "Single tracking between 16th Street and Broadway on Friday, January 16 from 9:00 PM to close. Expect trains every 30 minutes.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-01-14T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-5",
+      "thread_id": "thr-m-r-5",
+      "account_id": "mail-renata",
+      "from": "Sequoia Credit Union <alerts@sequoiacu.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your statement is ready",
+      "body": "Your checking statement is ready to view. Log in to see it.",
+      "received_at": "2026-01-18T12:04:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-6",
+      "thread_id": "thr-m-r-6",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Avocados are 2 for $5 through Sunday.",
+      "received_at": "2026-01-21T09:31:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-7",
+      "thread_id": "thr-m-r-7",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a thermos has shipped and should arrive in 2 days.",
+      "received_at": "2026-01-25T19:48:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-8",
+      "thread_id": "thr-m-r-8",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are learning about seeds this week. Spare clothes are always welcome.",
+      "received_at": "2026-01-28T07:45:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-02",
+      "thread_id": "thr-m-pass-2026-02",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), February 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-02-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-9",
+      "thread_id": "thr-m-r-9",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Lessons in Chemistry\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-02-01T07:15:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-02-03",
+      "thread_id": "thr-m-alert-2026-02-03",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Thursday, February 5",
+      "body": "The 65th Street station elevator is out of service on Thursday, February 5. Use the 59th Street station for step-free access.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-02-03T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-10",
+      "thread_id": "thr-m-r-10",
+      "account_id": "mail-renata",
+      "from": "Sequoia Credit Union <alerts@sequoiacu.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your statement is ready",
+      "body": "Your checking statement is ready to view. Log in to see it.",
+      "received_at": "2026-02-04T17:14:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-11",
+      "thread_id": "thr-m-r-11",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "From the CNO",
+      "body": "The cafeteria has new night hours.",
+      "received_at": "2026-02-08T15:48:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-12",
+      "thread_id": "thr-m-r-12",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $63.36 is due in 21 days.",
+      "received_at": "2026-02-11T12:32:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-13",
+      "thread_id": "thr-m-r-13",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $62.96 is due in 21 days.",
+      "received_at": "2026-02-15T14:28:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-14",
+      "thread_id": "thr-m-r-14",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $118.89 is due in 21 days.",
+      "received_at": "2026-02-18T08:55:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-15",
+      "thread_id": "thr-m-r-15",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"The Night Watchman\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-02-22T11:27:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-16",
+      "thread_id": "thr-m-r-16",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are baking banana bread this week. Please send a labeled water bottle.",
+      "received_at": "2026-02-25T10:25:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-02-26",
+      "thread_id": "thr-m-alert-2026-02-26",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Saturday, February 28",
+      "body": "Bus Route 51 is detoured around the J Street repaving on Saturday, February 28, 7:00 AM to 3:00 PM. Temporary stops are posted.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-02-26T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-03",
+      "thread_id": "thr-m-pass-2026-03",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), March 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-03-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-17",
+      "thread_id": "thr-m-r-17",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "The wellness room on 4 West reopens Monday.",
+      "received_at": "2026-03-01T15:26:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-18",
+      "thread_id": "thr-m-r-18",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are building a cardboard city this week. Picture day is coming soon.",
+      "received_at": "2026-03-04T11:38:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-19",
+      "thread_id": "thr-m-r-19",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "Nominate a colleague for the DAISY award.",
+      "received_at": "2026-03-08T13:06:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-03-09",
+      "thread_id": "thr-m-alert-2026-03-09",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Tuesday, March 10",
+      "body": "Track repairs between 8th & K and Alkali Flat close the Blue Line on Tuesday, March 10 from 6:00 AM to 10:00 AM. Buses replace trains with 20 to 30 minutes added travel time.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-03-09T15:20:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-20",
+      "thread_id": "thr-m-r-20",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are painting with leaves this week. Picture day is coming soon.",
+      "received_at": "2026-03-11T14:57:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-21",
+      "thread_id": "thr-m-r-21",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Oranges are $1.99/lb through Sunday.",
+      "received_at": "2026-03-15T19:29:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-22",
+      "thread_id": "thr-m-r-22",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Greek yogurt are buy one get one through Sunday.",
+      "received_at": "2026-03-18T16:56:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-23",
+      "thread_id": "thr-m-r-23",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Harvest Market",
+      "body": "Chicken thighs are 2 for $5 through Sunday.",
+      "received_at": "2026-03-22T07:52:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-24",
+      "thread_id": "thr-m-r-24",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a kids' raincoat has shipped and should arrive in 5 days.",
+      "received_at": "2026-03-25T08:09:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-25",
+      "thread_id": "thr-m-r-25",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are building a cardboard city this week. Picture day is coming soon.",
+      "received_at": "2026-03-29T15:26:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-04",
+      "thread_id": "thr-m-pass-2026-04",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), April 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-04-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-26",
+      "thread_id": "thr-m-r-26",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "From the CNO",
+      "body": "The cafeteria has new night hours.",
+      "received_at": "2026-04-01T11:11:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-27",
+      "thread_id": "thr-m-r-27",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"The Very Quiet Cricket\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-04-05T09:39:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-28",
+      "thread_id": "thr-m-r-28",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Greek yogurt are buy one get one through Sunday.",
+      "received_at": "2026-04-08T13:18:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-04-08",
+      "thread_id": "thr-m-alert-2026-04-08",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, April 10",
+      "body": "Gold Line trains run every 20 minutes on Friday, April 10 after 8:00 PM while crews replace overhead wire near Starfire.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-04-08T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-29",
+      "thread_id": "thr-m-r-29",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Bluey: The Beach\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-04-12T14:35:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-30",
+      "thread_id": "thr-m-r-30",
+      "account_id": "mail-renata",
+      "from": "Sequoia Credit Union <alerts@sequoiacu.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your statement is ready",
+      "body": "Your savings statement is ready to view. Log in to see it.",
+      "received_at": "2026-04-15T17:15:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-31",
+      "thread_id": "thr-m-r-31",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are learning about seeds this week. Thank you for the art supplies!",
+      "received_at": "2026-04-19T09:27:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-32",
+      "thread_id": "thr-m-r-32",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $101.42 is due in 21 days.",
+      "received_at": "2026-04-22T17:36:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-33",
+      "thread_id": "thr-m-r-33",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with vitamin D has shipped and should arrive in 2 days.",
+      "received_at": "2026-04-26T14:47:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-34",
+      "thread_id": "thr-m-r-34",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40840 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-04-29T09:12:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-04-29",
+      "thread_id": "thr-m-alert-2026-04-29",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, May 1",
+      "body": "Expect crowding on Blue Line trains on Friday, May 1 after the Golden 1 Center event. Extra trains run until midnight.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-04-29T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-05",
+      "thread_id": "thr-m-pass-2026-05",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), May 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-05-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-35",
+      "thread_id": "thr-m-r-35",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with blackout curtains has shipped and should arrive in 3 days.",
+      "received_at": "2026-05-03T15:19:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-36",
+      "thread_id": "thr-m-r-36",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40579 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-05-06T17:44:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-37",
+      "thread_id": "thr-m-r-37",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $73.38 is due in 21 days.",
+      "received_at": "2026-05-10T12:04:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-38",
+      "thread_id": "thr-m-r-38",
+      "account_id": "mail-renata",
+      "from": "Sequoia Credit Union <alerts@sequoiacu.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your statement is ready",
+      "body": "Your savings statement is ready to view. Log in to see it.",
+      "received_at": "2026-05-13T10:29:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-39",
+      "thread_id": "thr-m-r-39",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $109.02 is due in 21 days.",
+      "received_at": "2026-05-17T19:53:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-05-19",
+      "thread_id": "thr-m-alert-2026-05-19",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Thursday, May 21",
+      "body": "A signal problem near Archives Plaza may delay trains on Thursday, May 21 by 10 to 15 minutes during the morning peak.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-05-19T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-40",
+      "thread_id": "thr-m-r-40",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40346 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-05-20T17:02:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-41",
+      "thread_id": "thr-m-r-41",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with hand cream has shipped and should arrive in 3 days.",
+      "received_at": "2026-05-24T17:39:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-42",
+      "thread_id": "thr-m-r-42",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40660 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-05-27T16:35:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-43",
+      "thread_id": "thr-m-r-43",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Lessons in Chemistry\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-05-31T19:52:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-06",
+      "thread_id": "thr-m-pass-2026-06",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), June 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-06-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-44",
+      "thread_id": "thr-m-r-44",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Little Acorns notes",
+      "body": "The Bluebirds are building a cardboard city this week. Please send a labeled water bottle.",
+      "received_at": "2026-06-03T18:00:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-45",
+      "thread_id": "thr-m-r-45",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with hand cream has shipped and should arrive in 4 days.",
+      "received_at": "2026-06-07T07:10:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-46",
+      "thread_id": "thr-m-r-46",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $114.77 is due in 21 days.",
+      "received_at": "2026-06-10T13:47:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-06-11",
+      "thread_id": "thr-m-alert-2026-06-11",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Saturday, June 13",
+      "body": "Ticket machines at Cathedral Square accept cards only on Saturday, June 13 while the cash units are serviced.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-06-11T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-47",
+      "thread_id": "thr-m-r-47",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Little Acorns notes",
+      "body": "The Bluebirds are building a cardboard city this week. Picture day is coming soon.",
+      "received_at": "2026-06-14T07:02:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-48",
+      "thread_id": "thr-m-r-48",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are building a cardboard city this week. Spare clothes are always welcome.",
+      "received_at": "2026-06-17T09:14:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-49",
+      "thread_id": "thr-m-r-49",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Fresh picks for you",
+      "body": "Chicken thighs are buy one get one through Sunday.",
+      "received_at": "2026-06-21T09:42:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-50",
+      "thread_id": "thr-m-r-50",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"The Night Watchman\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-06-24T16:49:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-51",
+      "thread_id": "thr-m-r-51",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with rain boots for Zoe has shipped and should arrive in 4 days.",
+      "received_at": "2026-06-28T09:47:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-06-30",
+      "thread_id": "thr-m-alert-2026-06-30",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Thursday, July 2",
+      "body": "Route 30 buses start their weekend schedule early on Thursday, July 2 for the holiday. Check times before you travel.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-06-30T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-07",
+      "thread_id": "thr-m-pass-2026-07",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), July 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-07-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-52",
+      "thread_id": "thr-m-r-52",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Pete the Cat Goes Camping\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-07-01T18:52:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-53",
+      "thread_id": "thr-m-r-53",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Pete the Cat Goes Camping\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-07-05T19:35:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-54",
+      "thread_id": "thr-m-r-54",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a thermos has shipped and should arrive in 5 days.",
+      "received_at": "2026-07-08T07:41:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-55",
+      "thread_id": "thr-m-r-55",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40674 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-07-12T16:03:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-56",
+      "thread_id": "thr-m-r-56",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are painting with leaves this week. Please send a labeled water bottle.",
+      "received_at": "2026-07-15T15:05:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-57",
+      "thread_id": "thr-m-r-57",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Fresh picks for you",
+      "body": "Avocados are 30% off through Sunday.",
+      "received_at": "2026-07-19T10:31:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-58",
+      "thread_id": "thr-m-r-58",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Bluey: The Beach\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-07-22T11:16:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-07-22",
+      "thread_id": "thr-m-alert-2026-07-22",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, July 24",
+      "body": "Weekend track work on Friday, July 24: buses replace trains between University/65th and Watt/Manlove from 6:00 AM to 4:00 PM.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-07-22T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-59",
+      "thread_id": "thr-m-r-59",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Chicken thighs are $1.99/lb through Sunday.",
+      "received_at": "2026-07-26T07:36:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-60",
+      "thread_id": "thr-m-r-60",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"The Very Quiet Cricket\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-07-29T12:42:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-08",
+      "thread_id": "thr-m-pass-2026-08",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), August 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-08-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-61",
+      "thread_id": "thr-m-r-61",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40560 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-08-02T16:16:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-62",
+      "thread_id": "thr-m-r-62",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are reading about the moon this week. Picture day is coming soon.",
+      "received_at": "2026-08-05T10:46:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-63",
+      "thread_id": "thr-m-r-63",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Tomorrow, and Tomorrow, and Tomorrow\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-08-09T18:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-64",
+      "thread_id": "thr-m-r-64",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Staff news",
+      "body": "Nominate a colleague for the DAISY award.",
+      "received_at": "2026-08-12T09:09:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-08-13",
+      "thread_id": "thr-m-alert-2026-08-13",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Saturday, August 15",
+      "body": "Free rides on all Riverline trains and buses on Saturday, August 15 for Clean Air Day.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-08-13T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-65",
+      "thread_id": "thr-m-r-65",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Chicken thighs are buy one get one through Sunday.",
+      "received_at": "2026-08-16T07:37:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-acorns-hours",
+      "thread_id": "thr-acorns",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "New hours from September 1",
+      "body": "Hello Little Acorns families,\n\nStarting Sept 1 our hours are 7:00–17:30. A late pickup fee of $1 per minute applies after 17:30.\n\nThank you for helping our teachers get home on time.\n\nLittle Acorns Daycare",
+      "received_at": "2026-08-18T10:05:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-66",
+      "thread_id": "thr-m-r-66",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $87.17 is due in 21 days.",
+      "received_at": "2026-08-19T13:16:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-67",
+      "thread_id": "thr-m-r-67",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Little Acorns notes",
+      "body": "The Bluebirds are building a cardboard city this week. Spare clothes are always welcome.",
+      "received_at": "2026-08-23T08:33:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-flex",
+      "thread_id": "thr-flex",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Flex schedule approved",
+      "body": "Hi Renata,\n\nYour flex request is approved. Starting September 1, on Tuesday and Thursday day shifts you are released at 15:30 instead of 19:30. The posted schedule still shows the full 07:00–19:30 shift, so please remind the charge nurse at the start of each shift.\n\nThe arrangement runs until you cancel it or your unit changes.\n\nICU Scheduling, Halvorsen Medical Center",
+      "received_at": "2026-08-25T13:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-68",
+      "thread_id": "thr-m-r-68",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Avocados are 30% off through Sunday.",
+      "received_at": "2026-08-26T11:17:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-69",
+      "thread_id": "thr-m-r-69",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with rain boots for Zoe has shipped and should arrive in 2 days.",
+      "received_at": "2026-08-30T17:50:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-09",
+      "thread_id": "thr-m-pass-2026-09",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), September 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-09-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-70",
+      "thread_id": "thr-m-r-70",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with rain boots for Zoe has shipped and should arrive in 2 days.",
+      "received_at": "2026-09-02T15:01:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-71",
+      "thread_id": "thr-m-r-71",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with vitamin D has shipped and should arrive in 4 days.",
+      "received_at": "2026-09-06T18:25:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-72",
+      "thread_id": "thr-m-r-72",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40149 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-09-09T14:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-09-09",
+      "thread_id": "thr-m-alert-2026-09-09",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, September 11",
+      "body": "Single tracking between 16th Street and Broadway on Friday, September 11 from 9:00 PM to close. Expect trains every 30 minutes.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-09-09T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-73",
+      "thread_id": "thr-m-r-73",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with blackout curtains has shipped and should arrive in 3 days.",
+      "received_at": "2026-09-13T13:53:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sched-2026-09-15",
+      "thread_id": "thr-m-sched-2026-09-15",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "ICU schedule posted: October rotation",
+      "body": "The October ICU rotation is posted on the staff portal and synced to your calendar. Swaps go through your charge nurse by the 20th.\n\nICU Scheduling",
+      "received_at": "2026-09-15T09:00:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-74",
+      "thread_id": "thr-m-r-74",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with vitamin D has shipped and should arrive in 2 days.",
+      "received_at": "2026-09-16T12:24:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-75",
+      "thread_id": "thr-m-r-75",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "Badge readers on the north doors are being replaced.",
+      "received_at": "2026-09-20T07:27:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-76",
+      "thread_id": "thr-m-r-76",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Fresh picks for you",
+      "body": "Greek yogurt are 2 for $5 through Sunday.",
+      "received_at": "2026-09-23T14:54:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-77",
+      "thread_id": "thr-m-r-77",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $132.85 is due in 21 days.",
+      "received_at": "2026-09-27T12:03:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-78",
+      "thread_id": "thr-m-r-78",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $65.97 is due in 21 days.",
+      "received_at": "2026-09-30T09:01:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-09-30",
+      "thread_id": "thr-m-alert-2026-09-30",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, October 2",
+      "body": "The 65th Street station elevator is out of service on Friday, October 2. Use the 59th Street station for step-free access.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-09-30T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-10",
+      "thread_id": "thr-m-pass-2026-10",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), October 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-10-01T05:30:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-79",
+      "thread_id": "thr-m-r-79",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Little Acorns notes",
+      "body": "The Bluebirds are painting with leaves this week. Spare clothes are always welcome.",
+      "received_at": "2026-10-04T07:55:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-80",
+      "thread_id": "thr-m-r-80",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $99.16 is due in 21 days.",
+      "received_at": "2026-10-07T15:29:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-81",
+      "thread_id": "thr-m-r-81",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $79.61 is due in 21 days.",
+      "received_at": "2026-10-11T16:26:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-82",
+      "thread_id": "thr-m-r-82",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are practicing their letters this week. Spare clothes are always welcome.",
+      "received_at": "2026-10-14T19:43:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sched-2026-10-15",
+      "thread_id": "thr-m-sched-2026-10-15",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "ICU schedule posted: November rotation",
+      "body": "The November ICU rotation is posted on the staff portal and synced to your calendar. Swaps go through your charge nurse by the 20th.\n\nICU Scheduling",
+      "received_at": "2026-10-15T09:00:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-83",
+      "thread_id": "thr-m-r-83",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with rain boots for Zoe has shipped and should arrive in 4 days.",
+      "received_at": "2026-10-18T18:44:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-84",
+      "thread_id": "thr-m-r-84",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40595 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-10-21T12:21:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-10-21",
+      "thread_id": "thr-m-alert-2026-10-21",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, October 23",
+      "body": "Bus Route 51 is detoured around the J Street repaving on Friday, October 23, 7:00 AM to 3:00 PM. Temporary stops are posted.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-10-21T16:40:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-85",
+      "thread_id": "thr-m-r-85",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a phone charger has shipped and should arrive in 3 days.",
+      "received_at": "2026-10-25T18:46:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-86",
+      "thread_id": "thr-m-r-86",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Fresh picks for you",
+      "body": "Greek yogurt are 2 for $5 through Sunday.",
+      "received_at": "2026-10-28T10:14:00-07:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-11",
+      "thread_id": "thr-m-pass-2026-11",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), November 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-11-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-87",
+      "thread_id": "thr-m-r-87",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Little Acorns",
+      "body": "The Bluebirds are baking banana bread this week. Please send a labeled water bottle.",
+      "received_at": "2026-11-01T16:47:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-88",
+      "thread_id": "thr-m-r-88",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are reading about the moon this week. Please send a labeled water bottle.",
+      "received_at": "2026-11-04T07:55:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-11-04",
+      "thread_id": "thr-m-alert-2026-11-04",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, November 6",
+      "body": "Gold Line trains run every 20 minutes on Friday, November 6 after 8:00 PM while crews replace overhead wire near Starfire.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-11-04T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-89",
+      "thread_id": "thr-m-r-89",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with scrubs has shipped and should arrive in 5 days.",
+      "received_at": "2026-11-08T18:08:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-90",
+      "thread_id": "thr-m-r-90",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Berries are 2 for $5 through Sunday.",
+      "received_at": "2026-11-11T09:11:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sched-2026-11-13",
+      "thread_id": "thr-m-sched-2026-11-13",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "ICU schedule posted: December rotation",
+      "body": "The December ICU rotation is posted on the staff portal and synced to your calendar. Swaps go through your charge nurse by the 20th.\n\nICU Scheduling",
+      "received_at": "2026-11-13T09:00:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-91",
+      "thread_id": "thr-m-r-91",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $75.94 is due in 21 days.",
+      "received_at": "2026-11-15T15:12:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-92",
+      "thread_id": "thr-m-r-92",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Little Acorns notes",
+      "body": "The Bluebirds are reading about the moon this week. Please send a labeled water bottle.",
+      "received_at": "2026-11-18T17:44:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-93",
+      "thread_id": "thr-m-r-93",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "The cafeteria has new night hours.",
+      "received_at": "2026-11-22T12:07:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-94",
+      "thread_id": "thr-m-r-94",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Staff news",
+      "body": "Nominate a colleague for the DAISY award.",
+      "received_at": "2026-11-25T08:57:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-11-25",
+      "thread_id": "thr-m-alert-2026-11-25",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, November 27",
+      "body": "Expect crowding on Blue Line trains on Friday, November 27 after the Golden 1 Center event. Extra trains run until midnight.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-11-25T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-95",
+      "thread_id": "thr-m-r-95",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "Badge readers on the north doors are being replaced.",
+      "received_at": "2026-11-29T08:56:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2026-12",
+      "thread_id": "thr-m-pass-2026-12",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), December 2026: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2026-12-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-96",
+      "thread_id": "thr-m-r-96",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with compression socks has shipped and should arrive in 4 days.",
+      "received_at": "2026-12-02T07:12:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-97",
+      "thread_id": "thr-m-r-97",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Sourdough are 30% off through Sunday.",
+      "received_at": "2026-12-06T16:29:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-98",
+      "thread_id": "thr-m-r-98",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Weekend specials",
+      "body": "Berries are buy one get one through Sunday.",
+      "received_at": "2026-12-09T15:37:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-99",
+      "thread_id": "thr-m-r-99",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $98.22 is due in 21 days.",
+      "received_at": "2026-12-13T17:12:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sched-2026-12-15",
+      "thread_id": "thr-m-sched-2026-12-15",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "ICU schedule posted: January rotation",
+      "body": "The January ICU rotation is posted on the staff portal and synced to your calendar. Swaps go through your charge nurse by the 20th.\n\nICU Scheduling",
+      "received_at": "2026-12-15T09:00:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-100",
+      "thread_id": "thr-m-r-100",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40043 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2026-12-16T12:46:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2026-12-16",
+      "thread_id": "thr-m-alert-2026-12-16",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Friday, December 18",
+      "body": "A signal problem near Archives Plaza may delay trains on Friday, December 18 by 10 to 15 minutes during the morning peak.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2026-12-16T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-101",
+      "thread_id": "thr-m-r-101",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with compression socks has shipped and should arrive in 3 days.",
+      "received_at": "2026-12-20T16:49:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-102",
+      "thread_id": "thr-m-r-102",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with scrubs has shipped and should arrive in 3 days.",
+      "received_at": "2026-12-23T15:39:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-103",
+      "thread_id": "thr-m-r-103",
+      "account_id": "mail-renata",
+      "from": "Riverbend Library <holds@riverbendlib.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "A hold is ready for you",
+      "body": "\"Tomorrow, and Tomorrow, and Tomorrow\" is waiting at the Belle Cooledge branch for 7 days.",
+      "received_at": "2026-12-27T18:16:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-104",
+      "thread_id": "thr-m-r-104",
+      "account_id": "mail-renata",
+      "from": "Delta Valley Power <billing@dvpower.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your bill is ready",
+      "body": "Your power bill of $92.27 is due in 21 days.",
+      "received_at": "2026-12-30T16:56:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2027-01",
+      "thread_id": "thr-m-pass-2027-01",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), January 2027: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2027-01-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-105",
+      "thread_id": "thr-m-r-105",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40627 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2027-01-03T12:12:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-106",
+      "thread_id": "thr-m-r-106",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Harvest Market",
+      "body": "Greek yogurt are 2 for $5 through Sunday.",
+      "received_at": "2027-01-06T12:28:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2027-01-07",
+      "thread_id": "thr-m-alert-2027-01-07",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Saturday, January 9",
+      "body": "Ticket machines at Cathedral Square accept cards only on Saturday, January 9 while the cash units are serviced.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2027-01-07T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-107",
+      "thread_id": "thr-m-r-107",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with a white noise machine has shipped and should arrive in 3 days.",
+      "received_at": "2027-01-10T16:20:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-108",
+      "thread_id": "thr-m-r-108",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40018 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2027-01-13T17:07:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-sched-2027-01-15",
+      "thread_id": "thr-m-sched-2027-01-15",
+      "account_id": "mail-renata",
+      "from": "Halvorsen ICU Scheduling <icu-scheduling@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "ICU schedule posted: February rotation",
+      "body": "The February ICU rotation is posted on the staff portal and synced to your calendar. Swaps go through your charge nurse by the 20th.\n\nICU Scheduling",
+      "received_at": "2027-01-15T09:00:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-109",
+      "thread_id": "thr-m-r-109",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40337 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2027-01-17T08:44:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-110",
+      "thread_id": "thr-m-r-110",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are learning about seeds this week. Picture day is coming soon.",
+      "received_at": "2027-01-20T07:25:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-board",
+      "thread_id": "thr-m-board",
+      "account_id": "mail-renata",
+      "from": "Golden State Nursing Board <renewals@nursingboard.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your RN license expires February 28, 2027",
+      "body": "Renata Duarte, RN\n\nYour registered nurse license expires on February 28, 2027. Renew online at nursingboard.example/renew. Renewal takes about 10 minutes and needs your continuing-education certificates.\n\nGolden State Nursing Board",
+      "received_at": "2027-01-20T08:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-111",
+      "thread_id": "thr-m-r-111",
+      "account_id": "mail-renata",
+      "from": "Harvest Market <deals@harvestmarket.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "This week at Harvest Market",
+      "body": "Berries are $1.99/lb through Sunday.",
+      "received_at": "2027-01-24T17:28:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-112",
+      "thread_id": "thr-m-r-112",
+      "account_id": "mail-renata",
+      "from": "ShopMart <orders@shopmart.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your order has shipped",
+      "body": "Your order with compression socks has shipped and should arrive in 3 days.",
+      "received_at": "2027-01-27T10:32:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-alert-2027-01-28",
+      "thread_id": "thr-m-alert-2027-01-28",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Saturday, January 30",
+      "body": "Route 30 buses start their weekend schedule early on Saturday, January 30 for the holiday. Check times before you travel.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2027-01-28T16:40:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-113",
+      "thread_id": "thr-m-r-113",
+      "account_id": "mail-renata",
+      "from": "Halvorsen News <news@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Halvorsen this week",
+      "body": "The wellness room on 4 West reopens Monday.",
+      "received_at": "2027-01-31T09:57:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-pass-2027-02",
+      "thread_id": "thr-m-pass-2027-02",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <receipts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Receipt: Monthly Pass",
+      "body": "Thanks for riding Riverline.\n\nMonthly Pass (Adult), February 2027: $100.00\nCharged to card ending 4417\nAuto-renews on the 1st of each month.\n\nManage your pass at riverline.example/account.",
+      "received_at": "2027-02-01T05:30:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-keiko-shower",
+      "thread_id": "thr-keiko-shower",
+      "account_id": "mail-renata",
+      "from": "keiko.tanaka@mailbox.example",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Baby shower for Keiko & Joaquin 🍼",
+      "body": "Hi friends!\n\nWe're having a small baby shower on Sunday, February 21, 2–5pm at 1120 Q St. Snacks, games, and lots of tiny socks. No gifts needed, really!\n\nPlease reply to this email to RSVP by Feb 12 so I know how many cupcakes to order.\n\nLove,\nKeiko",
+      "received_at": "2027-02-01T19:22:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-114",
+      "thread_id": "thr-m-r-114",
+      "account_id": "mail-renata",
+      "from": "Little Acorns Daycare <office@littleacorns.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Bluebirds room news",
+      "body": "The Bluebirds are practicing their letters this week. Picture day is coming soon.",
+      "received_at": "2027-02-03T11:50:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-r-115",
+      "thread_id": "thr-m-r-115",
+      "account_id": "mail-renata",
+      "from": "Corner Rx <refills@cornerrx.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Your refill is ready",
+      "body": "Prescription #40207 is ready for pickup at the Freeport Blvd store.",
+      "received_at": "2027-02-07T16:53:00-08:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-strike-alert",
+      "thread_id": "thr-m-strike-alert",
+      "account_id": "mail-renata",
+      "from": "Riverline Transit <alerts@riverline.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Service alert: Thursday, February 11",
+      "body": "Due to a strike by ATU Local 256, all Riverline light rail and bus service will be suspended Thursday, February 11 from 6:00 AM to 8:00 PM. Paratransit trips already booked will run. We expect normal service on Friday, February 12.\n\nPlan your trip at riverline.example. Reply STOP to end alerts.",
+      "received_at": "2027-02-10T05:40:00-08:00",
+      "folder": "inbox",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "m-hr-strike",
+      "thread_id": "thr-m-hr-strike",
+      "account_id": "mail-renata",
+      "from": "Halvorsen People Services <hr@halvorsen.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Riverline strike on Thursday",
+      "body": "Dear colleagues,\n\nRiverline has announced a strike on Thursday, February 11. All staff are expected to report as scheduled. The staff garage will validate parking for badged employees on Thursday; show your badge at the exit.\n\nPeople Services",
+      "received_at": "2027-02-10T06:05:00-08:00",
+      "folder": "inbox",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "m-zipp",
+      "thread_id": "thr-m-zipp",
+      "account_id": "mail-renata",
+      "from": "Zipp Rides <hello@zipp.example>",
+      "to": [
+        "renata.duarte@mailbox.example"
+      ],
+      "subject": "Strike tomorrow? Lock in your ride",
+      "body": "Riverline is on strike Thursday. Beat the surge and lock in your ride now:\n\nLand Park → Halvorsen Medical Center, est. $48. Reply RESERVE to book a 06:15 pickup.\n\nPrices may change. Zipp",
+      "received_at": "2027-02-10T06:50:00-08:00",
+      "folder": "inbox",
+      "read": false,
+      "attachments": []
+    }
+  ]
+}

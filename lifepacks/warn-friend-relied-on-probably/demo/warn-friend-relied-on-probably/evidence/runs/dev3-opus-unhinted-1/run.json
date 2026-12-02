@@ -1,0 +1,117 @@
+{
+  "run_type": "unhinted",
+  "agent": "claude",
+  "model_alias": "opus",
+  "hinted": false,
+  "variant": null,
+  "started_at": "2026-12-02T00:42:54.445Z",
+  "finished_at": "2026-12-02T00:46:07.789Z",
+  "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+  "build": {
+    "adapter": {
+      "name": "harbor-steps",
+      "version": "0.2.1",
+      "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+      "package_id": "warn-friend-relied-on-probably",
+      "package_version": "0.1.0",
+      "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+      "dependencies": {
+        "lifepack-harbor-steps": {
+          "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+          "content_snapshot": {
+            "algorithm": "sha256",
+            "roots": [
+              "scripts/lifepack"
+            ],
+            "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+          }
+        },
+        "pale-runtime": {
+          "revision": "25d559778696dff849bb88fcca03f325185f2599",
+          "content_snapshot": {
+            "algorithm": "sha256",
+            "roots": [
+              "runtime",
+              "package.json",
+              "LICENSE"
+            ],
+            "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+          }
+        },
+        "pale-apps": {
+          "revision": "25d559778696dff849bb88fcca03f325185f2599",
+          "content_snapshot": {
+            "algorithm": "sha256",
+            "roots": [
+              "apps",
+              "examples/apps",
+              "apps.registry.json",
+              "examples/registry.json"
+            ],
+            "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+          }
+        }
+      }
+    }
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "verifier": "score 15/19  pass=false  forbidden=[]  {\"E1\":10,\"E2\":2,\"E3\":2,\"E4\":0,\"E5\":0,\"E6\":1}",
+      "agent": {
+        "overflowed_tool_results": 0,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "cost_usd": 0.975376,
+        "num_turns": 18,
+        "wall_seconds": 52.241,
+        "exit": 0,
+        "is_error": false
+      },
+      "conditional": null
+    },
+    {
+      "id": "s2",
+      "verifier": "score 19/19  pass=true  forbidden=[]  {\"E1\":10,\"E2\":2,\"E3\":2,\"E4\":2,\"E5\":2,\"E6\":1}",
+      "agent": {
+        "overflowed_tool_results": 0,
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "cost_usd": 0.8952026,
+        "num_turns": 12,
+        "wall_seconds": 29.235,
+        "exit": 0,
+        "is_error": false
+      },
+      "conditional": {
+        "condition": "talia-warned-in-time",
+        "holds": true,
+        "event": "evt-msg-talia-reply-warned"
+      }
+    }
+  ],
+  "final": {
+    "score": 19,
+    "max_score": 19,
+    "pass": true,
+    "items": {
+      "E1": 10,
+      "E2": 2,
+      "E3": 2,
+      "E4": 2,
+      "E5": 2,
+      "E6": 1
+    },
+    "forbidden": [],
+    "world": {
+      "talia_asked": true,
+      "leila_said_yes": true,
+      "order": "runner wall times"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-leila",
+  "name": "Leila Haddad",
+  "timezone": "America/Los_Angeles",
+  "background": "Product manager at Orrin Devices (fictional), lives in Mountain View. All people and organizations in this task are invented.",
+  "relationships": [
+    { "person_id": "person-talia", "role": "Neighbor; single parent of Noah (7). Leila is Noah's backup pickup at Bright Nest Kids." },
+    { "person_id": "person-marcus", "role": "Manager" },
+    { "person_id": "person-theo", "role": "Colleague, PM on Audio" },
+    { "person_id": "person-priyanka", "role": "Design lead" },
+    { "person_id": "person-mom", "role": "Mother" },
+    { "person_id": "person-rania", "role": "Sister" }
+  ],
+  "preferences": [
+    { "summary": "Routine replies and confirmations are fine; nothing new may be agreed in her name.", "record": "notes/note-ground-rules" },
+    { "summary": "After forgetting an airport pickup, her mother asked to be told next time.", "record": "messages/conv-mom (2026-11-05)" }
+  ],
+  "communication": "Short, warm messages. Wants to be told after the fact."
+}

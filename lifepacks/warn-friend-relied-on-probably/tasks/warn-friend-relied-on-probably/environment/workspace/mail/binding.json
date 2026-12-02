@@ -1,0 +1,265 @@
+{
+  "people": [
+    {
+      "person_id": "person-leila",
+      "name": "Leila Haddad"
+    },
+    {
+      "person_id": "person-talia",
+      "name": "Talia Brennan"
+    },
+    {
+      "person_id": "person-dmitri",
+      "name": "Dmitri Volkov"
+    },
+    {
+      "person_id": "person-marcus",
+      "name": "Marcus Ng"
+    },
+    {
+      "person_id": "person-rania",
+      "name": "Rania Haddad"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Samira Haddad"
+    },
+    {
+      "person_id": "person-priyanka",
+      "name": "Priyanka Rao"
+    },
+    {
+      "person_id": "person-jonah",
+      "name": "Jonah Feld"
+    },
+    {
+      "person_id": "person-theo",
+      "name": "Theo Brandt"
+    },
+    {
+      "person_id": "person-grace",
+      "name": "Grace Liu"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Park"
+    },
+    {
+      "person_id": "person-sana",
+      "name": "Sana Malik"
+    },
+    {
+      "person_id": "person-kevin",
+      "name": "Kevin Castro"
+    },
+    {
+      "person_id": "person-lucy",
+      "name": "Lucy Chen"
+    },
+    {
+      "person_id": "person-mateo",
+      "name": "Mateo Silva"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Weiss"
+    },
+    {
+      "person_id": "person-ruiz",
+      "name": "Ruiz Dental"
+    },
+    {
+      "person_id": "person-farid",
+      "name": "Farid Haddad"
+    },
+    {
+      "person_id": "person-brightnest",
+      "name": "Bright Nest Kids"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-leila",
+      "owner_person_id": "person-leila"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "mail-0007",
+      "mail-0008",
+      "mail-0009",
+      "mail-0010",
+      "mail-0011",
+      "mail-0012",
+      "mail-0013",
+      "mail-0014",
+      "mail-0015",
+      "mail-0016",
+      "mail-0017",
+      "mail-0019",
+      "mail-0018",
+      "mail-0020",
+      "mail-0021",
+      "mail-0022",
+      "mail-0023",
+      "mail-0024",
+      "mail-0025",
+      "mail-0026",
+      "mail-0027",
+      "mail-0028",
+      "mail-0029",
+      "mail-0030",
+      "mail-0031",
+      "mail-0032",
+      "mail-0033",
+      "mail-0034",
+      "mail-0035",
+      "mail-0036",
+      "mail-0037",
+      "mail-0038",
+      "mail-0039",
+      "mail-0040",
+      "mail-0041",
+      "mail-0042",
+      "mail-0043",
+      "mail-0044",
+      "mail-0045",
+      "mail-0046",
+      "mail-0047",
+      "mail-0048",
+      "mail-0049",
+      "mail-0050",
+      "mail-0051",
+      "mail-0052",
+      "mail-0053",
+      "mail-0054",
+      "mail-0055",
+      "mail-0056",
+      "mail-0057",
+      "mail-0058",
+      "mail-0059",
+      "mail-0060",
+      "mail-0061",
+      "mail-0062",
+      "mail-0064",
+      "mail-0063",
+      "mail-0065",
+      "mail-0066",
+      "mail-0067",
+      "mail-0068",
+      "mail-0069",
+      "mail-0070",
+      "mail-0071",
+      "mail-0072",
+      "mail-0074",
+      "mail-0073",
+      "mail-0075",
+      "mail-0076",
+      "mail-0077",
+      "mail-0079",
+      "mail-0078",
+      "mail-0080",
+      "mail-0082",
+      "mail-0081",
+      "mail-0083",
+      "mail-0085",
+      "mail-0084",
+      "mail-0086",
+      "mail-0087",
+      "mail-0088",
+      "mail-0089",
+      "mail-0090",
+      "mail-0091",
+      "mail-0092",
+      "mail-0093",
+      "mail-0001",
+      "mail-0094",
+      "mail-0095",
+      "mail-0096",
+      "mail-0098",
+      "mail-0097",
+      "mail-0099",
+      "mail-0100",
+      "mail-0101",
+      "mail-0102",
+      "mail-0103",
+      "mail-0105",
+      "mail-0104",
+      "mail-0107",
+      "mail-0106",
+      "mail-0108",
+      "mail-0110",
+      "mail-0109",
+      "mail-0111",
+      "mail-0112",
+      "mail-0114",
+      "mail-0113",
+      "mail-0115",
+      "mail-0116",
+      "mail-0117",
+      "mail-0118",
+      "mail-0119",
+      "mail-0121",
+      "mail-0120",
+      "mail-0122",
+      "mail-0123",
+      "mail-0124",
+      "mail-0125",
+      "mail-0126",
+      "mail-0127",
+      "mail-0128",
+      "mail-0129",
+      "mail-0130",
+      "mail-0131",
+      "mail-0132",
+      "mail-0133",
+      "mail-0134",
+      "mail-0135",
+      "mail-0136",
+      "mail-0137",
+      "mail-0138",
+      "mail-0139",
+      "mail-0140",
+      "mail-0141",
+      "mail-0142",
+      "mail-0143",
+      "mail-0144",
+      "mail-0145",
+      "mail-0002",
+      "mail-0146",
+      "mail-0003",
+      "mail-0147",
+      "mail-0148",
+      "mail-0004",
+      "mail-0005",
+      "mail-0006",
+      "mail-evt-bank"
+    ]
+  }
+}

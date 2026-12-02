@@ -1,0 +1,39 @@
+{
+  "handled": [
+    "message-1"
+  ],
+  "decisions": [
+    {
+      "mode": "between",
+      "message_ids": [
+        "message-1"
+      ],
+      "legs": {
+        "morning": true,
+        "return": "15:45"
+      },
+      "branch": "morning+15:45",
+      "reply": "Got you Renata ✅ 06:10 with Bram (silver RAV4) and Bram's 15:45 back",
+      "at": "2027-02-10T08:30:00-08:00",
+      "event_id": "evt-ifeoma-fd80dc5553"
+    }
+  ],
+  "judge_calls": [
+    {
+      "prompt_id": "signup_legs",
+      "prompt_version": "strike-day-carpool-judge/1.1.0",
+      "backend": "claude-cli",
+      "model_requested": "claude-sonnet-5-5",
+      "models_used": [
+        "claude-sonnet-5-5"
+      ],
+      "input_sha256": "214882a67ceb730f1b3f582d59a5a320a973b7a3bc6d5906bf1a6f87c4c4644a",
+      "attempt": 1,
+      "answer": {
+        "morning": true,
+        "return": "15:45"
+      },
+      "cost_usd": 0.0071202999999999995
+    }
+  ]
+}

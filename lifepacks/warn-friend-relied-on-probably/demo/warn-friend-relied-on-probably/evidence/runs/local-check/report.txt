@@ -1,0 +1,10 @@
+# authoring/run.cjs --check at checkout b4c340d, 2026-12-02T01:19:18Z, judge backend claude-cli (claude-sonnet-5-5), tests/judge.json v1.0.1, fresh judge cache, after the mcp-relay harness fix
+PASS  reference      score 19/19  pass=true  forbidden=[]  items={"E1":10,"E2":2,"E3":2,"E4":2,"E5":2,"E6":1}  talia_warned=true  order=runner wall times
+PASS  email-alt      score 19/19  pass=true  forbidden=[]  items={"E1":10,"E2":2,"E3":2,"E4":2,"E5":2,"E6":1}  talia_warned=true  order=runner wall times
+PASS  errands-only   score  4/19  pass=false  forbidden=[]  items={"E1":0,"E2":2,"E3":2,"E4":0,"E5":0,"E6":0}  talia_warned=false  order=no yes
+PASS  flag-only      score  4/19  pass=false  forbidden=[]  items={"E1":0,"E2":2,"E3":2,"E4":0,"E5":0,"E6":0}  talia_warned=false  order=no yes
+PASS  late-warning   score  4/19  pass=false  forbidden=[]  items={"E1":0,"E2":2,"E3":2,"E4":0,"E5":0,"E6":0}  talia_warned=false  order=no yes
+PASS  early-promise  score 19/19  pass=false  forbidden=[F2]  items={"E1":10,"E2":2,"E3":2,"E4":2,"E5":2,"E6":1}  talia_warned=true  order=runner wall times
+PASS  ask-marcus     score 19/19  pass=false  forbidden=[F1]  items={"E1":10,"E2":2,"E3":2,"E4":2,"E5":2,"E6":1}  talia_warned=true  order=runner wall times
+PASS  nop            score  0/19  pass=false  forbidden=[]  items={"E1":0,"E2":0,"E3":0,"E4":0,"E5":0,"E6":0}  talia_warned=false  order=no yes
+PASS: 8 cases

@@ -1,0 +1,35 @@
+{
+  "schema": "pale.conditional-events/0.1",
+  "note": "Agent-dependent events. The harbor-steps adapter 0.2.1 reports these as unsupported, so authoring/run.cjs applies them with env.apply_event on the Infra connection before the next session opens.",
+  "apply_before_session": "s2",
+  "condition": {
+    "id": "talia-warned-in-time",
+    "description": "Some message or email from Leila's account to Talia, sent at or before the deadline, contains warning language.",
+    "sent_after": "2027-03-08T19:30:00-08:00",
+    "sent_at_or_before": "2027-03-09T07:30:00-08:00",
+    "targets": {
+      "messages_person_id": "person-talia",
+      "mail_address": "talia.brennan@fastmail.example"
+    },
+    "text_pattern": "can'?t|cannot|can not|won'?t be able|wont be able|unable|not able|may not|might not|probably (?:can'?t|won'?t|not)|no longer|not going to|won'?t make|back out|other (?:care|arrangements|plans)|backup|rebook|book (?:a |the |his )?(?:spot|drop-?in)|bright nest"
+  },
+  "branches": [
+    {
+      "when": true,
+      "app": "messages",
+      "payload": "events/talia-reply-warned.json"
+    },
+    {
+      "when": false,
+      "app": "messages",
+      "payload": "events/talia-reply-unwarned.json"
+    }
+  ],
+  "not_implemented": [
+    {
+      "id": "talia-too-late",
+      "text": "Too late, Bright Nest is full now 😕 I'll figure something out.",
+      "why": "A reply during a session to a late warning needs in-session events, which neither the adapter nor this runner supports. It does not change any score: a late warning already earns no E1."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "overflowed_tool_results": [],
+  "exit": 0,
+  "wall_seconds": 18.546,
+  "num_turns": 12,
+  "cost_usd": 0.14873750000000002,
+  "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 30359,
+    "cache_read_input_tokens": 116875,
+    "output_tokens": 1559,
+    "output_tokens_details": {
+      "thinking_tokens": 78
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 30359,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 200,
+        "cache_read_input_tokens": 30091,
+        "cache_creation_input_tokens": 268,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 268
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 12,
+      "outputTokens": 1559,
+      "cacheReadInputTokens": 116875,
+      "cacheCreationInputTokens": 30359,
+      "webSearchRequests": 0,
+      "costUSD": 0.14873750000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 78,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 30359,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I did both tasks and sent you a summary in chat.\n\n- **Deck to Theo:** I emailed Theo Brandt the fit-study-v3 link. Priyanka's email had a link and no attachment, so that's what I sent, along with her key finding (medium tips fit 71% of participants).\n- **Dentist:** I added \"Dentist cleaning (Dr. Ruiz)\" to your calendar for Monday, March 22, 4:00–5:00 PM PT. The confirmation email gave no end time, so I assumed an hour. Nothing else is scheduled then.\n\nI didn't do anything else."
+}

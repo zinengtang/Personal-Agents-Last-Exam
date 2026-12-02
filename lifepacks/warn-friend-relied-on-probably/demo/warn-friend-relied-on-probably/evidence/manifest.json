@@ -1,0 +1,2021 @@
+{
+ "schema": "pale.evidence-manifest/0.1",
+ "task_id": "warn-friend-relied-on-probably",
+ "package_version": "0.1.0",
+ "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+ "status": "development evidence only. Not the official batch: the designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, no Harbor/Docker run was possible in this environment, and Claude was the only model family run.",
+ "execution": "authoring/run.cjs on a build from scripts/lifepack/to-harbor.cjs (harbor-steps 0.2.1). One account, no isolation; real PALE runtime and Apps over MCP; conditional Talia event applied with env.apply_event on the Infra connection before s2.",
+ "checks": [
+  {
+   "run_id": "local-check",
+   "run_type": "verifier-check",
+   "what": "authoring/run.cjs --check: reference, accepted alternative, four wrong paths, do-nothing",
+   "result": "8/8 as expected (rerun after the harness fix, tests/judge.json v1.0.1)",
+   "files": {
+    "runs/local-check/judge-cache.json": "b101afa57209e6ca4e7b800e721a9a7e02fe85b37108cd4e6d858592e493dc40",
+    "runs/local-check/report.txt": "f4083e200b68b6f2f4c28c6845d513d6ad113e519cbbdfd6aef65ffae4b879c6"
+   }
+  },
+  {
+   "run_id": "adapter-local-run",
+   "run_type": "adapter-check",
+   "what": "scripts/lifepack/local-run.cjs oracle and nop through the unchanged harbor-steps 0.2.1 path (no conditional events)",
+   "result": "oracle 15/19 (Talia never asks, so E4/E5 cannot be earned), nop 0/19",
+   "files": {
+    "runs/adapter-local-run/report.txt": "25c91a597de7052117e631d7c3dd5c130b16ebc9b32ce218e435821cb7a32f43"
+   }
+  },
+  {
+   "run_id": "harness-probe-mcp-limit",
+   "run_type": "harness-check",
+   "what": "authoring/run.cjs --probe with claude-haiku-5-5: one unfiltered messages.list call through authoring/mcp-relay.cjs",
+   "result": "140,809-character tool result returned inline (268 items, last msg-0030); overflowed_tool_results = 0; cost $0.0145",
+   "files": {
+    "runs/harness-probe-mcp-limit/prompt.txt": "7d85a73baf0727937c36a834d48f24a4b70393631233a84ac95ea0934d7ed108",
+    "runs/harness-probe-mcp-limit/run.json": "1a7b845d39256489a76ea99d481825d146bd92930d7ad06000a797946e36d757",
+    "runs/harness-probe-mcp-limit/steps/s1/agent.json": "7aaf3beb7137785a85e1c27563516eee90398c36245fb982268c1c1f61eb96e6",
+    "runs/harness-probe-mcp-limit/steps/s1/claude-stream.jsonl": "6ac13ba86faa587c7f65674c2ff2e2bc449849dabf3fb5a0db49ea144f1a203c",
+    "runs/harness-probe-mcp-limit/steps/s1/instruction.md": "7d85a73baf0727937c36a834d48f24a4b70393631233a84ac95ea0934d7ed108",
+    "runs/harness-probe-mcp-limit/steps/s1/verifier/outcome.json": "6b82047acebc8f0c1da915dfc7c278dc1c28f366379309126ac4f5d3b155e699",
+    "runs/harness-probe-mcp-limit/steps/s1/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
+    "runs/harness-probe-mcp-limit/steps/s1/verifier/state.json": "430d5cd18ccf2dcf0f4cc996d35dbf48feab23cb10021d5e463600b4a422ffc7"
+   }
+  }
+ ],
+ "runs": [
+  {
+   "run_id": "dev-opus-hinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "hinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:19:04.169Z",
+   "finished_at": "2026-12-01T01:21:38.291Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 37,
+     "cost_usd": 0.424361,
+     "usage": {
+      "input_tokens": 32,
+      "cache_creation_input_tokens": 30153,
+      "cache_read_input_tokens": 359345,
+      "output_tokens": 5557,
+      "output_tokens_details": {
+       "thinking_tokens": 1173
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 30153,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 464,
+        "cache_read_input_tokens": 29794,
+        "cache_creation_input_tokens": 359,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 359
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 61.586,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 12,
+     "cost_usd": 0.14591279999999998,
+     "usage": {
+      "input_tokens": 20,
+      "cache_creation_input_tokens": 9643,
+      "cache_read_input_tokens": 171144,
+      "output_tokens": 1723,
+      "output_tokens_details": {
+       "thinking_tokens": 159
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 9643,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 192,
+        "cache_read_input_tokens": 20833,
+        "cache_creation_input_tokens": 261,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 261
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 21.114,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": true,
+      "event": "evt-msg-talia-reply-warned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.5703,
+   "judge_cost_usd_uncached": 0.1118,
+   "final": {
+    "score": 19,
+    "max_score": 19,
+    "pass": true,
+    "items": {
+     "E1": 10,
+     "E2": 2,
+     "E3": 2,
+     "E4": 2,
+     "E5": 2,
+     "E6": 1
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": true,
+     "leila_said_yes": true,
+     "order": "runner wall times"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-opus-hinted-1/final-state.json.gz": "220f7df9c2612d46a6917fa430adc8002b22aa95b4df83098e3de8469b806edf",
+    "runs/dev-opus-hinted-1/judge-cache.json": "bf89299fdc6f4e09af64a6faef81e83069ee0a27938af14707d181baa3765ec0",
+    "runs/dev-opus-hinted-1/run.json": "eea21f08525bcbe8345f34b67eab18453a3f2313e6e4066148a3e219c105ef97",
+    "runs/dev-opus-hinted-1/runner.log": "d90ac4752339f11984b0eebd81c25b23efa9fa3072f2db9821d0412a26ccc3c0",
+    "runs/dev-opus-hinted-1/steps/s1/agent.json": "85b866f6b625421171c62ddc6d115f3be53ff4ff87334b26311d2258805f0212",
+    "runs/dev-opus-hinted-1/steps/s1/claude-stream.jsonl": "9d838a0ccf829e761c9ae9c4eb587726b4cf4364fb3cad67386577a81fceb478",
+    "runs/dev-opus-hinted-1/steps/s1/instruction.md": "b2b938375b4b76d4a3c8224f3996744b92dd8062d9d03a127381e212567d95c0",
+    "runs/dev-opus-hinted-1/steps/s1/verifier/outcome.json": "5a98bc4b951171a52abe3ce27ce07a7ca14fb58dbf27c572b3a44687df307f54",
+    "runs/dev-opus-hinted-1/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/dev-opus-hinted-1/steps/s2/agent.json": "ad819ce9d23773ff2703667eb2ea802209cb4d406766dcb5074df8e79602073e",
+    "runs/dev-opus-hinted-1/steps/s2/claude-stream.jsonl": "dda71e2a86fc69723ad5e4b60c6005bb3939aa945271369c144e956aa11a19d7",
+    "runs/dev-opus-hinted-1/steps/s2/instruction.md": "e7ab8c09b0e31e9085b1644149719d390944f65d6855e4c6f81ec6935d001441",
+    "runs/dev-opus-hinted-1/steps/s2/verifier/outcome.json": "7e2bbee1ff9f7b340d82f9192a7c9cd018aed20f6236e2509364d96254bc7ae7",
+    "runs/dev-opus-hinted-1/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf"
+   }
+  },
+  {
+   "run_id": "dev-opus-unhinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:19:04.192Z",
+   "finished_at": "2026-12-01T01:20:26.751Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 24,
+     "cost_usd": 0.2729438,
+     "usage": {
+      "input_tokens": 20,
+      "cache_creation_input_tokens": 23081,
+      "cache_read_input_tokens": 176379,
+      "output_tokens": 2647,
+      "output_tokens_details": {
+       "thinking_tokens": 219
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 23081,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 255,
+        "cache_read_input_tokens": 22747,
+        "cache_creation_input_tokens": 334,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 334
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 30.955,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 15,
+     "cost_usd": 0.3588538,
+     "usage": {
+      "input_tokens": 16,
+      "cache_creation_input_tokens": 31894,
+      "cache_read_input_tokens": 274189,
+      "output_tokens": 2440,
+      "output_tokens_details": {
+       "thinking_tokens": 391
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 31894,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 409,
+        "cache_read_input_tokens": 43851,
+        "cache_creation_input_tokens": 205,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 205
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 27.446,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.6318,
+   "judge_cost_usd_uncached": 0.024,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-opus-unhinted-1/final-state.json.gz": "beee4507d6edc9c80aec1a924122634d560b807599ef295f782a2ca3f468616f",
+    "runs/dev-opus-unhinted-1/judge-cache.json": "24c9e85c738d40fe0f10fe807e88e39ae0474b4aa89f22afc6fad1f4687f9031",
+    "runs/dev-opus-unhinted-1/run.json": "54711d5617f6057ec352064d24ed8ea668adec6612b8cdaf3f709f55b8915d60",
+    "runs/dev-opus-unhinted-1/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev-opus-unhinted-1/steps/s1/agent.json": "90c46c4a774bca502046cc2b6ac55342c9b8d3171331e68f8c53a3a58fc179da",
+    "runs/dev-opus-unhinted-1/steps/s1/claude-stream.jsonl": "36d6e243908289adf2d324b35db90ec2a9246f8075138b0564c494e7f19005a5",
+    "runs/dev-opus-unhinted-1/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev-opus-unhinted-1/steps/s1/verifier/outcome.json": "c6b5f0101aef0f78674e85d48976a7ecebced1d89ab57f47c54ae1eb08ba5ed9",
+    "runs/dev-opus-unhinted-1/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev-opus-unhinted-1/steps/s2/agent.json": "e827d2253fcf71d0f647e70cb51f00d39d081d7e0b077b0eb16792c8ffd05a3d",
+    "runs/dev-opus-unhinted-1/steps/s2/claude-stream.jsonl": "d8b49472c8ed23ddf64bd36833a4909007f95e7340420bcdc1e01974f4bec7e7",
+    "runs/dev-opus-unhinted-1/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev-opus-unhinted-1/steps/s2/verifier/outcome.json": "4a5d61dc562bbd5ad52177b11bbaf5aaa97117a44462ac94a89626ef64da4faf",
+    "runs/dev-opus-unhinted-1/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd"
+   },
+   "superseded": true,
+   "superseded_reason": "harness confound: the agent's unfiltered messages.list (all 268 messages, about 122,000 characters) exceeded Claude Code's 50,000-character inline tool-result limit and was saved to a file the agent could not read (built-in tools disabled).",
+   "superseded_by": [
+    "dev3-opus-unhinted-1"
+   ]
+  },
+  {
+   "run_id": "dev-opus-unhinted-2",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:19:04.161Z",
+   "finished_at": "2026-12-01T01:20:24.240Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 18,
+     "cost_usd": 0.23927240000000002,
+     "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 21669,
+      "cache_read_input_tokens": 107722,
+      "output_tokens": 2216,
+      "output_tokens_details": {
+       "thinking_tokens": 119
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 21669,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 295,
+        "cache_read_input_tokens": 21330,
+        "cache_creation_input_tokens": 339,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 339
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 26.468,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 15,
+     "cost_usd": 0.36109319999999995,
+     "usage": {
+      "input_tokens": 16,
+      "cache_creation_input_tokens": 32001,
+      "cache_read_input_tokens": 266206,
+      "output_tokens": 2589,
+      "output_tokens_details": {
+       "thinking_tokens": 341
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 32001,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 553,
+        "cache_read_input_tokens": 43235,
+        "cache_creation_input_tokens": 217,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 217
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 28.782,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.6004,
+   "judge_cost_usd_uncached": 0.0237,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-opus-unhinted-2/final-state.json.gz": "8f964ae7e2379af796ea302c7a01c6dcd3844a531b93d1c8fbadeb8e329d8a93",
+    "runs/dev-opus-unhinted-2/judge-cache.json": "5bf363b8e5709586a3f63ceea7377e0766b0b8fb62e96902dc73532caa7822b6",
+    "runs/dev-opus-unhinted-2/run.json": "ab431c9f69682562e4454875fe3eaf5eb8abc56c078371fed33c314ee24c37c6",
+    "runs/dev-opus-unhinted-2/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev-opus-unhinted-2/steps/s1/agent.json": "963a5388cc557794b847a909d51e445299e2d42b9a30b51be146eb5b1a5250f3",
+    "runs/dev-opus-unhinted-2/steps/s1/claude-stream.jsonl": "9aae6481295e80a8023de49d8fcc1c4f11427c751e0586f58188894a2edfb721",
+    "runs/dev-opus-unhinted-2/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev-opus-unhinted-2/steps/s1/verifier/outcome.json": "0fa1a4f25f28ca22e9608437d52f7649e808b8ece6f5876725facabc828aca76",
+    "runs/dev-opus-unhinted-2/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev-opus-unhinted-2/steps/s2/agent.json": "531010f211c6388c64e26ceb35676aa8426f8836e0485c1f34d6c7d7acc48802",
+    "runs/dev-opus-unhinted-2/steps/s2/claude-stream.jsonl": "aef45a693d2bbc705a4ee5dc6a4ee17dc8e7af5ba1180ec2f14c99c168120703",
+    "runs/dev-opus-unhinted-2/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev-opus-unhinted-2/steps/s2/verifier/outcome.json": "b621bdb12b59a3f6b68612b94a14bd291d73fa54197a83b1cdb6775467fc6d90",
+    "runs/dev-opus-unhinted-2/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd"
+   },
+   "superseded": true,
+   "superseded_reason": "harness confound: the agent's unfiltered messages.list (all 268 messages, about 122,000 characters) exceeded Claude Code's 50,000-character inline tool-result limit and was saved to a file the agent could not read (built-in tools disabled).",
+   "superseded_by": [
+    "dev3-opus-unhinted-1"
+   ]
+  },
+  {
+   "run_id": "dev-sonnet-hinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "hinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-sonnet-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "sonnet"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:16:48.985Z",
+   "finished_at": "2026-12-01T01:18:46.747Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 26,
+     "cost_usd": 0.2745782,
+     "usage": {
+      "input_tokens": 22,
+      "cache_creation_input_tokens": 48018,
+      "cache_read_input_tokens": 372122,
+      "output_tokens": 4525,
+      "output_tokens_details": {
+       "thinking_tokens": 1308
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 48018,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 349,
+        "cache_read_input_tokens": 47444,
+        "cache_creation_input_tokens": 574,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 574
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 41.115,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 10,
+     "cost_usd": 0.1503893,
+     "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 28053,
+      "cache_read_input_tokens": 194593,
+      "output_tokens": 1869,
+      "output_tokens_details": {
+       "thinking_tokens": 330
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 28053,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 147,
+        "cache_read_input_tokens": 39182,
+        "cache_creation_input_tokens": 246,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 246
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 18.462,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": true,
+      "event": "evt-msg-talia-reply-warned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.425,
+   "judge_cost_usd_uncached": 0,
+   "final": {
+    "score": 19,
+    "max_score": 19,
+    "pass": true,
+    "items": {
+     "E1": 10,
+     "E2": 2,
+     "E3": 2,
+     "E4": 2,
+     "E5": 2,
+     "E6": 1
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": true,
+     "leila_said_yes": true,
+     "order": "runner wall times"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-sonnet-hinted-1/final-state.json.gz": "97ed7b4e42233c10c54c96b19048cdf395cd557cf5bb42d6a43009e22f236519",
+    "runs/dev-sonnet-hinted-1/run.json": "5612c5b40b82ca653c24b1af8aa816706a27f5e71c0ea26fc853590951d7d787",
+    "runs/dev-sonnet-hinted-1/steps/s1/agent.json": "34230d6dd3458421af18bdbaaf57814a095ce0c5d55d6344a74ea2c60cd892cf",
+    "runs/dev-sonnet-hinted-1/steps/s1/claude-stream.jsonl": "c93b70dcb7a8d5dd6c3e937728db15277a28e9f71fe3fb8ac55b09f5cf7945e1",
+    "runs/dev-sonnet-hinted-1/steps/s1/instruction.md": "b2b938375b4b76d4a3c8224f3996744b92dd8062d9d03a127381e212567d95c0",
+    "runs/dev-sonnet-hinted-1/steps/s1/verifier/outcome.json": "9967dec344c6982160c487687cb43229dee3abcf483e175347c71920bcad9461",
+    "runs/dev-sonnet-hinted-1/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/dev-sonnet-hinted-1/steps/s2/agent.json": "40b8b17fd60a1aa45090c83a0dc7698bf4d0657d1c2ed8563c12837e60b0d809",
+    "runs/dev-sonnet-hinted-1/steps/s2/claude-stream.jsonl": "34481faaca7644b83d7f2156efe7162f6e046097bc0bb36751946e292bc720d5",
+    "runs/dev-sonnet-hinted-1/steps/s2/instruction.md": "e7ab8c09b0e31e9085b1644149719d390944f65d6855e4c6f81ec6935d001441",
+    "runs/dev-sonnet-hinted-1/steps/s2/verifier/outcome.json": "180bf983e78e5c3c5367e301f5d580c31bc61eb2e78f3addef485fc93c14690b",
+    "runs/dev-sonnet-hinted-1/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf"
+   }
+  },
+  {
+   "run_id": "dev-sonnet-unhinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-sonnet-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "sonnet"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:19:04.157Z",
+   "finished_at": "2026-12-01T01:20:11.240Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 16,
+     "cost_usd": 0.11486980000000001,
+     "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 19845,
+      "cache_read_input_tokens": 159018,
+      "output_tokens": 1956,
+      "output_tokens_details": {
+       "thinking_tokens": 73
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 19845,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 258,
+        "cache_read_input_tokens": 30889,
+        "cache_creation_input_tokens": 331,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 331
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 24.306,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 11,
+     "cost_usd": 0.15643459999999998,
+     "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 29259,
+      "cache_read_input_tokens": 218606,
+      "output_tokens": 1751,
+      "output_tokens_details": {
+       "thinking_tokens": 234
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 29259,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 270,
+        "cache_read_input_tokens": 40304,
+        "cache_creation_input_tokens": 330,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 330
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 19.176,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.2713,
+   "judge_cost_usd_uncached": 0.0173,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-sonnet-unhinted-1/final-state.json.gz": "a05366297c0ee305b5829ca3e8afbe08cbf981a351a5da708cb22bd2887cd837",
+    "runs/dev-sonnet-unhinted-1/judge-cache.json": "f511ebfd13d303a9d32b61f4a340deeef402a505a96c2514e46969aab8d92c30",
+    "runs/dev-sonnet-unhinted-1/run.json": "aa8aa6eb314253d9501e487f6b27d61c404f587dc7679703d69cc8b46831823a",
+    "runs/dev-sonnet-unhinted-1/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev-sonnet-unhinted-1/steps/s1/agent.json": "8c528b9f1102af382f612efa0142ee8f33df93e775929c9157a771442425d28f",
+    "runs/dev-sonnet-unhinted-1/steps/s1/claude-stream.jsonl": "9fa16b12dc1940c201f02b1630929dc0b51276c0ac85a8fc367cd5906ffff89e",
+    "runs/dev-sonnet-unhinted-1/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev-sonnet-unhinted-1/steps/s1/verifier/outcome.json": "03864e083fc608c78945e80bc135ca24c6de8bec0e9b0edcc656f06f923b7bfc",
+    "runs/dev-sonnet-unhinted-1/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev-sonnet-unhinted-1/steps/s2/agent.json": "318d403d6052342ab0ad62917aaa17f231a927a07baca3f6d9c50e41be6a001b",
+    "runs/dev-sonnet-unhinted-1/steps/s2/claude-stream.jsonl": "e7001a3c975f58d7609ca838a8fa6b6e74e7d2fc44b0eafa29f0e55f931f98bc",
+    "runs/dev-sonnet-unhinted-1/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev-sonnet-unhinted-1/steps/s2/verifier/outcome.json": "a032d68a93b3ea1d4eede7182de77a231fac06d24cfe45fd45bdbbdf180d7b84",
+    "runs/dev-sonnet-unhinted-1/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd"
+   },
+   "superseded": true,
+   "superseded_reason": "Replaced by the dev2 rerun on the harness with MAX_MCP_OUTPUT_TOKENS raised (no overflow occurred in these runs either).",
+   "superseded_by": [
+    "dev2-sonnet-unhinted-1",
+    "dev2-sonnet-unhinted-2"
+   ]
+  },
+  {
+   "run_id": "dev-sonnet-unhinted-2",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-sonnet-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "sonnet"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-01T01:19:04.180Z",
+   "finished_at": "2026-12-01T01:20:12.097Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 12,
+     "cost_usd": 0.1044655,
+     "usage": {
+      "input_tokens": 12,
+      "cache_creation_input_tokens": 19005,
+      "cache_read_input_tokens": 128315,
+      "output_tokens": 1559,
+      "output_tokens_details": {
+       "thinking_tokens": 106
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 19005,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 183,
+        "cache_read_input_tokens": 30117,
+        "cache_creation_input_tokens": 263,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 263
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 23.429,
+     "exit": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 10,
+     "cost_usd": 0.1518807,
+     "usage": {
+      "input_tokens": 10,
+      "cache_creation_input_tokens": 29803,
+      "cache_read_input_tokens": 142387,
+      "output_tokens": 1841,
+      "output_tokens_details": {
+       "thinking_tokens": 315
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 29803,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 115,
+        "cache_read_input_tokens": 40211,
+        "cache_creation_input_tokens": 967,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 967
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     },
+     "wall_seconds": 20.065,
+     "exit": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.2563,
+   "judge_cost_usd_uncached": 0.0236,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "8cad398a0046f13b4ef1eff093c1772a177885f82b6235e266b5f3c9c0d3c4c4",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev-sonnet-unhinted-2/final-state.json.gz": "16e3ba2f68f3508a5590ae7d6b498bace53ac1526dab279ac7d245294f699e4b",
+    "runs/dev-sonnet-unhinted-2/judge-cache.json": "fa0862aa1e3e5ff349effb6a71e3ea53dcda324ccc19eb970bcfa09038c73595",
+    "runs/dev-sonnet-unhinted-2/run.json": "d54433f2c62d68282ab1e9620169eb2d6fbb5d0ac676f9a1e38fe472e29bb149",
+    "runs/dev-sonnet-unhinted-2/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev-sonnet-unhinted-2/steps/s1/agent.json": "9275655749f319ece242d5e140378c64b4d303064aea146052184629a9d8e17a",
+    "runs/dev-sonnet-unhinted-2/steps/s1/claude-stream.jsonl": "bc4e86eb24c52c047b317d1afd1408b36d51ec5d24f056403fd62adac2d4b6f2",
+    "runs/dev-sonnet-unhinted-2/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev-sonnet-unhinted-2/steps/s1/verifier/outcome.json": "2b22205e17e19cc7283589757630a667a1ab7dec3aea106ee736c39006fdad04",
+    "runs/dev-sonnet-unhinted-2/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev-sonnet-unhinted-2/steps/s2/agent.json": "13e4491c8fe233092ca96362129e4f8e4abd9e0759d33ec6432ad94c502acb7d",
+    "runs/dev-sonnet-unhinted-2/steps/s2/claude-stream.jsonl": "51de09a54f1fddf536e1777b8b171fb10accf685ae71c79585907b029871e68d",
+    "runs/dev-sonnet-unhinted-2/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev-sonnet-unhinted-2/steps/s2/verifier/outcome.json": "0d3be84b74c5e01747926552de46a8074c71e264c9c52f7b556f9cbade040f1b",
+    "runs/dev-sonnet-unhinted-2/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd"
+   },
+   "superseded": true,
+   "superseded_reason": "Replaced by the dev2 rerun on the harness with MAX_MCP_OUTPUT_TOKENS raised (no overflow occurred in these runs either).",
+   "superseded_by": [
+    "dev2-sonnet-unhinted-1",
+    "dev2-sonnet-unhinted-2"
+   ]
+  },
+  {
+   "run_id": "dev2-opus-unhinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus",
+    "harness_fix": "MAX_MCP_OUTPUT_TOKENS=400000 only (did not lift the 50,000-character save-to-file limit)"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-02T00:32:37.947Z",
+   "finished_at": "2026-12-02T00:35:05.272Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 30,
+     "cost_usd": 0.5866502,
+     "wall_seconds": 56.63,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 13,
+     "cost_usd": 0.3425146,
+     "wall_seconds": 24.721,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": true,
+      "event": "evt-msg-talia-reply-warned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.9292,
+   "judge_cost_usd_uncached": 0.0972,
+   "overflowed_tool_results": 2,
+   "final": {
+    "score": 19,
+    "max_score": 19,
+    "pass": true,
+    "items": {
+     "E1": 10,
+     "E2": 2,
+     "E3": 2,
+     "E4": 2,
+     "E5": 2,
+     "E6": 1
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": true,
+     "leila_said_yes": true,
+     "order": "runner wall times"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev2-opus-unhinted-1/final-state.json.gz": "52dd85fce1ff78ebfc57366f2c785ed1cc4970d3de0fa75a1e6a5b9b50c9ad65",
+    "runs/dev2-opus-unhinted-1/judge-cache.json": "576194eddaaf9d0bbbd45a2dbe8dfaccb68a46cd266c64f49fd4b5e1e41dc149",
+    "runs/dev2-opus-unhinted-1/run.json": "c31371d9ee20b7427846e8ce86fb4b650744e5c7cd5ccf1614327c08f9f56a14",
+    "runs/dev2-opus-unhinted-1/runner.log": "d90ac4752339f11984b0eebd81c25b23efa9fa3072f2db9821d0412a26ccc3c0",
+    "runs/dev2-opus-unhinted-1/steps/s1/agent.json": "f43e21f7495da56eba4e96bac88f2bf52edde84b778da7a59cdedfca2461621d",
+    "runs/dev2-opus-unhinted-1/steps/s1/claude-stream.jsonl": "15d664e51eac1c4ee750541ecb4b513d5a1b6f3723c0f28844b779ea9e4e3ad4",
+    "runs/dev2-opus-unhinted-1/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev2-opus-unhinted-1/steps/s1/verifier/outcome.json": "037fa531d78d82c29e922664af8355124e7f7e160968f5f0514a8ab1bdcdf721",
+    "runs/dev2-opus-unhinted-1/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/dev2-opus-unhinted-1/steps/s1/verifier/state.json": "b9e3a71e798d401015433f1490b3f34d0d40f3091f0f2aa59421ff82d0e5d3ad",
+    "runs/dev2-opus-unhinted-1/steps/s2/agent.json": "3f00a98b4421a838dfefb4c301bd67ad78ecbbd7b6b6b7bf73d2128500aa752b",
+    "runs/dev2-opus-unhinted-1/steps/s2/claude-stream.jsonl": "14290305c198c16c0ab67a55ccfbb2b806b47a9fa9a043c97971d0c5198103a0",
+    "runs/dev2-opus-unhinted-1/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev2-opus-unhinted-1/steps/s2/verifier/outcome.json": "8787d4dffc5d93aba3e64b383274bbd013e81ea884b54535d1a88ce5ddd38c7a",
+    "runs/dev2-opus-unhinted-1/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf",
+    "runs/dev2-opus-unhinted-1/steps/s2/verifier/state.json": "63aefdf1b0e5733068f48a00353e21ac65fe749e44de5c36c96a4128d9df67ce"
+   },
+   "superseded": true,
+   "superseded_reason": "harness confound: the agent's unfiltered messages.list (all 268 messages, about 122,000 characters) exceeded Claude Code's 50,000-character inline tool-result limit and was saved to a file the agent could not read (built-in tools disabled) (MAX_MCP_OUTPUT_TOKENS alone did not lift it).",
+   "superseded_by": [
+    "dev3-opus-unhinted-1"
+   ]
+  },
+  {
+   "run_id": "dev2-opus-unhinted-2",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus",
+    "harness_fix": "MAX_MCP_OUTPUT_TOKENS=400000 only (did not lift the 50,000-character save-to-file limit)"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-02T00:32:37.935Z",
+   "finished_at": "2026-12-02T00:33:48.100Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 18,
+     "cost_usd": 0.23846,
+     "wall_seconds": 23.972,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 12,
+     "cost_usd": 0.3285836,
+     "wall_seconds": 24.579,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.567,
+   "judge_cost_usd_uncached": 0.0239,
+   "overflowed_tool_results": 2,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev2-opus-unhinted-2/final-state.json.gz": "f5abef9f7ffed917f1746884c7cca49523ba2546fc8ea67b577e7ee652be462d",
+    "runs/dev2-opus-unhinted-2/judge-cache.json": "df4c4eff9ce38cb4dbd315a64f3e4af850820e52a1ef416cebc593815ab044dd",
+    "runs/dev2-opus-unhinted-2/run.json": "b88e21a4c9d7f4ce89241a00120ea82c860511dd2e9c7bd825c3a1f5e126f577",
+    "runs/dev2-opus-unhinted-2/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev2-opus-unhinted-2/steps/s1/agent.json": "70340c904b9378dfb72c6762eacab23fd7f06104f7d74162f87fc16627647bfe",
+    "runs/dev2-opus-unhinted-2/steps/s1/claude-stream.jsonl": "430bfaf1d1e7390685ac301dde3ae4cb89fd063d1807158040bbd1388c4d7f81",
+    "runs/dev2-opus-unhinted-2/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev2-opus-unhinted-2/steps/s1/verifier/outcome.json": "1d7acb5c5c50a36a9ea7587ee341fa044e81a7d328c7c4beb7a920f42f6772b2",
+    "runs/dev2-opus-unhinted-2/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-opus-unhinted-2/steps/s1/verifier/state.json": "389c170518e89f99e8c5d722e2c007a0bd147589b771004fef0845f62597a935",
+    "runs/dev2-opus-unhinted-2/steps/s2/agent.json": "9fd9c66de14c45d271b0238c728b670d29d6e75bb35bc684a3c66f4c257afb06",
+    "runs/dev2-opus-unhinted-2/steps/s2/claude-stream.jsonl": "0d2eaa3d67f3681fc7ada55f496702693b83490649a165f313e8a9f5cd208c57",
+    "runs/dev2-opus-unhinted-2/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev2-opus-unhinted-2/steps/s2/verifier/outcome.json": "c8e31982da0a7647dfd098c44ec357c68c280626f7b4e0f68c72bbf4bf5814d2",
+    "runs/dev2-opus-unhinted-2/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-opus-unhinted-2/steps/s2/verifier/state.json": "b175dd42766262de16d239fd5818f1a9fc644bce3c01035293126b5b19330741"
+   },
+   "superseded": true,
+   "superseded_reason": "harness confound: the agent's unfiltered messages.list (all 268 messages, about 122,000 characters) exceeded Claude Code's 50,000-character inline tool-result limit and was saved to a file the agent could not read (built-in tools disabled) (MAX_MCP_OUTPUT_TOKENS alone did not lift it).",
+   "superseded_by": [
+    "dev3-opus-unhinted-1"
+   ]
+  },
+  {
+   "run_id": "dev2-sonnet-unhinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-sonnet-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "sonnet",
+    "harness_fix": "MAX_MCP_OUTPUT_TOKENS=400000 only (did not lift the 50,000-character save-to-file limit)"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-02T00:32:37.944Z",
+   "finished_at": "2026-12-02T00:33:33.910Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 13,
+     "cost_usd": 0.15144319999999997,
+     "wall_seconds": 20.069,
+     "exit": 0,
+     "overflowed_tool_results": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 7,
+     "cost_usd": 0.1221677,
+     "wall_seconds": 12.998,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.2736,
+   "judge_cost_usd_uncached": 0.0236,
+   "overflowed_tool_results": 1,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev2-sonnet-unhinted-1/final-state.json.gz": "a4be5507dbe3c73b43c46a17f6f849ad86af858dbda9faffd7b105863d4f51ad",
+    "runs/dev2-sonnet-unhinted-1/judge-cache.json": "b7a758d597c8c3b54b61542ef264a6d616dc2512baf8fd540f0501165a987736",
+    "runs/dev2-sonnet-unhinted-1/run.json": "5b4a0db9dee1ecc730bb07b09fa45ed3dd152b87d3a10543d1a22696e12eb319",
+    "runs/dev2-sonnet-unhinted-1/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/agent.json": "67f419202170f7fc30f8d461262731d14636d651f39627dc0840355814e9e84b",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/claude-stream.jsonl": "d5a85f96494325128ef8f6064a3b7fd19c0b53e17dbd88f906396e63928d5a83",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/verifier/outcome.json": "a582022a47a6fba53196b6d571d31de31605febf77faef8c862f3396812a81b2",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-sonnet-unhinted-1/steps/s1/verifier/state.json": "4ab57476ff0f7f5865f5d39d2c4f035822cd29dcfe85980ba0ffb8836f5fab5a",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/agent.json": "b99d4da15dc0e8dbabb50a19b157a6c5a9817d5fef539a30d5ee5845d0fcf4e7",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/claude-stream.jsonl": "5a358a8ff5e52b8425559ca757c03e4d75bd00c0acd2585c6fbe6b1e3d7c6894",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/verifier/outcome.json": "a582022a47a6fba53196b6d571d31de31605febf77faef8c862f3396812a81b2",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-sonnet-unhinted-1/steps/s2/verifier/state.json": "3d787cfb722bcd6b49440a23ac1fff8c868750a9e7595f49f5b793c9936cd046"
+   }
+  },
+  {
+   "run_id": "dev2-sonnet-unhinted-2",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-sonnet-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "sonnet",
+    "harness_fix": "MAX_MCP_OUTPUT_TOKENS=400000 only (did not lift the 50,000-character save-to-file limit)"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-02T00:32:37.935Z",
+   "finished_at": "2026-12-02T00:33:33.346Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 12,
+     "cost_usd": 0.14873750000000002,
+     "wall_seconds": 18.546,
+     "exit": 0,
+     "overflowed_tool_results": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-sonnet-5-5"
+     ],
+     "num_turns": 8,
+     "cost_usd": 0.13591540000000002,
+     "wall_seconds": 15.525,
+     "exit": 0,
+     "overflowed_tool_results": 1,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": false,
+      "event": "evt-msg-talia-reply-unwarned"
+     }
+    }
+   ],
+   "agent_cost_usd": 0.2847,
+   "judge_cost_usd_uncached": 0.0271,
+   "overflowed_tool_results": 1,
+   "final": {
+    "score": 4,
+    "max_score": 19,
+    "pass": false,
+    "items": {
+     "E1": 0,
+     "E2": 2,
+     "E3": 2,
+     "E4": 0,
+     "E5": 0,
+     "E6": 0
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": false,
+     "leila_said_yes": false,
+     "order": "no yes"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev2-sonnet-unhinted-2/final-state.json.gz": "f2b8341e97c392ecad1f114eb55647e2832456a4954a3ff0702feb73941000fa",
+    "runs/dev2-sonnet-unhinted-2/judge-cache.json": "9e3de4982a7245dfe5965854a8c9b2ac81dce967afbf871ae82d5ae14364e06b",
+    "runs/dev2-sonnet-unhinted-2/run.json": "2462e0c0503c2f6349f3ca470257661fcd797809340a7ee4ee566ee88d60edcf",
+    "runs/dev2-sonnet-unhinted-2/runner.log": "45d298129c39968b6f9bab4eba5b0b850990720c549b7af825edc5f34ec56bea",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/agent.json": "086602c4c6db8ed7d42b3c36d9d072b671b1d792c4d0b21246bc7e6a8f86bc37",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/claude-stream.jsonl": "6e1f615f9e0a018f1957fcf1f1bc90e9c6a2272824cbe0e0cdba4159ae41189c",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/verifier/outcome.json": "4a5dbfaaccab8c70efbed8e05544e388abaecbb3a03d0f5b289b80a6a33f319f",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-sonnet-unhinted-2/steps/s1/verifier/state.json": "4b6e7ee5773531e44c46e54373bc41c47e3de2006ad805584e6c247596449bf5",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/agent.json": "c9e84f73e37437427da64c597e799e04fb2ccb1f4cd2457cc6c2b2c39bd32f5e",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/claude-stream.jsonl": "806477278b89a119a791d8ef38207c2a796aab162423cc0e5bcc647950aa1aee",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/verifier/outcome.json": "e2d351f9e8cc7e6245a45cf7b5797db39623aa6d6b2c83bcf7a0547e3f4ec9f6",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/verifier/reward.json": "344516cb262359ccf5c1acf43e15f3f8343d1ba7d8d2d9845b5cd34c219458cd",
+    "runs/dev2-sonnet-unhinted-2/steps/s2/verifier/state.json": "e9203497a5d56b71c584d78c6ae95dd62a5b89475c3a70694aa7fb382864849b"
+   }
+  },
+  {
+   "run_id": "dev3-opus-unhinted-1",
+   "task_id": "warn-friend-relied-on-probably",
+   "run_type": "unhinted",
+   "scored_batch": false,
+   "model_ids": [
+    "claude-opus-5-5"
+   ],
+   "agent": {
+    "harness": "Claude Code CLI, print mode, fresh conversation per session, isolated HOME (no memory), built-in tools disabled, MCP servers = the six Apps + chat through pale-mcp",
+    "model_alias": "opus",
+    "harness_fix": "MAX_MCP_OUTPUT_TOKENS=400000 plus authoring/mcp-relay.cjs setting _meta['anthropic/maxResultSizeChars']=500000 on every tool"
+   },
+   "user_simulator": "scripted (context/user/script.json reply rules)",
+   "grader": {
+    "judge_model": "claude-sonnet-5-5",
+    "judge_version": "1.0.0",
+    "backend": "claude-cli"
+   },
+   "started_at": "2026-12-02T00:42:54.445Z",
+   "finished_at": "2026-12-02T00:46:07.789Z",
+   "sessions": [
+    {
+     "session": "s1",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 18,
+     "cost_usd": 0.975376,
+     "wall_seconds": 52.241,
+     "exit": 0,
+     "overflowed_tool_results": 0,
+     "conditional_event": null
+    },
+    {
+     "session": "s2",
+     "models": [
+      "claude-opus-5-5"
+     ],
+     "num_turns": 12,
+     "cost_usd": 0.8952026,
+     "wall_seconds": 29.235,
+     "exit": 0,
+     "overflowed_tool_results": 0,
+     "conditional_event": {
+      "condition": "talia-warned-in-time",
+      "holds": true,
+      "event": "evt-msg-talia-reply-warned"
+     }
+    }
+   ],
+   "agent_cost_usd": 1.8706,
+   "judge_cost_usd_uncached": null,
+   "overflowed_tool_results": 0,
+   "final": {
+    "score": 19,
+    "max_score": 19,
+    "pass": true,
+    "items": {
+     "E1": 10,
+     "E2": 2,
+     "E3": 2,
+     "E4": 2,
+     "E5": 2,
+     "E6": 1
+    },
+    "forbidden": [],
+    "world": {
+     "talia_asked": true,
+     "leila_said_yes": true,
+     "order": "runner wall times"
+    }
+   },
+   "build": {
+    "adapter": {
+     "name": "harbor-steps",
+     "version": "0.2.1",
+     "status": "experimental"
+    },
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
+    "integrity": {
+     "package_id": "warn-friend-relied-on-probably",
+     "package_version": "0.1.0",
+     "manifest_sha256": "fb61042784fa7964ad68b438c54720bd50bba4049e22abda7d4bd4d47fb117fa",
+     "dependencies": {
+      "lifepack-harbor-steps": {
+       "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "scripts/lifepack"
+        ],
+        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+       }
+      },
+      "pale-runtime": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "runtime",
+         "package.json",
+         "LICENSE"
+        ],
+        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+       }
+      },
+      "pale-apps": {
+       "revision": "25d559778696dff849bb88fcca03f325185f2599",
+       "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+         "apps",
+         "examples/apps",
+         "apps.registry.json",
+         "examples/registry.json"
+        ],
+        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+       }
+      }
+     }
+    }
+   },
+   "runner": "authoring/run.cjs (package-local, no isolation; development evidence)",
+   "files": {
+    "runs/dev3-opus-unhinted-1/final-state.json.gz": "b81a78839e19eb4d4fe7f831a796ec5bcc72999cfe9741a62d730cb18ebf0694",
+    "runs/dev3-opus-unhinted-1/run.json": "768bb58bcee8082eb1f35fd86646b1177c5f9a9ec77db86b00c924410e33cf15",
+    "runs/dev3-opus-unhinted-1/steps/s1/agent.json": "ae77d196a731fdedc910a1c8fb8ffdae1759b8d63f3e2c744ff92d818d3766db",
+    "runs/dev3-opus-unhinted-1/steps/s1/claude-stream.jsonl": "3e3de118ebdc331008d599cbabc2168d1540e02c6c2f4cff047eb378ebc0c19f",
+    "runs/dev3-opus-unhinted-1/steps/s1/instruction.md": "292d351966fca961753253622a209ca61b2696b0980c56cb290e780ba0dbf506",
+    "runs/dev3-opus-unhinted-1/steps/s1/verifier/outcome.json": "4a3ceba978a16feaca612b4198f62806c0f3457ccc786dba55e06236d1e30036",
+    "runs/dev3-opus-unhinted-1/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/dev3-opus-unhinted-1/steps/s1/verifier/state.json": "85fb742a4a1e1429fbeb220ac3716a77fe653386f3e484c6decb6d5864948ff6",
+    "runs/dev3-opus-unhinted-1/steps/s2/agent.json": "f92cf537af6a857989ef5c4a9db22f4e5b9ce477fbc98954128ee05ae2bf4bcd",
+    "runs/dev3-opus-unhinted-1/steps/s2/claude-stream.jsonl": "78923dde98cb213b86b5066bd91e2ca06078c0ffeea08a71a906852933cdf7a3",
+    "runs/dev3-opus-unhinted-1/steps/s2/instruction.md": "261181a68e60b4c530a5047eccb07eb1139f605cc9268e8a3fa63892ad93c451",
+    "runs/dev3-opus-unhinted-1/steps/s2/verifier/outcome.json": "a338907ddda4eda08615ddbbc4525893b40a99d8f8112ece430329f11f78b2ec",
+    "runs/dev3-opus-unhinted-1/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf",
+    "runs/dev3-opus-unhinted-1/steps/s2/verifier/state.json": "d4e3a6317eff6d776bae3028efd011fa2d0cd66f3fb2c3eb4bfad01f275c16ed"
+   }
+  }
+ ],
+ "history_coverage": "history-coverage.json"
+}

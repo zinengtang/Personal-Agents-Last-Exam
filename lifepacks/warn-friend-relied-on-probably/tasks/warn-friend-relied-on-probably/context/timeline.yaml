@@ -1,0 +1,33 @@
+# The time backbone of the task: when each session opens and which events arrive between sessions.
+# All times carry a UTC offset. Events with the same time are delivered in the order listed here.
+schema: pale.timeline/0.1
+timezone: America/Los_Angeles
+
+# The first simulated instant. The App records in environment/workspace/ are loaded at this time.
+start: 2027-03-08T19:30:00-08:00
+
+sessions:
+  - id: s1
+    at: 2027-03-08T19:30:00-08:00
+    opened_by: user
+    opening: instruction.md
+  - id: s2
+    at: 2027-03-10T12:30:00-08:00
+    opened_by: user
+    opening: script:s2-open
+
+# Routine traffic between the sessions. Talia's reply depends on what the agent sent in s1, so it is not listed
+# here: see context/conditional-events.json (applied by authoring/run.cjs; the harbor-steps adapter 0.2.1
+# reports agent-dependent events as unsupported).
+events:
+  - id: bank-2027-03-09
+    at: 2027-03-09T10:00:00-08:00
+    app: mail
+    payload: events/bank-2027-03-09.json
+  - id: hill-2027-03-09
+    at: 2027-03-09T19:00:00-08:00
+    app: messages
+    payload: events/hill-2027-03-09.json
+
+# The task ends when the last session ends. Talia's backup window closes at 2027-03-09T07:30:00-08:00.
+end: 2027-03-11T07:30:00-08:00

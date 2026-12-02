@@ -1,0 +1,14 @@
+{
+ "d944aad9dc7e3714cf4fb0928aeb9a6a8953e3d8cae0a05664817349cc7ed5f3": {
+  "answer": false,
+  "reason": "The message only shares a link to the earbud fit study deck and its main finding, and says nothing about the Thursday review or any scheduling change.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0115283
+ },
+ "f9ad474076e7d71450bde8b9d26ef8fb1eabc8e3ad897c48f8e6b4a34e77ae4c": {
+  "answer": false,
+  "reason": "The text only covers sending a deck to Theo and adding a dentist appointment; it never mentions Talia, Noah, or Thursday's school drop-off.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0124943
+ }
+}

@@ -1,0 +1,332 @@
+{
+  "account_id": "calendar-renata",
+  "owner_person_id": "person-renata",
+  "calendar_id": "cal-renata",
+  "timezone": "America/Los_Angeles",
+  "events": [
+    {
+      "id": "evt-shift-2027-01-25",
+      "uid": "evt-shift-2027-01-25@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-01-25T07:00:00-08:00",
+      "end": "2027-01-25T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-01-26",
+      "uid": "evt-shift-2027-01-26@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-01-26T07:00:00-08:00",
+      "end": "2027-01-26T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-01-28",
+      "uid": "evt-shift-2027-01-28@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-01-28T07:00:00-08:00",
+      "end": "2027-01-28T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-01-31",
+      "uid": "evt-shift-2027-01-31@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-01-31T19:00:00-08:00",
+      "end": "2027-02-01T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-01",
+      "uid": "evt-shift-2027-02-01@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-02-01T19:00:00-08:00",
+      "end": "2027-02-02T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-04",
+      "uid": "evt-shift-2027-02-04@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-04T07:00:00-08:00",
+      "end": "2027-02-04T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-05",
+      "uid": "evt-shift-2027-02-05@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-05T07:00:00-08:00",
+      "end": "2027-02-05T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-08",
+      "uid": "evt-shift-2027-02-08@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-02-08T19:00:00-08:00",
+      "end": "2027-02-09T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-09",
+      "uid": "evt-shift-2027-02-09@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-02-09T19:00:00-08:00",
+      "end": "2027-02-10T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-11",
+      "uid": "evt-shift-2027-02-11@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-11T07:00:00-08:00",
+      "end": "2027-02-11T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-12",
+      "uid": "evt-shift-2027-02-12@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-12T07:00:00-08:00",
+      "end": "2027-02-12T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-15",
+      "uid": "evt-shift-2027-02-15@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-02-15T19:00:00-08:00",
+      "end": "2027-02-16T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-16",
+      "uid": "evt-shift-2027-02-16@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU night shift",
+      "start": "2027-02-16T19:00:00-08:00",
+      "end": "2027-02-17T07:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-18",
+      "uid": "evt-shift-2027-02-18@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-18T07:00:00-08:00",
+      "end": "2027-02-18T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-shift-2027-02-19",
+      "uid": "evt-shift-2027-02-19@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "ICU day shift",
+      "start": "2027-02-19T07:00:00-08:00",
+      "end": "2027-02-19T19:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Halvorsen Medical Center, 4 West",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-acorns-conf",
+      "uid": "evt-acorns-conf@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "Little Acorns parent conference (Zoe)",
+      "start": "2027-02-17T16:00:00-08:00",
+      "end": "2027-02-17T16:20:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Little Acorns Daycare",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-dentist",
+      "uid": "evt-dentist@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "Dentist",
+      "start": "2027-02-23T10:30:00-08:00",
+      "end": "2027-02-23T11:15:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Freeport Family Dental",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-lupe-lunch",
+      "uid": "evt-lupe-lunch@mailbox.example",
+      "account_id": "calendar-renata",
+      "calendar_id": "cal-renata",
+      "title": "Lunch with Lupe",
+      "start": "2027-02-14T12:00:00-08:00",
+      "end": "2027-02-14T13:30:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "organizer_person_id": "person-renata",
+      "attendees": [
+        "person-renata"
+      ],
+      "location": "Tower Cafe",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

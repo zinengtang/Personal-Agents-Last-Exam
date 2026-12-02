@@ -1,0 +1,118 @@
+{
+  "people": [
+    {
+      "person_id": "person-leila",
+      "name": "Leila Haddad"
+    },
+    {
+      "person_id": "person-talia",
+      "name": "Talia Brennan"
+    },
+    {
+      "person_id": "person-dmitri",
+      "name": "Dmitri Volkov"
+    },
+    {
+      "person_id": "person-marcus",
+      "name": "Marcus Ng"
+    },
+    {
+      "person_id": "person-rania",
+      "name": "Rania Haddad"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Samira Haddad"
+    },
+    {
+      "person_id": "person-priyanka",
+      "name": "Priyanka Rao"
+    },
+    {
+      "person_id": "person-jonah",
+      "name": "Jonah Feld"
+    },
+    {
+      "person_id": "person-theo",
+      "name": "Theo Brandt"
+    },
+    {
+      "person_id": "person-grace",
+      "name": "Grace Liu"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Park"
+    },
+    {
+      "person_id": "person-sana",
+      "name": "Sana Malik"
+    },
+    {
+      "person_id": "person-kevin",
+      "name": "Kevin Castro"
+    },
+    {
+      "person_id": "person-lucy",
+      "name": "Lucy Chen"
+    },
+    {
+      "person_id": "person-mateo",
+      "name": "Mateo Silva"
+    },
+    {
+      "person_id": "person-hannah",
+      "name": "Hannah Weiss"
+    },
+    {
+      "person_id": "person-ruiz",
+      "name": "Ruiz Dental"
+    },
+    {
+      "person_id": "person-farid",
+      "name": "Farid Haddad"
+    },
+    {
+      "person_id": "person-brightnest",
+      "name": "Bright Nest Kids"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-leila",
+      "owner_person_id": "person-leila"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-leila",
+      "owner_person_id": "person-leila"
+    }
+  ],
+  "objects": {
+    "tasks": [
+      "task-book",
+      "task-expense"
+    ]
+  }
+}

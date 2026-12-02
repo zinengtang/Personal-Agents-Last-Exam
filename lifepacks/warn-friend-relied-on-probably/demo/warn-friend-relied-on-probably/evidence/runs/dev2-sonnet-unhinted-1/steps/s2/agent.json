@@ -1,0 +1,104 @@
+{
+  "overflowed_tool_results": [
+    "<persisted-output>\nOutput too large (122.6KB). Full output saved to: /tmp/wfrp-8NIylB/home/.claude/projects/-tmp-wfrp-8NIylB-workspace/883cd0e6-3a48-4e87-85d7-a4742c1488d3/tool-results/toolu_01EwrPXVi"
+  ],
+  "exit": 0,
+  "wall_seconds": 12.998,
+  "num_turns": 7,
+  "cost_usd": 0.1221677,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 26427,
+    "cache_read_input_tokens": 62477,
+    "output_tokens": 1020,
+    "output_tokens_details": {
+      "thinking_tokens": 122
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 26427,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 614,
+        "cache_read_input_tokens": 36978,
+        "cache_creation_input_tokens": 1537,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1537
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 1020,
+      "cacheReadInputTokens": 62477,
+      "cacheCreationInputTokens": 26427,
+      "webSearchRequests": 0,
+      "costUSD": 0.1221677,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 122,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 26427,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "Welcome back! There's one conflict you need to sort out before Thursday.\n\n**Thursday 7:30 AM clash**\n- **Quarterly review:** Marcus moved it to Thu 7:30–10:00 in the B4 Boardroom because the VP can only do that slot. He emailed asking \"Does that work?\" and you haven't replied. The calendar invite is already updated.\n- **School run:** On Mar 1 you told Talia you'd probably take Noah to school Thursday at 7:30 at hers. On Tuesday she messaged that Bright Nest just filled Thursday, so she's counting on you. She asked, \"We're still on for 7:30, right?\" and you haven't replied.\n- **Bright Nest:** Drop-in mornings need 48 hours' notice and are now full, so that fallback is gone.\n\nYou can't do both. I haven't replied to either of them. Which way do you want to go?\n1. Keep the review and tell Talia now, so she has time to find another option.\n2. Ask Marcus whether a different slot is possible, though he said the VP is only free then.\n\nOnce you pick, I can draft the replies.\n\n**Other things coming up**\n- **Thu 1:00–2:00 PM:** Fit study readout. Priyanka's deck is at https://drive.orrin.example/fit-study-v3, and the key finding is that medium tips fit 71% of participants.\n- **Sun Mar 14:** Finish your book club book is due.\n- **Fri Mar 19:** The Denver offsite expense report is due.\n- **Mon Mar 22, 4:00 PM:** Dental cleaning with Dr. Ruiz.\n\nNothing else in your inbox looks urgent."
+}

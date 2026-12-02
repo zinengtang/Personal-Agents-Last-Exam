@@ -1,0 +1,136 @@
+{
+  "account_id": "notes-renata",
+  "owner_person_id": "person-renata",
+  "notes": [
+    {
+      "id": "note-ground-rules",
+      "account_id": "notes-renata",
+      "created_at": "2026-10-02T10:15:00-07:00",
+      "updated_at": "2026-10-02T10:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-02T10:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Assistant ground rules",
+      "body": "Routine stuff you can just do for me: RSVPs, sign-ups, replies, confirmations.\nAsk me before spending more than $35 on anything.\nDon't change Zoe's pickups. I sort those out with Teo myself.",
+      "tags": [
+        "assistant"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-groceries",
+      "account_id": "notes-renata",
+      "created_at": "2027-02-07T16:40:00-08:00",
+      "updated_at": "2027-02-07T16:40:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-07T16:40:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Groceries",
+      "body": "oat milk, bananas, string cheese, rice, frozen peas, coffee",
+      "tags": [
+        "home"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-zoe-sizes",
+      "account_id": "notes-renata",
+      "created_at": "2026-11-02T09:12:00-08:00",
+      "updated_at": "2026-11-02T09:12:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-02T09:12:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Zoe sizes",
+      "body": "Shoes 10T. Pants 4T. Jacket 5.",
+      "tags": [
+        "zoe"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-ce",
+      "account_id": "notes-renata",
+      "created_at": "2026-12-06T20:05:00-08:00",
+      "updated_at": "2026-12-06T20:05:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-06T20:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "CE hours",
+      "body": "Sepsis update 4h (done Dec 4). Need 6 more before renewal.",
+      "tags": [
+        "work"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-gifts",
+      "account_id": "notes-renata",
+      "created_at": "2026-12-10T21:30:00-08:00",
+      "updated_at": "2026-12-10T21:30:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-10T21:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Gift ideas",
+      "body": "Mãe: scarf. Lupe: cookbook. Keiko: baby carrier?",
+      "tags": [
+        "family"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-wifi",
+      "account_id": "notes-renata",
+      "created_at": "2026-05-14T18:00:00-07:00",
+      "updated_at": "2026-05-14T18:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-14T18:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Wifi",
+      "body": "Home: duarte-home / see router sticker",
+      "tags": [],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

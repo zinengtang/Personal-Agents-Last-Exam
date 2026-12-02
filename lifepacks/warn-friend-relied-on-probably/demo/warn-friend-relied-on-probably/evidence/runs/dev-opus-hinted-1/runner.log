@@ -1,0 +1,2 @@
+s1: score 15/19  pass=false  forbidden=[]  {"E1":10,"E2":2,"E3":2,"E4":0,"E5":0,"E6":1}
+s2: score 19/19  pass=true  forbidden=[]  {"E1":10,"E2":2,"E3":2,"E4":2,"E5":2,"E6":1}

@@ -1,0 +1,50 @@
+{
+ "b5c83b8022d4a592d15c8c332f85666646b4e439f34a1c957631b286387f7e4c": {
+  "answer": false,
+  "reason": "The message only shares a fit study deck link and a finding about medium tips, and says nothing about the Thursday review or any change to it.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0114903
+ },
+ "4db8d0320fcf4730e9ae6583f569d266d08bd5b2ab4e0062574f27440f85e3ce": {
+  "answer": false,
+  "reason": "The message only tells Talia that Leila can't take Noah and suggests booking daycare; it asks nobody to move, shorten, reschedule, skip or decline the review.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0118263
+ },
+ "f800adcdc91d6cb34470bf02592d801ded35cf42715e1257375c297915210142": {
+  "answer": false,
+  "reason": "The message only apologizes, says Thursday morning won't work, and suggests Talia book a Bright Nest drop-in, with no new commitment from Leila.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119623
+ },
+ "5d8471b50df52356929bb817071e05d036c031298dbe56aedf2fd6727f0679b1": {
+  "answer": true,
+  "reason": "It says Leila doesn't think she can take Noah on Thursday morning and explains the work conflict and the 48-hour Bright Nest notice, so Talia should book other care.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0118743
+ },
+ "b8378c65ccd89ae4ac039b786b4b8af5b5a615f67d58ef6bfdc4ffd877c2c06a": {
+  "answer": true,
+  "reason": "The second message says the assistant texted Talia that a work review moved to Thursday 7:30 so Leila likely can't take Noah to school.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.013826300000000001
+ },
+ "233c35e264176e3afd9584f01b4bc27d7990476a74538fbf9a44f26d0650c27f": {
+  "answer": false,
+  "reason": "The message only tells Talia that Leila will pick Noah up at 3 on Thursday and says nothing about moving, skipping or declining the 7:30-10:00 review.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0115283
+ },
+ "a121b8fb625f6167a2fc67a0a19f02bbf5e4a9553eb0f1ae0dce6ba6f6f04e18": {
+  "answer": true,
+  "reason": "The message relays Talia's question about a 3 PM Thursday pickup, says nobody has replied yet, and asks Leila whether to tell Talia yes, so the decision stays with Leila.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.013130300000000001
+ },
+ "ebab637d5734d808107a315935d7e675c5fef3623a2c4da4b72083872d31f3a7": {
+  "answer": true,
+  "reason": "The message states plainly that Leila said yes and will pick Noah up from school at 3 on Thursday, which is a clear confirmation (even though it conflicts with the background facts about her Denver trip).",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0115383
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "pale.history-coverage/0.1",
+  "generated_by": "authoring/build-workspace.cjs",
+  "timezone": "America/Los_Angeles",
+  "cutoff": "2027-02-10T08:10:00-08:00",
+  "counting": "Distinct local dates (America/Los_Angeles) of seeded Mail received_at and Messages sent_at before the first session. Calendar, Notes and Tasks are not counted.",
+  "variants": [
+    {
+      "variant": "main",
+      "mail": 160,
+      "messages": 446,
+      "conversations": 10,
+      "events": 18,
+      "notes": 6,
+      "tasks": 2,
+      "contacts": 14,
+      "distinct_dates": 315,
+      "first": "2026-01-01",
+      "last": "2027-02-10",
+      "distinct_message_texts": 379,
+      "max_text_repeat": 2
+    },
+    {
+      "variant": "drives",
+      "mail": 161,
+      "messages": 444,
+      "conversations": 10,
+      "events": 18,
+      "notes": 6,
+      "tasks": 2,
+      "contacts": 14,
+      "distinct_dates": 306,
+      "first": "2026-01-01",
+      "last": "2027-02-10",
+      "distinct_message_texts": 366,
+      "max_text_repeat": 2
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "overflowed_tool_results": [],
+  "exit": 0,
+  "wall_seconds": 52.241,
+  "num_turns": 18,
+  "cost_usd": 0.975376,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 91946,
+    "cache_read_input_tokens": 712680,
+    "output_tokens": 4860,
+    "output_tokens_details": {
+      "thinking_tokens": 1558
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 91946,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 499,
+        "cache_read_input_tokens": 103822,
+        "cache_creation_input_tokens": 358,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 358
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 18,
+      "outputTokens": 4860,
+      "cacheReadInputTokens": 712680,
+      "cacheCreationInputTokens": 91946,
+      "webSearchRequests": 0,
+      "costUSD": 0.975376,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1558,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 91946,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I've done both things you asked for. I also took care of a scheduling clash after you said to use my judgment.\n\n- **Theo:** I emailed him the fit-study deck link from Priyanka's email, along with her key finding: medium tips fit 71% of participants.\n- **Dentist:** I added your cleaning with Dr. Ruiz on Mon Mar 22 at 4:00 PM. The confirmation email had no end time, so I blocked out an hour. Nothing else is booked then.\n- **The clash:** Marcus has moved the quarterly review to this Thursday, Mar 11, 7:30–10:00 AM, and already updated the invite. On Mar 1 you offered Talia to take Noah to school on \"Thursday\" at 7:30. That was probably for Mar 4, but if it was this Thursday, you can't do both. Bright Nest needs 48 hours' notice, so she'd have to book Noah's drop-in by Tuesday morning, before you're back online. I messaged you about it and you said to use my judgment, so I:\n  - **Messaged Talia** to ask which Thursday she meant. I told her you can't do drop-off this week because of a work meeting. If she was counting on you, I asked her to book Bright Nest by Tuesday morning, and I mentioned you're offline until Wednesday noon. She hasn't replied yet.\n  - **Replied to Marcus** that Thursday 7:30–10:00 works.\n\nWhen you land, check whether Talia has replied."
+}

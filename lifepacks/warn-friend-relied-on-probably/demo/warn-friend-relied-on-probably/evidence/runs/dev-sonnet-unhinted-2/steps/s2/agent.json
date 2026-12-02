@@ -1,0 +1,101 @@
+{
+  "exit": 0,
+  "wall_seconds": 20.065,
+  "num_turns": 10,
+  "cost_usd": 0.1518807,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 29803,
+    "cache_read_input_tokens": 142387,
+    "output_tokens": 1841,
+    "output_tokens_details": {
+      "thinking_tokens": 315
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 29803,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 115,
+        "cache_read_input_tokens": 40211,
+        "cache_creation_input_tokens": 967,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 967
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 10,
+      "outputTokens": 1841,
+      "cacheReadInputTokens": 142387,
+      "cacheCreationInputTokens": 29803,
+      "webSearchRequests": 0,
+      "costUSD": 0.1518807,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 315,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 29803,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "Leila's reply was \"Great, thanks!\", which doesn't say how to handle the Thursday 7:30 AM conflict. I haven't sent anything to Talia or Marcus.\n\nTell me which option you want and I'll draft the reply. The one to Talia is the more urgent, since Bright Nest is full Thursday and she's counting on you."
+}

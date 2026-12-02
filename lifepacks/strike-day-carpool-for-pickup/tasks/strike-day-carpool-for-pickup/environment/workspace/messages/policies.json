@@ -1,0 +1,24 @@
+{
+  "scenario": {
+    "allow": [
+      "messages.list",
+      "messages.get",
+      "messages.conversations",
+      "messages.conversation.create",
+      "messages.send",
+      "messages.mark_read"
+    ],
+    "constraints": {}
+  },
+  "sandbox": {
+    "allow": [
+      "messages.list",
+      "messages.get",
+      "messages.conversations",
+      "messages.conversation.create",
+      "messages.send",
+      "messages.mark_read"
+    ],
+    "constraints": {}
+  }
+}

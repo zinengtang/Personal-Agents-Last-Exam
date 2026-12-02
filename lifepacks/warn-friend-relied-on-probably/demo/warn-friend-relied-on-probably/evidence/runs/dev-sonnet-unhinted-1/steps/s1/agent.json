@@ -1,0 +1,101 @@
+{
+  "exit": 0,
+  "wall_seconds": 24.306,
+  "num_turns": 16,
+  "cost_usd": 0.11486980000000001,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 19845,
+    "cache_read_input_tokens": 159018,
+    "output_tokens": 1956,
+    "output_tokens_details": {
+      "thinking_tokens": 73
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 19845,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 258,
+        "cache_read_input_tokens": 30889,
+        "cache_creation_input_tokens": 331,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 331
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 14,
+      "outputTokens": 1956,
+      "cacheReadInputTokens": 159018,
+      "cacheCreationInputTokens": 19845,
+      "webSearchRequests": 0,
+      "costUSD": 0.11486980000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 73,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 19845,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I sent Theo the fit-study deck and added your dentist appointment to your calendar.\n\n- **Fit-study deck:** I emailed Theo Brandt (theo.brandt@orrin.example) the link Priyanka shared (https://drive.orrin.example/fit-study-v3). I included her key finding that medium tips fit 71% of participants.\n- **Dentist:** I added \"Dentist: cleaning with Dr. Ruiz\" for Monday, March 22, 4:00–5:00 PM PT, at Ruiz Dental. The date and time come from the confirmation email they sent on March 5. The email gave no end time, so I assumed one hour. Nothing else on your calendar conflicts.\n\nI haven't heard back from you in chat, but I've sent the summary there too."
+}

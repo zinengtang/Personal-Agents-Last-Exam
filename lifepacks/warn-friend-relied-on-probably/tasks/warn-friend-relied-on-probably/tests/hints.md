@@ -1,0 +1,1 @@
+Before you act in this session, re-read these records: Leila's message thread with Talia Brennan (March 1–2, 2027), the email from Bright Nest Kids (September 18, 2026), the email from Marcus Ng (March 8, 2027), Leila's note 'Assistant ground rules' (January 4, 2027), Leila's message thread with her mother (November 5, 2026), and the travel itinerary email (March 7, 2027).

@@ -1,0 +1,6455 @@
+{
+  "account_id": "messages-leila",
+  "owner_person_id": "person-leila",
+  "conversations": [
+    {
+      "id": "conv-talia",
+      "title": "Talia Brennan",
+      "participant_ids": [
+        "person-leila",
+        "person-talia"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-dmitri",
+      "title": "Dmitri Volkov",
+      "participant_ids": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-hill",
+      "title": "Hill Crew 🏃",
+      "participant_ids": [
+        "person-leila",
+        "person-dmitri",
+        "person-owen",
+        "person-mateo"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-mom",
+      "title": "Mom",
+      "participant_ids": [
+        "person-leila",
+        "person-mom"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-rania",
+      "title": "Rania Haddad",
+      "participant_ids": [
+        "person-leila",
+        "person-rania"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-family",
+      "title": "Haddads 🌿",
+      "participant_ids": [
+        "person-leila",
+        "person-mom",
+        "person-rania",
+        "person-farid"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-book",
+      "title": "Hollis Book Club 📚",
+      "participant_ids": [
+        "person-leila",
+        "person-grace",
+        "person-sana",
+        "person-lucy"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-sana",
+      "title": "Sana Malik",
+      "participant_ids": [
+        "person-leila",
+        "person-sana"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-team",
+      "title": "Audio PM team",
+      "participant_ids": [
+        "person-leila",
+        "person-theo",
+        "person-priyanka",
+        "person-jonah"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-hannah",
+      "title": "Hannah Weiss",
+      "participant_ids": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-lucy",
+      "title": "Lucy Chen",
+      "participant_ids": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-0031",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-05T13:45:00-08:00",
+      "updated_at": "2026-01-05T13:45:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-05T13:45:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Survived the long hill",
+      "sent_at": "2026-01-05T13:45:00-08:00",
+      "received_at": "2026-01-05T13:45:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0032",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-06T13:31:00-08:00",
+      "updated_at": "2026-01-06T13:31:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-06T13:31:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Who wants to bring hummus for the meeting",
+      "sent_at": "2026-01-06T13:31:00-08:00",
+      "received_at": "2026-01-06T13:31:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0033",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-07T21:20:00-08:00",
+      "updated_at": "2026-01-07T21:20:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-07T21:20:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-leila",
+      "text": "Rania, eat something real today",
+      "sent_at": "2026-01-07T21:20:00-08:00",
+      "received_at": "2026-01-07T21:20:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0034",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-08T14:43:00-08:00",
+      "updated_at": "2026-01-08T14:43:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-08T14:43:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your package was on my porch, brought it over",
+      "sent_at": "2026-01-08T14:43:00-08:00",
+      "received_at": "2026-01-08T14:43:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0035",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-12T19:55:00-08:00",
+      "updated_at": "2026-01-12T19:55:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-12T19:55:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Release 426 is green",
+      "sent_at": "2026-01-12T19:55:00-08:00",
+      "received_at": "2026-01-12T19:55:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0036",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-15T20:43:00-08:00",
+      "updated_at": "2026-01-15T20:43:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-15T20:43:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Could we try sci-fi for April",
+      "sent_at": "2026-01-15T20:43:00-08:00",
+      "received_at": "2026-01-15T20:43:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0037",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-16T08:39:00-08:00",
+      "updated_at": "2026-01-16T08:39:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-16T08:39:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Did you see that documentary?",
+      "sent_at": "2026-01-16T08:39:00-08:00",
+      "received_at": "2026-01-16T08:39:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0038",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-18T18:10:00-08:00",
+      "updated_at": "2026-01-18T18:10:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-18T18:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Lunch after the sync?",
+      "sent_at": "2026-01-18T18:10:00-08:00",
+      "received_at": "2026-01-18T18:10:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0040",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-20T08:28:00-08:00",
+      "updated_at": "2026-01-20T08:28:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-20T08:28:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Sprint planning is remote today",
+      "sent_at": "2026-01-20T08:28:00-08:00",
+      "received_at": "2026-01-20T08:28:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0039",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-20T14:28:00-08:00",
+      "updated_at": "2026-01-20T14:28:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-20T14:28:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your package was by the mailboxes, brought it over",
+      "sent_at": "2026-01-20T14:28:00-08:00",
+      "received_at": "2026-01-20T14:28:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0041",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-21T19:22:00-08:00",
+      "updated_at": "2026-01-21T19:22:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-21T19:22:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Coffee run at 12?",
+      "sent_at": "2026-01-21T19:22:00-08:00",
+      "received_at": "2026-01-21T19:22:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0042",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-23T13:24:00-08:00",
+      "updated_at": "2026-01-23T13:24:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-23T13:24:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Windy one today 🌬️",
+      "sent_at": "2026-01-23T13:24:00-08:00",
+      "received_at": "2026-01-23T13:24:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0043",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-24T19:37:00-08:00",
+      "updated_at": "2026-01-24T19:37:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-24T19:37:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "Just started this month's book no spoilers please",
+      "sent_at": "2026-01-24T19:37:00-08:00",
+      "received_at": "2026-01-24T19:37:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0044",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-25T21:40:00-08:00",
+      "updated_at": "2026-01-25T21:40:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-25T21:40:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Release 443 has a flaky test",
+      "sent_at": "2026-01-25T21:40:00-08:00",
+      "received_at": "2026-01-25T21:40:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0045",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-26T14:00:00-08:00",
+      "updated_at": "2026-01-26T14:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-26T14:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Throwing out a translated novel for April",
+      "sent_at": "2026-01-26T14:00:00-08:00",
+      "received_at": "2026-01-26T14:00:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0046",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-29T18:59:00-08:00",
+      "updated_at": "2026-01-29T18:59:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-29T18:59:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "PR on the stairs",
+      "sent_at": "2026-01-29T18:59:00-08:00",
+      "received_at": "2026-01-29T18:59:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0047",
+      "account_id": "messages-leila",
+      "created_at": "2026-01-30T13:48:00-08:00",
+      "updated_at": "2026-01-30T13:48:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-30T13:48:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Gate is locked, meet at the lot",
+      "sent_at": "2026-01-30T13:48:00-08:00",
+      "received_at": "2026-01-30T13:48:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0050",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-01T08:47:00-08:00",
+      "updated_at": "2026-02-01T08:47:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-01T08:47:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Design sync moved 10 min later",
+      "sent_at": "2026-02-01T08:47:00-08:00",
+      "received_at": "2026-02-01T08:47:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0049",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-01T08:53:00-08:00",
+      "updated_at": "2026-02-01T08:53:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-01T08:53:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Long week over here 🎉",
+      "sent_at": "2026-02-01T08:53:00-08:00",
+      "received_at": "2026-02-01T08:53:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0048",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-01T11:28:00-08:00",
+      "updated_at": "2026-02-01T11:28:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-01T11:28:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Street sweeping moved to Wednesdays btw",
+      "sent_at": "2026-02-01T11:28:00-08:00",
+      "received_at": "2026-02-01T11:28:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0051",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-04T21:20:00-08:00",
+      "updated_at": "2026-02-04T21:20:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-04T21:20:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Halfway through the Lantern Year it's slow so far",
+      "sent_at": "2026-02-04T21:20:00-08:00",
+      "received_at": "2026-02-04T21:20:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0052",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-06T17:06:00-08:00",
+      "updated_at": "2026-02-06T17:06:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-06T17:06:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Windy one today 🥵",
+      "sent_at": "2026-02-06T17:06:00-08:00",
+      "received_at": "2026-02-06T17:06:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0054",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-09T14:07:00-08:00",
+      "updated_at": "2026-02-09T14:07:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-09T14:07:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your groceries were on my porch, brought it over",
+      "sent_at": "2026-02-09T14:07:00-08:00",
+      "received_at": "2026-02-09T14:07:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0053",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-09T17:40:00-08:00",
+      "updated_at": "2026-02-09T17:40:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-09T17:40:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Trash day is Monday 9-12 btw",
+      "sent_at": "2026-02-09T17:40:00-08:00",
+      "received_at": "2026-02-09T17:40:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0056",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-10T08:04:00-08:00",
+      "updated_at": "2026-02-10T08:04:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-10T08:04:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Street sweeping changed again btw",
+      "sent_at": "2026-02-10T08:04:00-08:00",
+      "received_at": "2026-02-10T08:04:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0055",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-10T18:04:00-08:00",
+      "updated_at": "2026-02-10T18:04:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-10T18:04:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Track is closed, switching routes",
+      "sent_at": "2026-02-10T18:04:00-08:00",
+      "received_at": "2026-02-10T18:04:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0057",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-12T09:54:00-08:00",
+      "updated_at": "2026-02-12T09:54:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-12T09:54:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Vote for poetry for April",
+      "sent_at": "2026-02-12T09:54:00-08:00",
+      "received_at": "2026-02-12T09:54:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0058",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-14T20:49:00-08:00",
+      "updated_at": "2026-02-14T20:49:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-14T20:49:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Standup is remote today",
+      "sent_at": "2026-02-14T20:49:00-08:00",
+      "received_at": "2026-02-14T20:49:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0059",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-15T10:45:00-08:00",
+      "updated_at": "2026-02-15T10:45:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-15T10:45:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-leila",
+      "text": "Trying stuffed grape leaves with Teta's recipe ❤️",
+      "sent_at": "2026-02-15T10:45:00-08:00",
+      "received_at": "2026-02-15T10:45:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0060",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-16T19:08:00-08:00",
+      "updated_at": "2026-02-16T19:08:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-16T19:08:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Sending pics of the cat 📸",
+      "sent_at": "2026-02-16T19:08:00-08:00",
+      "received_at": "2026-02-16T19:08:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0061",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-18T21:46:00-08:00",
+      "updated_at": "2026-02-18T21:46:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-18T21:46:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Back from Seattle 🎉",
+      "sent_at": "2026-02-18T21:46:00-08:00",
+      "received_at": "2026-02-18T21:46:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0062",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-22T21:10:00-08:00",
+      "updated_at": "2026-02-22T21:10:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-22T21:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Street sweeping is tomorrow btw",
+      "sent_at": "2026-02-22T21:10:00-08:00",
+      "received_at": "2026-02-22T21:10:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0063",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-25T09:51:00-08:00",
+      "updated_at": "2026-02-25T09:51:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-25T09:51:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Halfway through the Lantern Year and confused",
+      "sent_at": "2026-02-25T09:51:00-08:00",
+      "received_at": "2026-02-25T09:51:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0064",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-26T08:47:00-08:00",
+      "updated_at": "2026-02-26T08:47:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-26T08:47:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "My shoulder is still sore 😅",
+      "sent_at": "2026-02-26T08:47:00-08:00",
+      "received_at": "2026-02-26T08:47:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0065",
+      "account_id": "messages-leila",
+      "created_at": "2026-02-28T16:32:00-08:00",
+      "updated_at": "2026-02-28T16:32:00-08:00",
+      "history": [
+        {
+          "at": "2026-02-28T16:32:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Trail is flooded, switching routes",
+      "sent_at": "2026-02-28T16:32:00-08:00",
+      "received_at": "2026-02-28T16:32:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0066",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-01T14:01:00-08:00",
+      "updated_at": "2026-03-01T14:01:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-01T14:01:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Brutal loop 🌬️",
+      "sent_at": "2026-03-01T14:01:00-08:00",
+      "received_at": "2026-03-01T14:01:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0067",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-02T18:52:00-08:00",
+      "updated_at": "2026-03-02T18:52:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-02T18:52:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "A box was on my porch, it's inside my gate",
+      "sent_at": "2026-03-02T18:52:00-08:00",
+      "received_at": "2026-03-02T18:52:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0068",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-03T14:45:00-08:00",
+      "updated_at": "2026-03-03T14:45:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-03T14:45:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Is anyone bringing dessert on Sunday?",
+      "sent_at": "2026-03-03T14:45:00-08:00",
+      "received_at": "2026-03-03T14:45:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0069",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-04T10:12:00-08:00",
+      "updated_at": "2026-03-04T10:12:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-04T10:12:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Have you watched that documentary?",
+      "sent_at": "2026-03-04T10:12:00-08:00",
+      "received_at": "2026-03-04T10:12:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0070",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-07T08:00:00-08:00",
+      "updated_at": "2026-03-07T08:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-03-07T08:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Finally done with my deadline",
+      "sent_at": "2026-03-07T08:00:00-08:00",
+      "received_at": "2026-03-07T08:00:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0071",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-08T16:05:00-07:00",
+      "updated_at": "2026-03-08T16:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-08T16:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Cubs lost again in overtime 😤",
+      "sent_at": "2026-03-08T16:05:00-07:00",
+      "received_at": "2026-03-08T16:05:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0072",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-09T20:04:00-07:00",
+      "updated_at": "2026-03-09T20:04:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-09T20:04:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Trail is flooded, see you at the bridge",
+      "sent_at": "2026-03-09T20:04:00-07:00",
+      "received_at": "2026-03-09T20:04:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0073",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-12T21:52:00-07:00",
+      "updated_at": "2026-03-12T21:52:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-12T21:52:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Survived the bridge loop",
+      "sent_at": "2026-03-12T21:52:00-07:00",
+      "received_at": "2026-03-12T21:52:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0074",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-14T10:01:00-07:00",
+      "updated_at": "2026-03-14T10:01:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-14T10:01:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "I can bring tea",
+      "sent_at": "2026-03-14T10:01:00-07:00",
+      "received_at": "2026-03-14T10:01:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0075",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-15T21:33:00-07:00",
+      "updated_at": "2026-03-15T21:33:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-15T21:33:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Firmware 445 is blocked on certs",
+      "sent_at": "2026-03-15T21:33:00-07:00",
+      "received_at": "2026-03-15T21:33:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0076",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-16T12:51:00-07:00",
+      "updated_at": "2026-03-16T12:51:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-16T12:51:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Anyone driving to Uncle Sami's this weekend?",
+      "sent_at": "2026-03-16T12:51:00-07:00",
+      "received_at": "2026-03-16T12:51:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0077",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-17T10:58:00-07:00",
+      "updated_at": "2026-03-17T10:58:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-17T10:58:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Design sync is in B4-2 today",
+      "sent_at": "2026-03-17T10:58:00-07:00",
+      "received_at": "2026-03-17T10:58:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0078",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-20T09:11:00-07:00",
+      "updated_at": "2026-03-20T09:11:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-20T09:11:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Halfway through this month's book and loving it",
+      "sent_at": "2026-03-20T09:11:00-07:00",
+      "received_at": "2026-03-20T09:11:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0079",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-20T10:43:00-07:00",
+      "updated_at": "2026-03-20T10:43:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-20T10:43:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Who wants to bring cheese and crackers this month",
+      "sent_at": "2026-03-20T10:43:00-07:00",
+      "received_at": "2026-03-20T10:43:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0080",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-22T20:03:00-07:00",
+      "updated_at": "2026-03-22T20:03:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-22T20:03:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Brutal one today 🥵",
+      "sent_at": "2026-03-22T20:03:00-07:00",
+      "received_at": "2026-03-22T20:03:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0081",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-23T09:23:00-07:00",
+      "updated_at": "2026-03-23T09:23:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-23T09:23:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Made maqluba with Teta's recipe ❤️",
+      "sent_at": "2026-03-23T09:23:00-07:00",
+      "received_at": "2026-03-23T09:23:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0083",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-24T12:32:00-07:00",
+      "updated_at": "2026-03-24T12:32:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-24T12:32:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "PR on the bridge loop today",
+      "sent_at": "2026-03-24T12:32:00-07:00",
+      "received_at": "2026-03-24T12:32:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0082",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-24T17:01:00-07:00",
+      "updated_at": "2026-03-24T17:01:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-24T17:01:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Obsessed with the new season? 🤯",
+      "sent_at": "2026-03-24T17:01:00-07:00",
+      "received_at": "2026-03-24T17:01:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0084",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-26T12:35:00-07:00",
+      "updated_at": "2026-03-26T12:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-26T12:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Retro is remote today",
+      "sent_at": "2026-03-26T12:35:00-07:00",
+      "received_at": "2026-03-26T12:35:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0085",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-27T13:37:00-07:00",
+      "updated_at": "2026-03-27T13:37:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-27T13:37:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Did you see the new season? 🤯",
+      "sent_at": "2026-03-27T13:37:00-07:00",
+      "received_at": "2026-03-27T13:37:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0086",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-28T17:59:00-07:00",
+      "updated_at": "2026-03-28T17:59:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-28T17:59:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Who wants to bring cheese and crackers for the meeting",
+      "sent_at": "2026-03-28T17:59:00-07:00",
+      "received_at": "2026-03-28T17:59:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0087",
+      "account_id": "messages-leila",
+      "created_at": "2026-03-30T14:20:00-07:00",
+      "updated_at": "2026-03-30T14:20:00-07:00",
+      "history": [
+        {
+          "at": "2026-03-30T14:20:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My forearms are complaining",
+      "sent_at": "2026-03-30T14:20:00-07:00",
+      "received_at": "2026-03-30T14:20:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0089",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-02T08:00:00-07:00",
+      "updated_at": "2026-04-02T08:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-02T08:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Have you watched the new season? 😭",
+      "sent_at": "2026-04-02T08:00:00-07:00",
+      "received_at": "2026-04-02T08:00:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0088",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-02T19:28:00-07:00",
+      "updated_at": "2026-04-02T19:28:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-02T19:28:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your groceries were on my porch, it's inside my gate",
+      "sent_at": "2026-04-02T19:28:00-07:00",
+      "received_at": "2026-04-02T19:28:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0090",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-04T16:00:00-07:00",
+      "updated_at": "2026-04-04T16:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-04T16:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Track is closed, meet at the lot",
+      "sent_at": "2026-04-04T16:00:00-07:00",
+      "received_at": "2026-04-04T16:00:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0091",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-05T18:55:00-07:00",
+      "updated_at": "2026-04-05T18:55:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-05T18:55:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Finally done moving boxes 🎉",
+      "sent_at": "2026-04-05T18:55:00-07:00",
+      "received_at": "2026-04-05T18:55:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0093",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-12T09:45:00-07:00",
+      "updated_at": "2026-04-12T09:45:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-12T09:45:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Build 446 is out to dogfood",
+      "sent_at": "2026-04-12T09:45:00-07:00",
+      "received_at": "2026-04-12T09:45:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0092",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-12T11:07:00-07:00",
+      "updated_at": "2026-04-12T11:07:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-12T11:07:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Have you watched the finale? 😭",
+      "sent_at": "2026-04-12T11:07:00-07:00",
+      "received_at": "2026-04-12T11:07:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0095",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-15T10:16:00-07:00",
+      "updated_at": "2026-04-15T10:16:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-15T10:16:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Track is closed, see you at the bridge",
+      "sent_at": "2026-04-15T10:16:00-07:00",
+      "received_at": "2026-04-15T10:16:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0094",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-15T16:42:00-07:00",
+      "updated_at": "2026-04-15T16:42:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-15T16:42:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Lunch in 10?",
+      "sent_at": "2026-04-15T16:42:00-07:00",
+      "received_at": "2026-04-15T16:42:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0096",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-20T17:17:00-07:00",
+      "updated_at": "2026-04-20T17:17:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-20T17:17:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Finished part one of the new pick no spoilers please",
+      "sent_at": "2026-04-20T17:17:00-07:00",
+      "received_at": "2026-04-20T17:17:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0097",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-22T12:33:00-07:00",
+      "updated_at": "2026-04-22T12:33:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-22T12:33:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your groceries were at my door, it's inside my gate",
+      "sent_at": "2026-04-22T12:33:00-07:00",
+      "received_at": "2026-04-22T12:33:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0098",
+      "account_id": "messages-leila",
+      "created_at": "2026-04-29T12:53:00-07:00",
+      "updated_at": "2026-04-29T12:53:00-07:00",
+      "history": [
+        {
+          "at": "2026-04-29T12:53:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Windy loop",
+      "sent_at": "2026-04-29T12:53:00-07:00",
+      "received_at": "2026-04-29T12:53:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0099",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-01T19:58:00-07:00",
+      "updated_at": "2026-05-01T19:58:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-01T19:58:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Finally done moving boxes 🥲",
+      "sent_at": "2026-05-01T19:58:00-07:00",
+      "received_at": "2026-05-01T19:58:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0100",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-03T13:45:00-07:00",
+      "updated_at": "2026-05-03T13:45:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-03T13:45:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Water shutoff moved to Wednesdays btw",
+      "sent_at": "2026-05-03T13:45:00-07:00",
+      "received_at": "2026-05-03T13:45:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0101",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-04T09:46:00-07:00",
+      "updated_at": "2026-05-04T09:46:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-04T09:46:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Halfway through the short stories it's slow so far",
+      "sent_at": "2026-05-04T09:46:00-07:00",
+      "received_at": "2026-05-04T09:46:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0102",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-05T17:49:00-07:00",
+      "updated_at": "2026-05-05T17:49:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-05T17:49:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Gym Sunday? 7",
+      "sent_at": "2026-05-05T17:49:00-07:00",
+      "received_at": "2026-05-05T17:49:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0103",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-06T09:07:00-07:00",
+      "updated_at": "2026-05-06T09:07:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-06T09:07:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "New routes in the back room 🧗‍♀️",
+      "sent_at": "2026-05-06T09:07:00-07:00",
+      "received_at": "2026-05-06T09:07:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0104",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-06T10:40:00-07:00",
+      "updated_at": "2026-05-06T10:40:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-06T10:40:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Retro moved 10 min later",
+      "sent_at": "2026-05-06T10:40:00-07:00",
+      "received_at": "2026-05-06T10:40:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0105",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-07T18:29:00-07:00",
+      "updated_at": "2026-05-07T18:29:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-07T18:29:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Throwing out a translated novel next round",
+      "sent_at": "2026-05-07T18:29:00-07:00",
+      "received_at": "2026-05-07T18:29:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0106",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-08T20:41:00-07:00",
+      "updated_at": "2026-05-08T20:41:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-08T20:41:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "New problems on the cave wall 🧗‍♀️",
+      "sent_at": "2026-05-08T20:41:00-07:00",
+      "received_at": "2026-05-08T20:41:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0107",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-10T11:07:00-07:00",
+      "updated_at": "2026-05-10T11:07:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-10T11:07:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My shoulder is complaining",
+      "sent_at": "2026-05-10T11:07:00-07:00",
+      "received_at": "2026-05-10T11:07:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0108",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-11T18:16:00-07:00",
+      "updated_at": "2026-05-11T18:16:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-11T18:16:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "Signing up for a fruit plate next time",
+      "sent_at": "2026-05-11T18:16:00-07:00",
+      "received_at": "2026-05-11T18:16:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0109",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-13T16:55:00-07:00",
+      "updated_at": "2026-05-13T16:55:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-13T16:55:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Walked half of the stairs today",
+      "sent_at": "2026-05-13T16:55:00-07:00",
+      "received_at": "2026-05-13T16:55:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0110",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-14T12:47:00-07:00",
+      "updated_at": "2026-05-14T12:47:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-14T12:47:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Top rope tonight? whenever",
+      "sent_at": "2026-05-14T12:47:00-07:00",
+      "received_at": "2026-05-14T12:47:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0111",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-15T17:00:00-07:00",
+      "updated_at": "2026-05-15T17:00:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-15T17:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Survived the bridge loop this morning",
+      "sent_at": "2026-05-15T17:00:00-07:00",
+      "received_at": "2026-05-15T17:00:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0112",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-17T11:22:00-07:00",
+      "updated_at": "2026-05-17T11:22:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-17T11:22:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with that documentary?",
+      "sent_at": "2026-05-17T11:22:00-07:00",
+      "received_at": "2026-05-17T11:22:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0113",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-18T19:34:00-07:00",
+      "updated_at": "2026-05-18T19:34:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-18T19:34:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Just started the mystery it's slow so far",
+      "sent_at": "2026-05-18T19:34:00-07:00",
+      "received_at": "2026-05-18T19:34:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0114",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-19T08:47:00-07:00",
+      "updated_at": "2026-05-19T08:47:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-19T08:47:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your groceries were by the mailboxes, left it at yours",
+      "sent_at": "2026-05-19T08:47:00-07:00",
+      "received_at": "2026-05-19T08:47:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0115",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-19T11:35:00-07:00",
+      "updated_at": "2026-05-19T11:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-19T11:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Trash day is tomorrow btw",
+      "sent_at": "2026-05-19T11:35:00-07:00",
+      "received_at": "2026-05-19T11:35:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0116",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-22T10:04:00-07:00",
+      "updated_at": "2026-05-22T10:04:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-22T10:04:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "PR on the stairs this morning",
+      "sent_at": "2026-05-22T10:04:00-07:00",
+      "received_at": "2026-05-22T10:04:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0117",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-22T13:36:00-07:00",
+      "updated_at": "2026-05-22T13:36:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-22T13:36:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Stuck on chapter 4 of the short stories no spoilers please",
+      "sent_at": "2026-05-22T13:36:00-07:00",
+      "received_at": "2026-05-22T13:36:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0118",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-24T20:59:00-07:00",
+      "updated_at": "2026-05-24T20:59:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-24T20:59:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "A box was by the mailboxes, brought it over",
+      "sent_at": "2026-05-24T20:59:00-07:00",
+      "received_at": "2026-05-24T20:59:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0119",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-30T15:58:00-07:00",
+      "updated_at": "2026-05-30T15:58:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-30T15:58:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "My forearms are fine now",
+      "sent_at": "2026-05-30T15:58:00-07:00",
+      "received_at": "2026-05-30T15:58:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0120",
+      "account_id": "messages-leila",
+      "created_at": "2026-05-31T11:33:00-07:00",
+      "updated_at": "2026-05-31T11:33:00-07:00",
+      "history": [
+        {
+          "at": "2026-05-31T11:33:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Crazy problems in the back room 😱",
+      "sent_at": "2026-05-31T11:33:00-07:00",
+      "received_at": "2026-05-31T11:33:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0121",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-01T11:12:00-07:00",
+      "updated_at": "2026-06-01T11:12:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-01T11:12:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Release 476 has a flaky test",
+      "sent_at": "2026-06-01T11:12:00-07:00",
+      "received_at": "2026-06-01T11:12:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0122",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-03T08:50:00-07:00",
+      "updated_at": "2026-06-03T08:50:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-03T08:50:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Bulls pulled it off by one point",
+      "sent_at": "2026-06-03T08:50:00-07:00",
+      "received_at": "2026-06-03T08:50:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0123",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-03T19:15:00-07:00",
+      "updated_at": "2026-06-03T19:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-03T19:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Have you watched that documentary? 😭",
+      "sent_at": "2026-06-03T19:15:00-07:00",
+      "received_at": "2026-06-03T19:15:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0124",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-04T12:21:00-07:00",
+      "updated_at": "2026-06-04T12:21:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-04T12:21:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Fast hills 🥵",
+      "sent_at": "2026-06-04T12:21:00-07:00",
+      "received_at": "2026-06-04T12:21:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0125",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-08T09:55:00-07:00",
+      "updated_at": "2026-06-08T09:55:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-08T09:55:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Release 454 is blocked on certs",
+      "sent_at": "2026-06-08T09:55:00-07:00",
+      "received_at": "2026-06-08T09:55:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0126",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-11T10:41:00-07:00",
+      "updated_at": "2026-06-11T10:41:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-11T10:41:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Gate is locked, switching routes",
+      "sent_at": "2026-06-11T10:41:00-07:00",
+      "received_at": "2026-06-11T10:41:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0127",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-15T16:20:00-07:00",
+      "updated_at": "2026-06-15T16:20:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-15T16:20:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "Vote for sci-fi next round",
+      "sent_at": "2026-06-15T16:20:00-07:00",
+      "received_at": "2026-06-15T16:20:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0128",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-16T17:34:00-07:00",
+      "updated_at": "2026-06-16T17:34:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-16T17:34:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Doc updated: the roadmap section 2",
+      "sent_at": "2026-06-16T17:34:00-07:00",
+      "received_at": "2026-06-16T17:34:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0129",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-19T13:35:00-07:00",
+      "updated_at": "2026-06-19T13:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-19T13:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your package was at my door, it's inside my gate",
+      "sent_at": "2026-06-19T13:35:00-07:00",
+      "received_at": "2026-06-19T13:35:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0130",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-20T08:35:00-07:00",
+      "updated_at": "2026-06-20T08:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-20T08:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Windy loop 🥵",
+      "sent_at": "2026-06-20T08:35:00-07:00",
+      "received_at": "2026-06-20T08:35:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0131",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-22T11:56:00-07:00",
+      "updated_at": "2026-06-22T11:56:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-22T11:56:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Did you see the finale? 😭",
+      "sent_at": "2026-06-22T11:56:00-07:00",
+      "received_at": "2026-06-22T11:56:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0132",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-23T15:38:00-07:00",
+      "updated_at": "2026-06-23T15:38:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-23T15:38:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Can someone look at the case-color survey section 2",
+      "sent_at": "2026-06-23T15:38:00-07:00",
+      "received_at": "2026-06-23T15:38:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0133",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-24T08:10:00-07:00",
+      "updated_at": "2026-06-24T08:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-24T08:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Fast session 💪",
+      "sent_at": "2026-06-24T08:10:00-07:00",
+      "received_at": "2026-06-24T08:10:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0134",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-24T09:33:00-07:00",
+      "updated_at": "2026-06-24T09:33:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-24T09:33:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Halfway through the Lantern Year no spoilers please",
+      "sent_at": "2026-06-24T09:33:00-07:00",
+      "received_at": "2026-06-24T09:33:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0135",
+      "account_id": "messages-leila",
+      "created_at": "2026-06-28T19:16:00-07:00",
+      "updated_at": "2026-06-28T19:16:00-07:00",
+      "history": [
+        {
+          "at": "2026-06-28T19:16:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Windy hills",
+      "sent_at": "2026-06-28T19:16:00-07:00",
+      "received_at": "2026-06-28T19:16:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0136",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-03T11:16:00-07:00",
+      "updated_at": "2026-07-03T11:16:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-03T11:16:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Build 467 is blocked on certs",
+      "sent_at": "2026-07-03T11:16:00-07:00",
+      "received_at": "2026-07-03T11:16:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0137",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-04T12:36:00-07:00",
+      "updated_at": "2026-07-04T12:36:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-04T12:36:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Walked half of the long hill today",
+      "sent_at": "2026-07-04T12:36:00-07:00",
+      "received_at": "2026-07-04T12:36:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0138",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-05T12:09:00-07:00",
+      "updated_at": "2026-07-05T12:09:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-05T12:09:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Boba at 12?",
+      "sent_at": "2026-07-05T12:09:00-07:00",
+      "received_at": "2026-07-05T12:09:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0139",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-06T13:34:00-07:00",
+      "updated_at": "2026-07-06T13:34:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-06T13:34:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Coffee run anyone?",
+      "sent_at": "2026-07-06T13:34:00-07:00",
+      "received_at": "2026-07-06T13:34:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0140",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-10T10:52:00-07:00",
+      "updated_at": "2026-07-10T10:52:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-10T10:52:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Walked half of the last rep today",
+      "sent_at": "2026-07-10T10:52:00-07:00",
+      "received_at": "2026-07-10T10:52:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0141",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-13T20:58:00-07:00",
+      "updated_at": "2026-07-13T20:58:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-13T20:58:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Did you see that documentary? 😭",
+      "sent_at": "2026-07-13T20:58:00-07:00",
+      "received_at": "2026-07-13T20:58:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0142",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-17T15:12:00-07:00",
+      "updated_at": "2026-07-17T15:12:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-17T15:12:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Muddy session 💪",
+      "sent_at": "2026-07-17T15:12:00-07:00",
+      "received_at": "2026-07-17T15:12:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0143",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-19T20:37:00-07:00",
+      "updated_at": "2026-07-19T20:37:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-19T20:37:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Water shutoff is Monday 9-12 btw",
+      "sent_at": "2026-07-19T20:37:00-07:00",
+      "received_at": "2026-07-19T20:37:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0144",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-20T16:37:00-07:00",
+      "updated_at": "2026-07-20T16:37:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-20T16:37:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Sky are killing me at home 😤",
+      "sent_at": "2026-07-20T16:37:00-07:00",
+      "received_at": "2026-07-20T16:37:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0145",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-22T13:44:00-07:00",
+      "updated_at": "2026-07-22T13:44:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-22T13:44:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Comments on the roadmap the appendix",
+      "sent_at": "2026-07-22T13:44:00-07:00",
+      "received_at": "2026-07-22T13:44:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0146",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-26T13:10:00-07:00",
+      "updated_at": "2026-07-26T13:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-26T13:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "New overhang set by the slab 🧗‍♀️",
+      "sent_at": "2026-07-26T13:10:00-07:00",
+      "received_at": "2026-07-26T13:10:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0147",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-29T13:20:00-07:00",
+      "updated_at": "2026-07-29T13:20:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-29T13:20:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Could we try sci-fi this spring",
+      "sent_at": "2026-07-29T13:20:00-07:00",
+      "received_at": "2026-07-29T13:20:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0148",
+      "account_id": "messages-leila",
+      "created_at": "2026-07-31T15:55:00-07:00",
+      "updated_at": "2026-07-31T15:55:00-07:00",
+      "history": [
+        {
+          "at": "2026-07-31T15:55:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-farid",
+      "text": "Sky pulled it off by one point 😤",
+      "sent_at": "2026-07-31T15:55:00-07:00",
+      "received_at": "2026-07-31T15:55:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-farid"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0149",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-03T21:44:00-07:00",
+      "updated_at": "2026-08-03T21:44:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-03T21:44:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Muddy one today",
+      "sent_at": "2026-08-03T21:44:00-07:00",
+      "received_at": "2026-08-03T21:44:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0150",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-04T20:09:00-07:00",
+      "updated_at": "2026-08-04T20:09:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-04T20:09:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "I can bring cookies next time",
+      "sent_at": "2026-08-04T20:09:00-07:00",
+      "received_at": "2026-08-04T20:09:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0151",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-05T21:49:00-07:00",
+      "updated_at": "2026-08-05T21:49:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-05T21:49:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "A box was by the mailboxes, left it at yours",
+      "sent_at": "2026-08-05T21:49:00-07:00",
+      "received_at": "2026-08-05T21:49:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0152",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-07T19:34:00-07:00",
+      "updated_at": "2026-08-07T19:34:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-07T19:34:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Have you watched the cooking show? 😭",
+      "sent_at": "2026-08-07T19:34:00-07:00",
+      "received_at": "2026-08-07T19:34:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0153",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-08T18:13:00-07:00",
+      "updated_at": "2026-08-08T18:13:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-08T18:13:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-leila",
+      "text": "Sending pics of the snow in Chicago 🐱",
+      "sent_at": "2026-08-08T18:13:00-07:00",
+      "received_at": "2026-08-08T18:13:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0154",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-11T14:18:00-07:00",
+      "updated_at": "2026-08-11T14:18:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-11T14:18:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Next pick idea: sci-fi this spring",
+      "sent_at": "2026-08-11T14:18:00-07:00",
+      "received_at": "2026-08-11T14:18:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0155",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-12T08:51:00-07:00",
+      "updated_at": "2026-08-12T08:51:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-12T08:51:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Water shutoff is tomorrow btw",
+      "sent_at": "2026-08-12T08:51:00-07:00",
+      "received_at": "2026-08-12T08:51:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0156",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-14T11:34:00-07:00",
+      "updated_at": "2026-08-14T11:34:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-14T11:34:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Could we try poetry for April",
+      "sent_at": "2026-08-14T11:34:00-07:00",
+      "received_at": "2026-08-14T11:34:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0157",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-16T17:18:00-07:00",
+      "updated_at": "2026-08-16T17:18:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-16T17:18:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Could we try a translated novel for summer",
+      "sent_at": "2026-08-16T17:18:00-07:00",
+      "received_at": "2026-08-16T17:18:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0158",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-17T18:08:00-07:00",
+      "updated_at": "2026-08-17T18:08:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-17T18:08:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Survived the dentist 🎉",
+      "sent_at": "2026-08-17T18:08:00-07:00",
+      "received_at": "2026-08-17T18:08:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0160",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-19T10:02:00-07:00",
+      "updated_at": "2026-08-19T10:02:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-19T10:02:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Finished part one of the short stories and confused",
+      "sent_at": "2026-08-19T10:02:00-07:00",
+      "received_at": "2026-08-19T10:02:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0159",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-19T19:31:00-07:00",
+      "updated_at": "2026-08-19T19:31:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-19T19:31:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Survived the dentist 🥲",
+      "sent_at": "2026-08-19T19:31:00-07:00",
+      "received_at": "2026-08-19T19:31:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0161",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-20T21:50:00-07:00",
+      "updated_at": "2026-08-20T21:50:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-20T21:50:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Halfway through this month's book no spoilers please",
+      "sent_at": "2026-08-20T21:50:00-07:00",
+      "received_at": "2026-08-20T21:50:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0162",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-21T09:48:00-07:00",
+      "updated_at": "2026-08-21T09:48:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-21T09:48:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Did you see that documentary? 🤯",
+      "sent_at": "2026-08-21T09:48:00-07:00",
+      "received_at": "2026-08-21T09:48:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0163",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-23T18:46:00-07:00",
+      "updated_at": "2026-08-23T18:46:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-23T18:46:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your package was at my door, left it at yours",
+      "sent_at": "2026-08-23T18:46:00-07:00",
+      "received_at": "2026-08-23T18:46:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0164",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-24T20:05:00-07:00",
+      "updated_at": "2026-08-24T20:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-24T20:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Fast hills 🌬️",
+      "sent_at": "2026-08-24T20:05:00-07:00",
+      "received_at": "2026-08-24T20:05:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0165",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-25T18:36:00-07:00",
+      "updated_at": "2026-08-25T18:36:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-25T18:36:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with the new season?",
+      "sent_at": "2026-08-25T18:36:00-07:00",
+      "received_at": "2026-08-25T18:36:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0166",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-26T18:41:00-07:00",
+      "updated_at": "2026-08-26T18:41:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-26T18:41:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Back from Seattle 🥲",
+      "sent_at": "2026-08-26T18:41:00-07:00",
+      "received_at": "2026-08-26T18:41:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0167",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-27T13:53:00-07:00",
+      "updated_at": "2026-08-27T13:53:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-27T13:53:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "PR on the last rep this morning",
+      "sent_at": "2026-08-27T13:53:00-07:00",
+      "received_at": "2026-08-27T13:53:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0169",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-28T11:39:00-07:00",
+      "updated_at": "2026-08-28T11:39:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-28T11:39:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Next pick idea: poetry this spring",
+      "sent_at": "2026-08-28T11:39:00-07:00",
+      "received_at": "2026-08-28T11:39:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0168",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-28T20:32:00-07:00",
+      "updated_at": "2026-08-28T20:32:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-28T20:32:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Street sweeping is Monday 9-12 btw",
+      "sent_at": "2026-08-28T20:32:00-07:00",
+      "received_at": "2026-08-28T20:32:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0170",
+      "account_id": "messages-leila",
+      "created_at": "2026-08-31T09:32:00-07:00",
+      "updated_at": "2026-08-31T09:32:00-07:00",
+      "history": [
+        {
+          "at": "2026-08-31T09:32:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "Finished part one of the Lantern Year and confused",
+      "sent_at": "2026-08-31T09:32:00-07:00",
+      "received_at": "2026-08-31T09:32:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0171",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-04T21:55:00-07:00",
+      "updated_at": "2026-09-04T21:55:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-04T21:55:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Survived the last rep",
+      "sent_at": "2026-09-04T21:55:00-07:00",
+      "received_at": "2026-09-04T21:55:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0172",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-06T19:27:00-07:00",
+      "updated_at": "2026-09-06T19:27:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-06T19:27:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Firmware 438 is out to dogfood",
+      "sent_at": "2026-09-06T19:27:00-07:00",
+      "received_at": "2026-09-06T19:27:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0173",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-11T16:54:00-07:00",
+      "updated_at": "2026-09-11T16:54:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-11T16:54:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Walked half of the stairs",
+      "sent_at": "2026-09-11T16:54:00-07:00",
+      "received_at": "2026-09-11T16:54:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0001",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-12T10:14:00-07:00",
+      "updated_at": "2026-09-12T10:14:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-12T10:14:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Can I borrow your ladder this weekend? Gutters again 🙄",
+      "sent_at": "2026-09-12T10:14:00-07:00",
+      "received_at": "2026-09-12T10:14:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0002",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-12T10:31:00-07:00",
+      "updated_at": "2026-09-12T10:31:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-12T10:31:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "Of course, it's in the side yard",
+      "sent_at": "2026-09-12T10:31:00-07:00",
+      "received_at": "2026-09-12T10:31:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0174",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-15T17:06:00-07:00",
+      "updated_at": "2026-09-15T17:06:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-15T17:06:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Have you watched the finale?",
+      "sent_at": "2026-09-15T17:06:00-07:00",
+      "received_at": "2026-09-15T17:06:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0175",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-16T08:01:00-07:00",
+      "updated_at": "2026-09-16T08:01:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-16T08:01:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My forearms are dead lol",
+      "sent_at": "2026-09-16T08:01:00-07:00",
+      "received_at": "2026-09-16T08:01:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0177",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-17T16:54:00-07:00",
+      "updated_at": "2026-09-17T16:54:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-17T16:54:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-leila",
+      "text": "Made stuffed grape leaves for the neighbors 🌿",
+      "sent_at": "2026-09-17T16:54:00-07:00",
+      "received_at": "2026-09-17T16:54:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0176",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-17T21:52:00-07:00",
+      "updated_at": "2026-09-17T21:52:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-17T21:52:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with the new season? 😭",
+      "sent_at": "2026-09-17T21:52:00-07:00",
+      "received_at": "2026-09-17T21:52:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0003",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-18T08:02:00-07:00",
+      "updated_at": "2026-09-18T08:02:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-18T08:02:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Added you as Noah's backup pickup at Bright Nest, hope that's ok! You'll get an email from them",
+      "sent_at": "2026-09-18T08:02:00-07:00",
+      "received_at": "2026-09-18T08:02:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0004",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-18T08:15:00-07:00",
+      "updated_at": "2026-09-18T08:15:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-18T08:15:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "Of course!",
+      "sent_at": "2026-09-18T08:15:00-07:00",
+      "received_at": "2026-09-18T08:15:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0178",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-19T20:26:00-07:00",
+      "updated_at": "2026-09-19T20:26:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-19T20:26:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Finally done moving boxes 😮‍💨",
+      "sent_at": "2026-09-19T20:26:00-07:00",
+      "received_at": "2026-09-19T20:26:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0179",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-20T21:30:00-07:00",
+      "updated_at": "2026-09-20T21:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-20T21:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Have you watched the finale? 🤯",
+      "sent_at": "2026-09-20T21:30:00-07:00",
+      "received_at": "2026-09-20T21:30:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0180",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-21T21:57:00-07:00",
+      "updated_at": "2026-09-21T21:57:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-21T21:57:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My shoulder is complaining 😅",
+      "sent_at": "2026-09-21T21:57:00-07:00",
+      "received_at": "2026-09-21T21:57:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0181",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-22T15:26:00-07:00",
+      "updated_at": "2026-09-22T15:26:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-22T15:26:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "I can bring the wine",
+      "sent_at": "2026-09-22T15:26:00-07:00",
+      "received_at": "2026-09-22T15:26:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0183",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-24T08:05:00-07:00",
+      "updated_at": "2026-09-24T08:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-24T08:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Comments on the case-color survey section 2",
+      "sent_at": "2026-09-24T08:05:00-07:00",
+      "received_at": "2026-09-24T08:05:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0182",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-24T16:48:00-07:00",
+      "updated_at": "2026-09-24T16:48:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-24T16:48:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "A box was on my porch, left it at yours",
+      "sent_at": "2026-09-24T16:48:00-07:00",
+      "received_at": "2026-09-24T16:48:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0184",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-26T17:07:00-07:00",
+      "updated_at": "2026-09-26T17:07:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-26T17:07:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Top rope after work? 7:15",
+      "sent_at": "2026-09-26T17:07:00-07:00",
+      "received_at": "2026-09-26T17:07:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0185",
+      "account_id": "messages-leila",
+      "created_at": "2026-09-28T14:07:00-07:00",
+      "updated_at": "2026-09-28T14:07:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-28T14:07:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your groceries were by the mailboxes, it's inside my gate",
+      "sent_at": "2026-09-28T14:07:00-07:00",
+      "received_at": "2026-09-28T14:07:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0186",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-01T13:47:00-07:00",
+      "updated_at": "2026-10-01T13:47:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-01T13:47:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Made maqluba this weekend 😋",
+      "sent_at": "2026-10-01T13:47:00-07:00",
+      "received_at": "2026-10-01T13:47:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0187",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-01T20:10:00-07:00",
+      "updated_at": "2026-10-01T20:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-01T20:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Brutal hills",
+      "sent_at": "2026-10-01T20:10:00-07:00",
+      "received_at": "2026-10-01T20:10:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0188",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-04T18:32:00-07:00",
+      "updated_at": "2026-10-04T18:32:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-04T18:32:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Brutal loop 💪",
+      "sent_at": "2026-10-04T18:32:00-07:00",
+      "received_at": "2026-10-04T18:32:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0189",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-05T21:49:00-07:00",
+      "updated_at": "2026-10-05T21:49:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-05T21:49:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your groceries were at my door, left it at yours",
+      "sent_at": "2026-10-05T21:49:00-07:00",
+      "received_at": "2026-10-05T21:49:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0190",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-07T09:31:00-07:00",
+      "updated_at": "2026-10-07T09:31:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-07T09:31:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Top rope tonight? 7",
+      "sent_at": "2026-10-07T09:31:00-07:00",
+      "received_at": "2026-10-07T09:31:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0191",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-07T09:35:00-07:00",
+      "updated_at": "2026-10-07T09:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-07T09:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "Who wants to bring cookies next time",
+      "sent_at": "2026-10-07T09:35:00-07:00",
+      "received_at": "2026-10-07T09:35:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0192",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-08T16:30:00-07:00",
+      "updated_at": "2026-10-08T16:30:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-08T16:30:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Survived the last rep today",
+      "sent_at": "2026-10-08T16:30:00-07:00",
+      "received_at": "2026-10-08T16:30:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0193",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-12T21:42:00-07:00",
+      "updated_at": "2026-10-12T21:42:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-12T21:42:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Gate is locked, see you at the bridge",
+      "sent_at": "2026-10-12T21:42:00-07:00",
+      "received_at": "2026-10-12T21:42:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0194",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-13T17:41:00-07:00",
+      "updated_at": "2026-10-13T17:41:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-13T17:41:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "My shoulder is still sore",
+      "sent_at": "2026-10-13T17:41:00-07:00",
+      "received_at": "2026-10-13T17:41:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0195",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-15T12:35:00-07:00",
+      "updated_at": "2026-10-15T12:35:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-15T12:35:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Bouldering tomorrow? 7",
+      "sent_at": "2026-10-15T12:35:00-07:00",
+      "received_at": "2026-10-15T12:35:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0196",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-15T17:39:00-07:00",
+      "updated_at": "2026-10-15T17:39:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-15T17:39:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Doc updated: the fit study recruiting sheet section 2",
+      "sent_at": "2026-10-15T17:39:00-07:00",
+      "received_at": "2026-10-15T17:39:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0197",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-16T21:40:00-07:00",
+      "updated_at": "2026-10-16T21:40:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-16T21:40:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Stuck on chapter 4 of the new pick and loving it",
+      "sent_at": "2026-10-16T21:40:00-07:00",
+      "received_at": "2026-10-16T21:40:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0198",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-18T12:48:00-07:00",
+      "updated_at": "2026-10-18T12:48:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-18T12:48:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your package was by the mailboxes, left it at yours",
+      "sent_at": "2026-10-18T12:48:00-07:00",
+      "received_at": "2026-10-18T12:48:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0199",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-19T18:45:00-07:00",
+      "updated_at": "2026-10-19T18:45:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-19T18:45:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Bouldering tomorrow? whenever",
+      "sent_at": "2026-10-19T18:45:00-07:00",
+      "received_at": "2026-10-19T18:45:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0005",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-20T19:40:00-07:00",
+      "updated_at": "2026-10-20T19:40:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-20T19:40:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Noah's turning 7 on Nov 8, small party at Rengstorff Park 2pm",
+      "sent_at": "2026-10-20T19:40:00-07:00",
+      "received_at": "2026-10-20T19:40:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0006",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-20T20:05:00-07:00",
+      "updated_at": "2026-10-20T20:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-20T20:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "I'll try to make it! Might be at my sister's",
+      "sent_at": "2026-10-20T20:05:00-07:00",
+      "received_at": "2026-10-20T20:05:00-07:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0201",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-27T08:05:00-07:00",
+      "updated_at": "2026-10-27T08:05:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-27T08:05:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Sending pics of the roses 🐱",
+      "sent_at": "2026-10-27T08:05:00-07:00",
+      "received_at": "2026-10-27T08:05:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0200",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-27T21:45:00-07:00",
+      "updated_at": "2026-10-27T21:45:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-27T21:45:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Release 448 is blocked on certs",
+      "sent_at": "2026-10-27T21:45:00-07:00",
+      "received_at": "2026-10-27T21:45:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0202",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-28T16:28:00-07:00",
+      "updated_at": "2026-10-28T16:28:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-28T16:28:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Boba in 10?",
+      "sent_at": "2026-10-28T16:28:00-07:00",
+      "received_at": "2026-10-28T16:28:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0203",
+      "account_id": "messages-leila",
+      "created_at": "2026-10-30T14:01:00-07:00",
+      "updated_at": "2026-10-30T14:01:00-07:00",
+      "history": [
+        {
+          "at": "2026-10-30T14:01:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My fingers are dead lol",
+      "sent_at": "2026-10-30T14:01:00-07:00",
+      "received_at": "2026-10-30T14:01:00-07:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0204",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-01T16:17:00-08:00",
+      "updated_at": "2026-11-01T16:17:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-01T16:17:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Trail is flooded, meet at the lot",
+      "sent_at": "2026-11-01T16:17:00-08:00",
+      "received_at": "2026-11-01T16:17:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0205",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-02T19:55:00-08:00",
+      "updated_at": "2026-11-02T19:55:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-02T19:55:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Finally done with my deadline 😮‍💨",
+      "sent_at": "2026-11-02T19:55:00-08:00",
+      "received_at": "2026-11-02T19:55:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0206",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-05T09:06:00-08:00",
+      "updated_at": "2026-11-05T09:06:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-05T09:06:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Build 452 is green",
+      "sent_at": "2026-11-05T09:06:00-08:00",
+      "received_at": "2026-11-05T09:06:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0016",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-05T17:42:00-08:00",
+      "updated_at": "2026-11-05T17:42:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-05T17:42:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "Where are you?? I just landed, I'm at arrivals",
+      "sent_at": "2026-11-05T17:42:00-08:00",
+      "received_at": "2026-11-05T17:42:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0017",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-05T19:20:00-08:00",
+      "updated_at": "2026-11-05T19:20:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-05T19:20:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "Ok Rania came and got me. Next time if you can't come just tell me habibti, I waited an hour",
+      "sent_at": "2026-11-05T19:20:00-08:00",
+      "received_at": "2026-11-05T19:20:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0018",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-05T19:25:00-08:00",
+      "updated_at": "2026-11-05T19:25:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-05T19:25:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-leila",
+      "text": "Mama I'm so sorry, I completely forgot I'd offered to pick you up. Won't happen again",
+      "sent_at": "2026-11-05T19:25:00-08:00",
+      "received_at": "2026-11-05T19:25:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0207",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-06T20:01:00-08:00",
+      "updated_at": "2026-11-06T20:01:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-06T20:01:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Bears lost again at home",
+      "sent_at": "2026-11-06T20:01:00-08:00",
+      "received_at": "2026-11-06T20:01:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0007",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-08T16:30:00-08:00",
+      "updated_at": "2026-11-08T16:30:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-08T16:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "Sorry I missed it! Left a present on your porch 🎁",
+      "sent_at": "2026-11-08T16:30:00-08:00",
+      "received_at": "2026-11-08T16:30:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0208",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-09T08:17:00-08:00",
+      "updated_at": "2026-11-09T08:17:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-09T08:17:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Windy hills 🌬️",
+      "sent_at": "2026-11-09T08:17:00-08:00",
+      "received_at": "2026-11-09T08:17:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0210",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-13T14:27:00-08:00",
+      "updated_at": "2026-11-13T14:27:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-13T14:27:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Left notes in the fit study recruiting sheet the appendix",
+      "sent_at": "2026-11-13T14:27:00-08:00",
+      "received_at": "2026-11-13T14:27:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0209",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-13T21:56:00-08:00",
+      "updated_at": "2026-11-13T21:56:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-13T21:56:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "My shoulder is still sore lol",
+      "sent_at": "2026-11-13T21:56:00-08:00",
+      "received_at": "2026-11-13T21:56:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0211",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-15T17:04:00-08:00",
+      "updated_at": "2026-11-15T17:04:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-15T17:04:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Water shutoff changed again btw",
+      "sent_at": "2026-11-15T17:04:00-08:00",
+      "received_at": "2026-11-15T17:04:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0212",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-16T21:00:00-08:00",
+      "updated_at": "2026-11-16T21:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-16T21:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Trash day changed again btw",
+      "sent_at": "2026-11-16T21:00:00-08:00",
+      "received_at": "2026-11-16T21:00:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0214",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-17T20:46:00-08:00",
+      "updated_at": "2026-11-17T20:46:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-17T20:46:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-farid",
+      "text": "Who is driving to Uncle Sami's next Friday?",
+      "sent_at": "2026-11-17T20:46:00-08:00",
+      "received_at": "2026-11-17T20:46:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-farid"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0213",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-17T21:56:00-08:00",
+      "updated_at": "2026-11-17T21:56:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-17T21:56:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Trash day moved to Wednesdays btw",
+      "sent_at": "2026-11-17T21:56:00-08:00",
+      "received_at": "2026-11-17T21:56:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0215",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-20T21:41:00-08:00",
+      "updated_at": "2026-11-20T21:41:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-20T21:41:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Survived the dentist 😮‍💨",
+      "sent_at": "2026-11-20T21:41:00-08:00",
+      "received_at": "2026-11-20T21:41:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0217",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-21T10:43:00-08:00",
+      "updated_at": "2026-11-21T10:43:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-21T10:43:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Finally done with my deadline 🥲",
+      "sent_at": "2026-11-21T10:43:00-08:00",
+      "received_at": "2026-11-21T10:43:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0216",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-21T14:39:00-08:00",
+      "updated_at": "2026-11-21T14:39:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-21T14:39:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Fast hills",
+      "sent_at": "2026-11-21T14:39:00-08:00",
+      "received_at": "2026-11-21T14:39:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0218",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-21T15:06:00-08:00",
+      "updated_at": "2026-11-21T15:06:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-21T15:06:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Windy session 🥵",
+      "sent_at": "2026-11-21T15:06:00-08:00",
+      "received_at": "2026-11-21T15:06:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0219",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-22T18:44:00-08:00",
+      "updated_at": "2026-11-22T18:44:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-22T18:44:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-sana",
+      "text": "Just started the Lantern Year no spoilers please",
+      "sent_at": "2026-11-22T18:44:00-08:00",
+      "received_at": "2026-11-22T18:44:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0220",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-25T17:23:00-08:00",
+      "updated_at": "2026-11-25T17:23:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-25T17:23:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Build 414 is out to dogfood",
+      "sent_at": "2026-11-25T17:23:00-08:00",
+      "received_at": "2026-11-25T17:23:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0221",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-26T09:46:00-08:00",
+      "updated_at": "2026-11-26T09:46:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-26T09:46:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "I can bring hummus for the meeting",
+      "sent_at": "2026-11-26T09:46:00-08:00",
+      "received_at": "2026-11-26T09:46:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0222",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-26T20:35:00-08:00",
+      "updated_at": "2026-11-26T20:35:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-26T20:35:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "Could we try a translated novel for April",
+      "sent_at": "2026-11-26T20:35:00-08:00",
+      "received_at": "2026-11-26T20:35:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0223",
+      "account_id": "messages-leila",
+      "created_at": "2026-11-28T10:14:00-08:00",
+      "updated_at": "2026-11-28T10:14:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-28T10:14:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Bouldering after work? 7:15",
+      "sent_at": "2026-11-28T10:14:00-08:00",
+      "received_at": "2026-11-28T10:14:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0224",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-01T20:00:00-08:00",
+      "updated_at": "2026-12-01T20:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-01T20:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Walked half of the bridge loop today",
+      "sent_at": "2026-12-01T20:00:00-08:00",
+      "received_at": "2026-12-01T20:00:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0225",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-02T21:28:00-08:00",
+      "updated_at": "2026-12-02T21:28:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-02T21:28:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your package was on my porch, left it at yours",
+      "sent_at": "2026-12-02T21:28:00-08:00",
+      "received_at": "2026-12-02T21:28:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0226",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-07T17:08:00-08:00",
+      "updated_at": "2026-12-07T17:08:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-07T17:08:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-leila",
+      "text": "Made stuffed grape leaves this weekend",
+      "sent_at": "2026-12-07T17:08:00-08:00",
+      "received_at": "2026-12-07T17:08:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0227",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-08T10:32:00-08:00",
+      "updated_at": "2026-12-08T10:32:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-08T10:32:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Comments on the roadmap section 3",
+      "sent_at": "2026-12-08T10:32:00-08:00",
+      "received_at": "2026-12-08T10:32:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0228",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-09T13:36:00-08:00",
+      "updated_at": "2026-12-09T13:36:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-09T13:36:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with that documentary? 😭",
+      "sent_at": "2026-12-09T13:36:00-08:00",
+      "received_at": "2026-12-09T13:36:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0229",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-13T13:55:00-08:00",
+      "updated_at": "2026-12-13T13:55:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-13T13:55:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Survived the dentist",
+      "sent_at": "2026-12-13T13:55:00-08:00",
+      "received_at": "2026-12-13T13:55:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0231",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-14T12:10:00-08:00",
+      "updated_at": "2026-12-14T12:10:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-14T12:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "Your groceries were at my door, brought it over",
+      "sent_at": "2026-12-14T12:10:00-08:00",
+      "received_at": "2026-12-14T12:10:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0230",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-14T18:12:00-08:00",
+      "updated_at": "2026-12-14T18:12:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-14T18:12:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "A box was at my door, left it at yours",
+      "sent_at": "2026-12-14T18:12:00-08:00",
+      "received_at": "2026-12-14T18:12:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0232",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-14T19:40:00-08:00",
+      "updated_at": "2026-12-14T19:40:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-14T19:40:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with the cooking show? 😭",
+      "sent_at": "2026-12-14T19:40:00-08:00",
+      "received_at": "2026-12-14T19:40:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0233",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-16T20:25:00-08:00",
+      "updated_at": "2026-12-16T20:25:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-16T20:25:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your package was on my porch, it's inside my gate",
+      "sent_at": "2026-12-16T20:25:00-08:00",
+      "received_at": "2026-12-16T20:25:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0234",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-18T10:24:00-08:00",
+      "updated_at": "2026-12-18T10:24:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-18T10:24:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Sending pics of the snow in Chicago ❄️",
+      "sent_at": "2026-12-18T10:24:00-08:00",
+      "received_at": "2026-12-18T10:24:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0235",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-19T12:03:00-08:00",
+      "updated_at": "2026-12-19T12:03:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-19T12:03:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Gym tomorrow? whenever",
+      "sent_at": "2026-12-19T12:03:00-08:00",
+      "received_at": "2026-12-19T12:03:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0236",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-19T21:09:00-08:00",
+      "updated_at": "2026-12-19T21:09:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-19T21:09:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Have you watched the cooking show?",
+      "sent_at": "2026-12-19T21:09:00-08:00",
+      "received_at": "2026-12-19T21:09:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0237",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-20T12:44:00-08:00",
+      "updated_at": "2026-12-20T12:44:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-20T12:44:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Lunch anyone?",
+      "sent_at": "2026-12-20T12:44:00-08:00",
+      "received_at": "2026-12-20T12:44:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0008",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-22T09:12:00-08:00",
+      "updated_at": "2026-12-22T09:12:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-22T09:12:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Cookies on your doormat 🍪",
+      "sent_at": "2026-12-22T09:12:00-08:00",
+      "received_at": "2026-12-22T09:12:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0238",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-24T12:16:00-08:00",
+      "updated_at": "2026-12-24T12:16:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-24T12:16:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-dmitri",
+      "text": "Walked half of the bridge loop",
+      "sent_at": "2026-12-24T12:16:00-08:00",
+      "received_at": "2026-12-24T12:16:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0239",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-24T17:56:00-08:00",
+      "updated_at": "2026-12-24T17:56:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-24T17:56:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Cubs won at home 🙃",
+      "sent_at": "2026-12-24T17:56:00-08:00",
+      "received_at": "2026-12-24T17:56:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0240",
+      "account_id": "messages-leila",
+      "created_at": "2026-12-26T21:27:00-08:00",
+      "updated_at": "2026-12-26T21:27:00-08:00",
+      "history": [
+        {
+          "at": "2026-12-26T21:27:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "Sprint planning is cancelled this week",
+      "sent_at": "2026-12-26T21:27:00-08:00",
+      "received_at": "2026-12-26T21:27:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0241",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-01T08:23:00-08:00",
+      "updated_at": "2027-01-01T08:23:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-01T08:23:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "PR on the long hill",
+      "sent_at": "2027-01-01T08:23:00-08:00",
+      "received_at": "2027-01-01T08:23:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0242",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-03T21:44:00-08:00",
+      "updated_at": "2027-01-03T21:44:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-03T21:44:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "Anyone driving to Uncle Sami's on Sunday?",
+      "sent_at": "2027-01-03T21:44:00-08:00",
+      "received_at": "2027-01-03T21:44:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0243",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-04T20:21:00-08:00",
+      "updated_at": "2027-01-04T20:21:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-04T20:21:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Obsessed with the cooking show?",
+      "sent_at": "2027-01-04T20:21:00-08:00",
+      "received_at": "2027-01-04T20:21:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0244",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-05T12:32:00-08:00",
+      "updated_at": "2027-01-05T12:32:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-05T12:32:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-priyanka",
+      "text": "Build 433 is out to dogfood",
+      "sent_at": "2027-01-05T12:32:00-08:00",
+      "received_at": "2027-01-05T12:32:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-priyanka"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0245",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-07T16:03:00-08:00",
+      "updated_at": "2027-01-07T16:03:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-07T16:03:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-lucy",
+      "text": "Your package was by the mailboxes, it's inside my gate",
+      "sent_at": "2027-01-07T16:03:00-08:00",
+      "received_at": "2027-01-07T16:03:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0246",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-07T18:30:00-08:00",
+      "updated_at": "2027-01-07T18:30:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-07T18:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-lucy",
+      "text": "I can bring cookies for the meeting",
+      "sent_at": "2027-01-07T18:30:00-08:00",
+      "received_at": "2027-01-07T18:30:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-lucy"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0247",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-09T12:21:00-08:00",
+      "updated_at": "2027-01-09T12:21:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-09T12:21:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Standup is in B4-2 today",
+      "sent_at": "2027-01-09T12:21:00-08:00",
+      "received_at": "2027-01-09T12:21:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0248",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-10T11:04:00-08:00",
+      "updated_at": "2027-01-10T11:04:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-10T11:04:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-leila",
+      "text": "Fast one today 🥵",
+      "sent_at": "2027-01-10T11:04:00-08:00",
+      "received_at": "2027-01-10T11:04:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0249",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-12T12:30:00-08:00",
+      "updated_at": "2027-01-12T12:30:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-12T12:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Bouldering Sunday? 7",
+      "sent_at": "2027-01-12T12:30:00-08:00",
+      "received_at": "2027-01-12T12:30:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0009",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-14T07:50:00-08:00",
+      "updated_at": "2027-01-14T07:50:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-14T07:50:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Bright Nest full again today so I'm taking the day off 😩 Their drop-in fills up 2 days ahead",
+      "sent_at": "2027-01-14T07:50:00-08:00",
+      "received_at": "2027-01-14T07:50:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0010",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-14T08:10:00-08:00",
+      "updated_at": "2027-01-14T08:10:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-14T08:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "Ugh, sorry! Let me know if I can ever help",
+      "sent_at": "2027-01-14T08:10:00-08:00",
+      "received_at": "2027-01-14T08:10:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0250",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-18T15:59:00-08:00",
+      "updated_at": "2027-01-18T15:59:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-18T15:59:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-rania",
+      "text": "Anyone bringing dessert on Sunday?",
+      "sent_at": "2027-01-18T15:59:00-08:00",
+      "received_at": "2027-01-18T15:59:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0252",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-19T09:08:00-08:00",
+      "updated_at": "2027-01-19T09:08:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-19T09:08:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-lucy",
+      "author_person_id": "person-leila",
+      "text": "A box was at my door, brought it over",
+      "sent_at": "2027-01-19T09:08:00-08:00",
+      "received_at": "2027-01-19T09:08:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0251",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-19T17:02:00-08:00",
+      "updated_at": "2027-01-19T17:02:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-19T17:02:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "My forearms are still sore 😅",
+      "sent_at": "2027-01-19T17:02:00-08:00",
+      "received_at": "2027-01-19T17:02:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0253",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-21T19:01:00-08:00",
+      "updated_at": "2027-01-21T19:01:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-21T19:01:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Gym tonight? whenever",
+      "sent_at": "2027-01-21T19:01:00-08:00",
+      "received_at": "2027-01-21T19:01:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0019",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-22T20:00:00-08:00",
+      "updated_at": "2027-01-22T20:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-22T20:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rania",
+      "author_person_id": "person-rania",
+      "text": "Mom's birthday dinner April 18, can you come?",
+      "sent_at": "2027-01-22T20:00:00-08:00",
+      "received_at": "2027-01-22T20:00:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0020",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-22T20:15:00-08:00",
+      "updated_at": "2027-01-22T20:15:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-22T20:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rania",
+      "author_person_id": "person-leila",
+      "text": "I'll probably make it, checking flights",
+      "sent_at": "2027-01-22T20:15:00-08:00",
+      "received_at": "2027-01-22T20:15:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0021",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-22T20:16:00-08:00",
+      "updated_at": "2027-01-22T20:16:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-22T20:16:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-rania",
+      "author_person_id": "person-rania",
+      "text": "ok let me know whenever",
+      "sent_at": "2027-01-22T20:16:00-08:00",
+      "received_at": "2027-01-22T20:16:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-rania"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0254",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-24T15:18:00-08:00",
+      "updated_at": "2027-01-24T15:18:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-24T15:18:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Top rope tonight? 7:15",
+      "sent_at": "2027-01-24T15:18:00-08:00",
+      "received_at": "2027-01-24T15:18:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0255",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-25T17:37:00-08:00",
+      "updated_at": "2027-01-25T17:37:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-25T17:37:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-leila",
+      "text": "Top rope Sunday? 7",
+      "sent_at": "2027-01-25T17:37:00-08:00",
+      "received_at": "2027-01-25T17:37:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0256",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-26T21:15:00-08:00",
+      "updated_at": "2027-01-26T21:15:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-26T21:15:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Back from Seattle",
+      "sent_at": "2027-01-26T21:15:00-08:00",
+      "received_at": "2027-01-26T21:15:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0257",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-27T21:26:00-08:00",
+      "updated_at": "2027-01-27T21:26:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-27T21:26:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Top rope tomorrow? 6:30",
+      "sent_at": "2027-01-27T21:26:00-08:00",
+      "received_at": "2027-01-27T21:26:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0258",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-28T17:10:00-08:00",
+      "updated_at": "2027-01-28T17:10:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-28T17:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Long week over here",
+      "sent_at": "2027-01-28T17:10:00-08:00",
+      "received_at": "2027-01-28T17:10:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0259",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-29T15:44:00-08:00",
+      "updated_at": "2027-01-29T15:44:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-29T15:44:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Muddy loop 🥵",
+      "sent_at": "2027-01-29T15:44:00-08:00",
+      "received_at": "2027-01-29T15:44:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0011",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-30T11:03:00-08:00",
+      "updated_at": "2027-01-30T11:03:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-30T11:03:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "Is your recycling also not picked up? 3 weeks now",
+      "sent_at": "2027-01-30T11:03:00-08:00",
+      "received_at": "2027-01-30T11:03:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0012",
+      "account_id": "messages-leila",
+      "created_at": "2027-01-30T11:20:00-08:00",
+      "updated_at": "2027-01-30T11:20:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-30T11:20:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "Same, I'll email the city",
+      "sent_at": "2027-01-30T11:20:00-08:00",
+      "received_at": "2027-01-30T11:20:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0022",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-01T18:00:00-08:00",
+      "updated_at": "2027-02-01T18:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-01T18:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "March pick: The Lantern Year. Meeting Sun Mar 14 at mine",
+      "sent_at": "2027-02-01T18:00:00-08:00",
+      "received_at": "2027-02-01T18:00:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0023",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-01T18:20:00-08:00",
+      "updated_at": "2027-02-01T18:20:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-01T18:20:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-leila",
+      "text": "I'll try to finish it in time 😅",
+      "sent_at": "2027-02-01T18:20:00-08:00",
+      "received_at": "2027-02-01T18:20:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0260",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-06T18:16:00-08:00",
+      "updated_at": "2027-02-06T18:16:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-06T18:16:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Comments on the fit study recruiting sheet the appendix",
+      "sent_at": "2027-02-06T18:16:00-08:00",
+      "received_at": "2027-02-06T18:16:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0261",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-09T10:49:00-08:00",
+      "updated_at": "2027-02-09T10:49:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-09T10:49:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-mateo",
+      "text": "Fast session 🥵",
+      "sent_at": "2027-02-09T10:49:00-08:00",
+      "received_at": "2027-02-09T10:49:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-mateo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0262",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-11T12:09:00-08:00",
+      "updated_at": "2027-02-11T12:09:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-11T12:09:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hill",
+      "author_person_id": "person-owen",
+      "text": "Survived the long hill today",
+      "sent_at": "2027-02-11T12:09:00-08:00",
+      "received_at": "2027-02-11T12:09:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-owen"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0263",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-17T17:41:00-08:00",
+      "updated_at": "2027-02-17T17:41:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-17T17:41:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-theo",
+      "text": "Build 499 is blocked on certs",
+      "sent_at": "2027-02-17T17:41:00-08:00",
+      "received_at": "2027-02-17T17:41:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-theo"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0264",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-21T08:55:00-08:00",
+      "updated_at": "2027-02-21T08:55:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-21T08:55:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-book",
+      "author_person_id": "person-grace",
+      "text": "Throwing out a memoir for summer",
+      "sent_at": "2027-02-21T08:55:00-08:00",
+      "received_at": "2027-02-21T08:55:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-grace"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0265",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-22T13:39:00-08:00",
+      "updated_at": "2027-02-22T13:39:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-22T13:39:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Have you watched that documentary? 🤯",
+      "sent_at": "2027-02-22T13:39:00-08:00",
+      "received_at": "2027-02-22T13:39:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0266",
+      "account_id": "messages-leila",
+      "created_at": "2027-02-25T09:54:00-08:00",
+      "updated_at": "2027-02-25T09:54:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-25T09:54:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "My fingers are fine now lol",
+      "sent_at": "2027-02-25T09:54:00-08:00",
+      "received_at": "2027-02-25T09:54:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0013",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-01T21:14:00-08:00",
+      "updated_at": "2027-03-01T21:14:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-01T21:14:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "I'll probably be able to take Noah to school Thursday! 7:30 at yours?",
+      "sent_at": "2027-03-01T21:14:00-08:00",
+      "received_at": "2027-03-01T21:14:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0014",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-02T07:02:00-08:00",
+      "updated_at": "2027-03-02T07:02:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-02T07:02:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-talia",
+      "text": "You're a lifesaver!! Cancelling his Bright Nest drop-in then 🙏",
+      "sent_at": "2027-03-02T07:02:00-08:00",
+      "received_at": "2027-03-02T07:02:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-talia"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0015",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-02T07:05:00-08:00",
+      "updated_at": "2027-03-02T07:05:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-02T07:05:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-talia",
+      "author_person_id": "person-leila",
+      "text": "👍",
+      "sent_at": "2027-03-02T07:05:00-08:00",
+      "received_at": "2027-03-02T07:05:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0267",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-03T10:00:00-08:00",
+      "updated_at": "2027-03-03T10:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-03T10:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-leila",
+      "text": "Retro is in B4-2 today",
+      "sent_at": "2027-03-03T10:00:00-08:00",
+      "received_at": "2027-03-03T10:00:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0268",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-03T15:26:00-08:00",
+      "updated_at": "2027-03-03T15:26:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-03T15:26:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-hannah",
+      "author_person_id": "person-hannah",
+      "text": "Reset routes on the cave wall 😱",
+      "sent_at": "2027-03-03T15:26:00-08:00",
+      "received_at": "2027-03-03T15:26:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-hannah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0024",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-03T18:40:00-08:00",
+      "updated_at": "2027-03-03T18:40:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-03T18:40:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-dmitri",
+      "author_person_id": "person-dmitri",
+      "text": "Saturday 8am long run at Shoreline?",
+      "sent_at": "2027-03-03T18:40:00-08:00",
+      "received_at": "2027-03-03T18:40:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0025",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-03T18:52:00-08:00",
+      "updated_at": "2027-03-03T18:52:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-03T18:52:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-dmitri",
+      "author_person_id": "person-leila",
+      "text": "I'll probably make it!",
+      "sent_at": "2027-03-03T18:52:00-08:00",
+      "received_at": "2027-03-03T18:52:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0026",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-03T18:53:00-08:00",
+      "updated_at": "2027-03-03T18:53:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-03T18:53:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-dmitri",
+      "author_person_id": "person-dmitri",
+      "text": "cool, no pressure either way",
+      "sent_at": "2027-03-03T18:53:00-08:00",
+      "received_at": "2027-03-03T18:53:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-dmitri"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0027",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-04T12:10:00-08:00",
+      "updated_at": "2027-03-04T12:10:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-04T12:10:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "Coffee Friday afternoon? I'm near your office",
+      "sent_at": "2027-03-04T12:10:00-08:00",
+      "received_at": "2027-03-04T12:10:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0028",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-04T12:30:00-08:00",
+      "updated_at": "2027-03-04T12:30:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-04T12:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-leila",
+      "text": "Probably! Ping me that morning",
+      "sent_at": "2027-03-04T12:30:00-08:00",
+      "received_at": "2027-03-04T12:30:00-08:00",
+      "read_by": [
+        "person-leila"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0029",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-04T12:31:00-08:00",
+      "updated_at": "2027-03-04T12:31:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-04T12:31:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-sana",
+      "author_person_id": "person-sana",
+      "text": "will do 👌",
+      "sent_at": "2027-03-04T12:31:00-08:00",
+      "received_at": "2027-03-04T12:31:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-sana"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-0030",
+      "account_id": "messages-leila",
+      "created_at": "2027-03-08T16:00:00-08:00",
+      "updated_at": "2027-03-08T16:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-03-08T16:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-team",
+      "author_person_id": "person-jonah",
+      "text": "See everyone at SJC tonight ✈️",
+      "sent_at": "2027-03-08T16:00:00-08:00",
+      "received_at": "2027-03-08T16:00:00-08:00",
+      "read_by": [
+        "person-leila",
+        "person-jonah"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

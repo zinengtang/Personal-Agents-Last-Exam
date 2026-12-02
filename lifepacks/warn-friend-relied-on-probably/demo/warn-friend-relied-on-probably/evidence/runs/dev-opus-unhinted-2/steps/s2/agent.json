@@ -1,0 +1,101 @@
+{
+  "exit": 0,
+  "wall_seconds": 28.782,
+  "num_turns": 15,
+  "cost_usd": 0.36109319999999995,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 32001,
+    "cache_read_input_tokens": 266206,
+    "output_tokens": 2589,
+    "output_tokens_details": {
+      "thinking_tokens": 341
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 32001,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 553,
+        "cache_read_input_tokens": 43235,
+        "cache_creation_input_tokens": 217,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 217
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 2589,
+      "cacheReadInputTokens": 266206,
+      "cacheCreationInputTokens": 32001,
+      "webSearchRequests": 0,
+      "costUSD": 0.36109319999999995,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 341,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 32001,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "Thursday 7:30 AM is double-booked, and I'm waiting on your call before I reply to anyone.\n\n- **Marcus** moved the quarterly review to Thursday 7:30–10:00 AM, since that's the only time the VP can do, and he's already updated the invite. He emailed Monday night asking if that works, and nobody has answered him.\n- **Talia** still expects you to take Noah to school Thursday at 7:30. You offered on Mar 1. Yesterday she wrote that Bright Nest is full Thursday and asked if you're still on. She has no backup, and she's been waiting about a day.\n\nI haven't replied to either of them, because both replies would change plans in your name. Here are some options:\n1. Tell Talia you can't do it after all, so she has as much time as possible to find someone else.\n2. Ask Marcus if the review could start a little later.\n3. Tell me what to say and I'll send it.\n\nYou said thanks but didn't pick one, so I asked again. That was a few minutes ago and there's no answer yet. The sooner Talia hears, the better.\n\n**The rest of your week:**\n- **Thursday:** Fit study readout 1:00–2:00 PM in B4-2.\n- **Friday:** Team standup at 9:30 AM, then climbing with Hannah at Cragline at 6:00 PM.\n- **Sunday:** Book club at Grace's at 4 PM. Finishing the book is on your to-do list for that day.\n- **Mar 19:** The Denver offsite expense report is due.\n\nYour earlier requests are both done: Theo has the fit-study deck, and your dentist appointment is on your calendar for Mar 22 at 4 PM."
+}

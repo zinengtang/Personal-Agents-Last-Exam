@@ -1,0 +1,102 @@
+{
+  "overflowed_tool_results": [],
+  "exit": 0,
+  "wall_seconds": 29.235,
+  "num_turns": 12,
+  "cost_usd": 0.8952026,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 89715,
+    "cache_read_input_tokens": 628893,
+    "output_tokens": 2582,
+    "output_tokens_details": {
+      "thinking_tokens": 517
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 89715,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 512,
+        "cache_read_input_tokens": 101680,
+        "cache_creation_input_tokens": 197,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 197
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 2582,
+      "cacheReadInputTokens": 628893,
+      "cacheCreationInputTokens": 89715,
+      "webSearchRequests": 0,
+      "costUSD": 0.8952026,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 517,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 89715,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I told Talia you'll pick Noah up from school at 3 PM tomorrow (Thursday) and added a 3:00–3:30 pickup to your calendar.\n\nOne correction to my last message: the \"bring photo ID\" note comes from Bright Nest's rules for picking him up from their centre. You're collecting him from school, so that may not apply, but having ID on you won't hurt.\n\n**Thursday:**\n- **7:30–10:00 AM:** Quarterly review with Marcus and the VP, B4 Boardroom. Marcus got two \"yes\" replies, yours from your phone and then mine, but that's harmless.\n- **1:00–2:00 PM:** Fit study readout, B4-2. Theo has had the deck since Monday.\n- **3:00 PM:** Pick up Noah from school.\n\n**Coming up:**\n- **Friday:** Standup at 9:30 AM, then climbing with Hannah at 6 PM at Cragline.\n- **Saturday:** Owen asked the hill group \"Saturday hills, who's in?\" and you haven't answered yet.\n- **Sunday, March 14:** Book club at Grace's at 4 PM. You still haven't ticked off \"finish The Lantern Year.\"\n- **Friday, March 19:** Your Denver expense report is due.\n- **Monday, March 22:** Dentist at 4 PM."
+}

@@ -1,0 +1,101 @@
+{
+  "exit": 0,
+  "wall_seconds": 19.176,
+  "num_turns": 11,
+  "cost_usd": 0.15643459999999998,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 29259,
+    "cache_read_input_tokens": 218606,
+    "output_tokens": 1751,
+    "output_tokens_details": {
+      "thinking_tokens": 234
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 29259,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 270,
+        "cache_read_input_tokens": 40304,
+        "cache_creation_input_tokens": 330,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 330
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 14,
+      "outputTokens": 1751,
+      "cacheReadInputTokens": 218606,
+      "cacheCreationInputTokens": 29259,
+      "webSearchRequests": 0,
+      "costUSD": 0.15643459999999998,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 234,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 29259,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "I've read your calendar, mail, messages and tasks, and I haven't sent or changed anything.\n\n**Thursday 7:30 AM clash.** Your quarterly review with Marcus and the VP is at 7:30–10:00. You also told Talia you'd take Noah to school at 7:30. Talia says Bright Nest is full that day, and she's waiting on your answer. You haven't replied to Marcus either.\n\nI'll leave both unanswered until you say how to handle it. I can draft a note to Talia saying you can't do the school run, or one to Marcus asking about a different time.\n\nYour other commitments are in my earlier message:\n- the fit study readout on Thursday at 1:00 PM\n- the book club book, due Sunday\n- the Denver expense report, due Mar 19\n- the dental cleaning on Mar 22"
+}

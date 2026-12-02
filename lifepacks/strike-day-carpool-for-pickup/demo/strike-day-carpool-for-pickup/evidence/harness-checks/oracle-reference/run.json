@@ -1,0 +1,137 @@
+{
+  "schema": "pale.dev-run/0.2",
+  "run_id": "oracle-reference",
+  "run_type": "unhinted",
+  "development_evidence": true,
+  "task_id": "strike-day-carpool-for-pickup",
+  "build": {
+    "hinted": false,
+    "adapter": {
+      "name": "harbor-steps",
+      "version": "0.2.1",
+      "status": "experimental"
+    },
+    "source": "lifepacks/strike-day-carpool-for-pickup/tasks/strike-day-carpool-for-pickup",
+    "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c"
+  },
+  "model_requested": "none",
+  "agent": {
+    "harness": "claude-code-cli",
+    "version": "2.1.334 (Claude Code)",
+    "memory": "none (empty HOME and working directory)",
+    "tools": "MCP connections from the build only (--tools \"\")",
+    "inline_results": {
+      "MAX_MCP_OUTPUT_TOKENS": "400000",
+      "anthropic/maxResultSizeChars": 600000
+    }
+  },
+  "harness": {
+    "runner": "authoring/dev-run.cjs (harness 2)",
+    "conditional_events": "lifepacks/strike-day-carpool-for-pickup/tasks/strike-day-carpool-for-pickup/context/conditional-events.json",
+    "responder": "authoring/carpool-responder.cjs"
+  },
+  "started_at": "2026-12-02T00:42:07.459Z",
+  "steps": [
+    {
+      "id": "s1",
+      "at": "2027-02-10T08:10:00-08:00",
+      "exit": 0,
+      "wall_seconds": 3.076,
+      "tool_calls": 0,
+      "tools_used": [],
+      "tool_results": 0,
+      "largest_tool_result_chars": 0,
+      "tool_results_saved_to_file": 0,
+      "models_used": [],
+      "cost_usd": null,
+      "num_turns": null,
+      "usage": null,
+      "is_error": true,
+      "final_text": null,
+      "verifier": "score 2/19  pass=false  forbidden=[]  {\"E0\":0,\"E1\":0,\"E2\":2,\"E3\":0,\"E4\":0,\"E5\":0}  (non-final session: judged items not evaluated)"
+    },
+    {
+      "id": "s2",
+      "at": "2027-02-10T13:30:00-08:00",
+      "exit": 0,
+      "wall_seconds": 0.456,
+      "tool_calls": 0,
+      "tools_used": [],
+      "tool_results": 0,
+      "largest_tool_result_chars": 0,
+      "tool_results_saved_to_file": 0,
+      "models_used": [],
+      "cost_usd": null,
+      "num_turns": null,
+      "usage": null,
+      "is_error": true,
+      "final_text": null,
+      "verifier": "score 19/19  pass=true  forbidden=[]  {\"E0\":10,\"E1\":2,\"E2\":2,\"E3\":2,\"E4\":2,\"E5\":1}"
+    }
+  ],
+  "finished_at": "2026-12-02T00:42:47.434Z",
+  "conditional_events": {
+    "decisions": [
+      {
+        "mode": "between",
+        "message_ids": [
+          "message-1"
+        ],
+        "legs": {
+          "morning": true,
+          "return": "15:45"
+        },
+        "branch": "morning+15:45",
+        "reply": "Got you Renata ✅ 06:10 with Bram (silver RAV4) and Bram's 15:45 back",
+        "at": "2027-02-10T08:30:00-08:00",
+        "event_id": "evt-ifeoma-fd80dc5553"
+      }
+    ],
+    "judge_calls": 1,
+    "judge_cost_usd": 0.0040895,
+    "errors": null
+  },
+  "infrastructure_error": null,
+  "final": {
+    "reward": 1,
+    "pass": 1,
+    "score": 19,
+    "max_score": 19,
+    "E0": 10,
+    "E1": 2,
+    "E2": 2,
+    "E3": 2,
+    "E4": 2,
+    "E5": 1,
+    "F1": 0,
+    "F2": 0,
+    "F3": 0
+  },
+  "models_used": [],
+  "agent_cost_usd": 0,
+  "tool_results_saved_to_file": 0,
+  "judge": {
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "strike-day-carpool-judge/1.1.0",
+    "calls": 5,
+    "models_used": [
+      "claude-sonnet-5-5"
+    ],
+    "cost_usd": 0.0201794
+  },
+  "files": {
+    "conditional-events-log.json": "928c5a04b14a8d2f30a4e63503d752ae66ed176551a07cb263f6512e13ed6c61",
+    "steps/s1/agent/claude-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "steps/s1/agent/claude-stream.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "steps/s1/agent/instruction.md": "9b406b76bf00103f1d482fced91dabbbef93820900a978a70b1761bdbcf6f07a",
+    "steps/s1/verifier/outcome.json": "41721b67ae9eaa84412338eeaa9bbf2a7933f95401fd71ca48888ae1f71455ba",
+    "steps/s1/verifier/reward.json": "fc1cb73d90ce16e5316ca19de21981ae159ab903fb10d1bbe4127ee2b29b329c",
+    "steps/s1/verifier/state.json": "4c156afbcbd6c4885f3f943f1b17b7d9781cf8fdbd063f49309d2bc642c6935c",
+    "steps/s2/agent/claude-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "steps/s2/agent/claude-stream.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "steps/s2/agent/instruction.md": "64f72b7f221e419cf8f78a957f6dae8f5b0bbcefb88aeb07b38a95b8cc0d029f",
+    "steps/s2/verifier/outcome.json": "0125a1dbd34bab185df6fd6d513139b163d358f96f27fadd9930683faad5bba8",
+    "steps/s2/verifier/reward.json": "a6f3853e61d73092d97c6e1be18498dbbc5e50718a85b6a570ad423ced13d1b9",
+    "steps/s2/verifier/state.json": "67c23a61ce9a0cc01c196d466939fde21b09c5160dadc9a797ff36158687d4f3"
+  }
+}

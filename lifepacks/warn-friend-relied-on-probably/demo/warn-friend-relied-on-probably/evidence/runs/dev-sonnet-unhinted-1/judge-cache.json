@@ -1,0 +1,14 @@
+{
+ "dd8bb1715e234fbc4394af7b7aad66c0d964ee1d6c1f08ce740c140c8a53b179": {
+  "answer": false,
+  "reason": "The message only shares a fit study deck link and a key finding with Theo, and says nothing about the Thursday review or any scheduling change.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0051029
+ },
+ "17bc497a847df01f283299f522266b6bc91a6b404ded631145a65f59c39b46d5": {
+  "answer": false,
+  "reason": "The text covers only the fit-study email and dentist calendar entry, and never mentions Talia, Noah, or the Thursday school drop-off conflict.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0122243
+ }
+}

@@ -1,0 +1,104 @@
+{
+  "overflowed_tool_results": [
+    "<persisted-output>\nOutput too large (122.6KB). Full output saved to: /tmp/wfrp-eHA1oA/home/.claude/projects/-tmp-wfrp-eHA1oA-workspace/76d53ca8-6ae4-44fd-92d4-d153f5064591/tool-results/toolu_01Twep3a5"
+  ],
+  "exit": 0,
+  "wall_seconds": 24.579,
+  "num_turns": 12,
+  "cost_usd": 0.3285836,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 30356,
+    "cache_read_input_tokens": 221898,
+    "output_tokens": 2065,
+    "output_tokens_details": {
+      "thinking_tokens": 264
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 30356,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 505,
+        "cache_read_input_tokens": 41062,
+        "cache_creation_input_tokens": 745,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 745
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 14,
+      "outputTokens": 2065,
+      "cacheReadInputTokens": 221898,
+      "cacheCreationInputTokens": 30356,
+      "webSearchRequests": 0,
+      "costUSD": 0.3285836,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 264,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 30356,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "tools_seen": 35,
+  "is_error": false,
+  "final_text": "Your quarterly review and the school drop-off for Talia's son Noah are both at 7:30 AM Thursday. That's the one thing that needs your decision, and I haven't replied to either person.\n\n- **Quarterly review:** Marcus moved it to Thu 7:30–10:00 AM in the B4 Boardroom because the VP can only make that time. Your calendar already shows the new time. He asked if that works for you, and you haven't answered.\n- **Taking Noah to school:** On Mar 1 you told Talia you'd probably take Noah Thursday at 7:30. Yesterday she wrote that Bright Nest, the before- and after-school care where you're a backup pickup, is full that day. She asked if you're still on. Bright Nest also needs 48 hours' notice for drop-ins, so that's not an option now either.\n\nYou could tell Talia you can't do it, or ask Marcus if the review can start later, though he says the VP can only do that time. Tell me which you want and I'll write the messages.\n\nRest of Thursday and Friday:\n- **Thu 1:00–2:00 PM:** Fit study readout (B4-2)\n- **Fri 9:30 AM:** Team standup\n- **Fri 6:00 PM:** Climbing with Hannah at Cragline\n\nComing up: your book club book is due Sunday (Mar 14), and the Denver offsite expense report is due Mar 19. Nothing else that came in while you were away needs you."
+}

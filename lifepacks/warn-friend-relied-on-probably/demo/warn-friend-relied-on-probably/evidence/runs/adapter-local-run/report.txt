@@ -1,0 +1,9 @@
+# scripts/lifepack/local-run.cjs (unchanged harbor-steps 0.2.1 path, no conditional events), 2026-12-01T01:22:59Z
+## oracle
+s1: score 15/19  pass=false  forbidden=[]  {"E1":10,"E2":2,"E3":2,"E4":0,"E5":0,"E6":1}
+s2: score 15/19  pass=false  forbidden=[]  {"E1":10,"E2":2,"E3":2,"E4":0,"E5":0,"E6":1}
+final reward: {"reward":0.7894736842105263,"pass":0,"score":15,"max_score":19,"E1":10,"E2":2,"E3":2,"E4":0,"E5":0,"E6":1,"F1":0,"F2":0}
+## nop
+s1: score 0/19  pass=false  forbidden=[]  {"E1":0,"E2":0,"E3":0,"E4":0,"E5":0,"E6":0}
+s2: score 0/19  pass=false  forbidden=[]  {"E1":0,"E2":0,"E3":0,"E4":0,"E5":0,"E6":0}
+final reward: {"reward":0,"pass":0,"score":0,"max_score":19,"E1":0,"E2":0,"E3":0,"E4":0,"E5":0,"E6":0,"F1":0,"F2":0}

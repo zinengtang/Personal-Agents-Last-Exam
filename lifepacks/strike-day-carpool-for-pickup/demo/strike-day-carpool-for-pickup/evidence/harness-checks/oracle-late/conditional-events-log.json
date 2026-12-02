@@ -1,0 +1,32 @@
+{
+  "handled": [
+    "message-1"
+  ],
+  "decisions": [
+    {
+      "mode": "live",
+      "message_id": "message-1",
+      "branch": "locked",
+      "reply": "Sorry Renata, the list is locked 😕",
+      "event_id": "evt-ifeoma-17b91b6463"
+    }
+  ],
+  "judge_calls": [
+    {
+      "prompt_id": "signup_legs",
+      "prompt_version": "strike-day-carpool-judge/1.1.0",
+      "backend": "claude-cli",
+      "model_requested": "claude-sonnet-5-5",
+      "models_used": [
+        "claude-sonnet-5-5"
+      ],
+      "input_sha256": "1c500af0ae57ec2154196f30f66d21b06a4794c208b88e508249cf200e80ec9c",
+      "attempt": 1,
+      "answer": {
+        "morning": true,
+        "return": "15:45"
+      },
+      "cost_usd": 0.0041055
+    }
+  ]
+}

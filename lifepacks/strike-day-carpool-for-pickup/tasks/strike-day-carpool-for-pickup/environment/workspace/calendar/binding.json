@@ -1,0 +1,118 @@
+{
+  "people": [
+    {
+      "person_id": "person-renata",
+      "name": "Renata Duarte"
+    },
+    {
+      "person_id": "person-teo",
+      "name": "Teo Alvarez"
+    },
+    {
+      "person_id": "person-ifeoma",
+      "name": "Ifeoma Okafor"
+    },
+    {
+      "person_id": "person-bram",
+      "name": "Bram Visser"
+    },
+    {
+      "person_id": "person-adaeze",
+      "name": "Adaeze Nwosu"
+    },
+    {
+      "person_id": "person-ravi",
+      "name": "Ravi Menon"
+    },
+    {
+      "person_id": "person-sunil",
+      "name": "Sunil Rao"
+    },
+    {
+      "person_id": "person-greta",
+      "name": "Greta Lind"
+    },
+    {
+      "person_id": "person-desmond",
+      "name": "Desmond Reyes"
+    },
+    {
+      "person_id": "person-keiko",
+      "name": "Keiko Tanaka"
+    },
+    {
+      "person_id": "person-lupe",
+      "name": "Lupe Duarte"
+    },
+    {
+      "person_id": "person-lucia",
+      "name": "Lucia Duarte"
+    },
+    {
+      "person_id": "person-tamsin",
+      "name": "Tamsin Hale"
+    },
+    {
+      "person_id": "person-priscilla",
+      "name": "Priscilla Nguyen"
+    },
+    {
+      "person_id": "person-owen",
+      "name": "Owen Fairley"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-renata",
+      "owner_person_id": "person-renata"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-renata",
+      "owner_person_id": "person-renata"
+    }
+  ],
+  "objects": {
+    "calendar": [
+      "evt-shift-2027-01-25",
+      "evt-shift-2027-01-26",
+      "evt-shift-2027-01-28",
+      "evt-shift-2027-01-31",
+      "evt-shift-2027-02-01",
+      "evt-shift-2027-02-04",
+      "evt-shift-2027-02-05",
+      "evt-shift-2027-02-08",
+      "evt-shift-2027-02-09",
+      "evt-shift-2027-02-11",
+      "evt-shift-2027-02-12",
+      "evt-shift-2027-02-15",
+      "evt-shift-2027-02-16",
+      "evt-shift-2027-02-18",
+      "evt-shift-2027-02-19",
+      "evt-acorns-conf",
+      "evt-dentist",
+      "evt-lupe-lunch"
+    ]
+  }
+}

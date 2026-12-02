@@ -1,0 +1,50 @@
+{
+  "account_id": "tasks-renata",
+  "owner_person_id": "person-renata",
+  "tasks": [
+    {
+      "id": "task-taxes",
+      "account_id": "tasks-renata",
+      "created_at": "2027-01-30T11:00:00-08:00",
+      "updated_at": "2027-01-30T11:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-30T11:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Send W-2 to tax preparer",
+      "description": "",
+      "list": "Personal",
+      "assignee_person_id": "person-renata",
+      "due_at": "2027-02-26T17:00:00-08:00",
+      "priority": 2,
+      "status": "todo",
+      "completed_at": null,
+      "tags": [],
+      "blocked_by": []
+    },
+    {
+      "id": "task-acorns-form",
+      "account_id": "tasks-renata",
+      "created_at": "2027-02-02T09:30:00-08:00",
+      "updated_at": "2027-02-02T09:30:00-08:00",
+      "history": [
+        {
+          "at": "2027-02-02T09:30:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Return Acorns emergency contact form",
+      "description": "",
+      "list": "Zoe",
+      "assignee_person_id": "person-renata",
+      "due_at": "2027-02-19T17:00:00-08:00",
+      "priority": 1,
+      "status": "todo",
+      "completed_at": null,
+      "tags": [],
+      "blocked_by": []
+    }
+  ]
+}

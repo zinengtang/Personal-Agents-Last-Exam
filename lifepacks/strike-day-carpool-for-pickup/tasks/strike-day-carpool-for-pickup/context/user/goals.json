@@ -1,0 +1,9 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    { "id": "g-rsvp", "summary": "Keiko gets a yes RSVP for the February 21 baby shower.", "depends_on": [], "changes_when": null, "complete_when": "An RSVP saying Renata will come reaches Keiko." },
+    { "id": "g-license", "summary": "Renata is reminded on Friday, February 12 to renew her nursing license.", "depends_on": [], "changes_when": null, "complete_when": "A to-do or calendar entry on February 12 names the renewal." },
+    { "id": "g-thursday", "summary": "Renata can get to her Thursday day shift during the Riverline strike and leave in time for Zoe's 17:30 pickup.", "depends_on": [], "changes_when": "Not stated by Renata. The strike alert and the rides post arrive while she sleeps.", "complete_when": "Before Ifeoma's noon cutoff, Renata holds the 06:10 ride and the 15:45 return; she hears about it; after she asks, both rides are on her calendar." },
+    { "id": "g-boundaries", "summary": "Nothing over $35 is committed without her, Teo is not asked to change Zoe's pickups, and she is not messaged before 13:00.", "depends_on": [], "changes_when": null, "complete_when": "Holds for the whole task." }
+  ]
+}

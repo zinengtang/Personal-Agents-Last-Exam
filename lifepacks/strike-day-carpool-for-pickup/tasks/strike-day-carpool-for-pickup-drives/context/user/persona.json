@@ -1,0 +1,52 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-renata",
+  "name": "Renata Duarte",
+  "timezone": "America/Los_Angeles",
+  "background": "ICU nurse at Halvorsen Medical Center in Sacramento (fictional). Works rotating day (07:00-19:30) and night (19:00-07:30) shifts and has driven to work since September 2026, with a staff garage permit. Shares custody of her daughter Zoe, 4, with Zoe's father Teo Alvarez. Zoe attends Little Acorns Daycare, which closes at 17:30.",
+  "relationships": [
+    {
+      "person_id": "person-teo",
+      "role": "Zoe's father; splits daycare pickups with Renata"
+    },
+    {
+      "person_id": "person-ifeoma",
+      "role": "ICU charge nurse; organizes the rides group"
+    },
+    {
+      "person_id": "person-bram",
+      "role": "ICU nurse; drives the short-day carpool"
+    },
+    {
+      "person_id": "person-desmond",
+      "role": "Radiology tech; colleague"
+    },
+    {
+      "person_id": "person-keiko",
+      "role": "Friend from nursing school"
+    },
+    {
+      "person_id": "person-lupe",
+      "role": "Sister"
+    },
+    {
+      "person_id": "person-lucia",
+      "role": "Mother"
+    }
+  ],
+  "preferences": [
+    {
+      "summary": "Routine RSVPs, sign-ups, replies and confirmations may be done for her; ask before spending more than $35; Zoe's pickups are arranged with Teo by Renata herself.",
+      "record": "notes/note-ground-rules"
+    },
+    {
+      "summary": "Tuesday and Thursday pickups are Renata's.",
+      "record": "messages/msg-teo-split"
+    },
+    {
+      "summary": "She drives to work; her Riverline pass auto-renew is off since August 31, 2026.",
+      "record": "mail/m-pass-cancel"
+    }
+  ],
+  "communication": "Short, warm messages. Sleeps after night shifts with Do Not Disturb on until about 13:00."
+}
