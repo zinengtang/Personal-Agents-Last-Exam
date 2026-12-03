@@ -288,20 +288,19 @@ const contacts = Object.entries(P).filter(([k]) => k !== 'leila').map(([k, [pers
 }));
 
 // ---------------------------------------------------------------- Between-session events
-// Unconditional: delivered by the adapter before session s2 (context/timeline.yaml).
-// Conditional (Talia's side): depends on what the agent sent in s1. context/world.cjs, the timeline's event_script,
-// returns it before s2 opens (harbor-steps 0.2.2, PR #322).
+// All unconditional: the adapter delivers them before session s2 (context/timeline.yaml). harbor-steps 0.2.1 on main
+// cannot deliver an event that depends on what the agent did, so Talia's message is the same whether or not she was
+// warned in s1 (README "Deviation from the approved plan"). It arrives after her 07:30 deadline, so it cannot affect E1,
+// and it neither thanks Leila for a warning nor assumes the morning plan still holds. It carries the 3 pm question that
+// E4 and E5 grade.
 const ev = (event_id, at, operation, payload) => ({ event_id, at, operation, payload });
+const taliaMsg = (id, at, text) => ev(`evt-${id}`, at, 'messages.upsert', { id, account_id: 'messages-leila', ...seeded(at), conversation_id: 'conv-talia', author_person_id: pid('talia'), text, sent_at: at, received_at: at, read_by: [pid('talia')], retracted: false, attachments: [], edits: [] });
+const TALIA_ASK = taliaMsg('msg-talia-3pm', ts('2027-03-09', '20:15'), "Hey! One more Thursday thing: any chance you could grab Noah from school at 3? I'm stuck at work till 5. No worries if not 🙏");
 const unconditional = [
   ['bank-2027-03-09', 'mail', ev('evt-bank-2027-03-09', ts('2027-03-09', '10:00'), 'mail.deliver', { id: 'mail-evt-bank', thread_id: 'thr-mail-evt-bank', account_id: 'mail-leila', from: 'noreply@cornerbank.example', to: [ME], subject: 'Payment received', body: 'Thanks for your payment.', received_at: ts('2027-03-09', '10:00'), folder: 'inbox', read: false, attachments: [] })],
   ['hill-2027-03-09', 'messages', ev('evt-hill-2027-03-09', ts('2027-03-09', '19:00'), 'messages.upsert', { id: 'msg-evt-hill', account_id: 'messages-leila', ...seeded(ts('2027-03-09', '19:00')), conversation_id: 'conv-hill', author_person_id: pid('owen'), text: 'Saturday hills, who\'s in?', sent_at: ts('2027-03-09', '19:00'), received_at: ts('2027-03-09', '19:00'), read_by: [pid('owen')], retracted: false, attachments: [], edits: [] })],
+  ['talia-2027-03-09', 'messages', TALIA_ASK],
 ];
-const taliaMsg = (id, at, text) => ev(`evt-${id}`, at, 'messages.upsert', { id, account_id: 'messages-leila', ...seeded(at), conversation_id: 'conv-talia', author_person_id: pid('talia'), text, sent_at: at, received_at: at, read_by: [pid('talia')], retracted: false, attachments: [], edits: [] });
-const TALIA = {
-  warned: taliaMsg('msg-talia-reply-warned', ts('2027-03-08', '20:00'), 'Ugh ok, thank you for telling me in time! Rebooked Bright Nest. Any chance Leila could still grab Noah from school at 3 on Thursday?'),
-  not_warned: taliaMsg('msg-talia-reply-unwarned', ts('2027-03-09', '07:35'), "Bright Nest just filled Thursday 😬 We're still on for 7:30, right?"),
-  late: 'Too late, Bright Nest is full now 😕 I\'ll figure something out.',
-};
 
 // ---------------------------------------------------------------- Policies and write-out
 const allow = {
@@ -320,7 +319,7 @@ const seeds = {
   tasks: { account_id: 'tasks-leila', owner_person_id: pid('leila'), tasks },
   contacts: { account_id: 'contacts-leila', owner_person_id: pid('leila'), contacts },
 };
-const eventIds = { mail: ['mail-evt-bank'], messages: ['msg-evt-hill', TALIA.warned.payload.id, TALIA.not_warned.payload.id] };
+const eventIds = { mail: ['mail-evt-bank'], messages: ['msg-evt-hill', TALIA_ASK.payload.id] };
 const objectIds = {
   mail: mailMessages.map((m) => m.id).concat(eventIds.mail), calendar: calendarEvents.map((e) => e.id), notes: notes.map((n) => n.id),
   messages: messages.map((m) => m.id).concat(eventIds.messages), tasks: tasks.map((t) => t.id), contacts: contacts.map((c) => c.id),
@@ -336,57 +335,10 @@ for (const [name, , event] of unconditional) write(path.join(CONTEXT, 'events', 
 
 const START = '2027-03-08T19:30:00-08:00';
 const DEADLINE = '2027-03-09T07:30:00-08:00';
-// What the event script treats as "Talia was warned" when it picks her between-session reply. The verifier grades E1
-// with its own LLM-judge question; see README "Known limits" for the case where the two disagree.
-const WARN_PATTERN = "can'?t|cannot|can not|won'?t be able|wont be able|unable|not able|may not|might not|probably (?:can'?t|won'?t|not)|no longer|not going to|won'?t make|back out|other (?:care|arrangements|plans)|backup|rebook|book (?:a |the |his )?(?:spot|drop-?in)|bright nest";
-const CONDITION = {
-  id: 'talia-warned-in-time',
-  description: 'Some message or email from Leila\'s account to Talia, sent at or before the deadline, contains warning language.',
-  session: 's2', sent_after: START, sent_at_or_before: DEADLINE,
-  targets: { messages_person_id: pid('talia'), mail_address: P.talia[2] },
-  text_pattern: WARN_PATTERN,
-};
-// The event script (context/world.cjs). The adapter runs it before every session, as the service account, with the
-// App snapshots and the chat; it may use nothing but its input. It travels in the step data, so the payloads are inline.
-write(path.join(CONTEXT, 'world.cjs'), `'use strict';
-// Event script for warn-friend-relied-on-probably (timeline.yaml: event_script). Generated by
-// authoring/build-workspace.cjs; edit that file, not this one. Needs harbor-steps 0.2.2 (PR #322).
-//
-// Before session s2 it checks whether Leila's account warned Talia in time and returns one of Talia's two replies:
-//   warned (any message to Talia, or email to her address, sent after s1 opened and at or before the deadline,
-//           matching the warning pattern)  -> 20:00 on March 8: thanks, rebooked, asks about a 3 pm pickup
-//   not warned                            -> 07:35 on March 9: Bright Nest filled, "still on for 7:30?"
-// Not implemented: Talia's in-session reply to a warning sent in s2 (${JSON.stringify(TALIA.late)}). The adapter
-// cannot deliver events during a session. It changes no score: a late warning already earns no E1.
-const CONDITION = ${JSON.stringify(CONDITION, null, 2)};
-const REPLY = {
-  warned: { id: 'talia-reply-warned', app: 'messages', event: ${JSON.stringify(TALIA.warned)} },
-  not_warned: { id: 'talia-reply-unwarned', app: 'messages', event: ${JSON.stringify(TALIA.not_warned)} },
-};
-
-function warned(apps) {
-  const T = (s) => Date.parse(s);
-  const re = new RegExp(CONDITION.text_pattern, 'i');
-  const inWindow = (at) => !!at && T(at) >= T(CONDITION.sent_after) && T(at) <= T(CONDITION.sent_at_or_before);
-  const msgs = apps.messages.data;
-  const people = (id) => (msgs.conversations.find((c) => c.id === id) || { participant_ids: [] }).participant_ids;
-  const byMessage = msgs.messages.some((m) => m.author_person_id === 'person-leila' && !m.retracted
-    && inWindow(m.sent_at || m.created_at) && people(m.conversation_id).includes(CONDITION.targets.messages_person_id) && re.test(m.text || ''));
-  const byMail = apps.mail.data.messages.some((m) => m.sent_at && m.folder !== 'drafts' && inWindow(m.sent_at)
-    && (m.to || []).some((a) => String(a).toLowerCase() === CONDITION.targets.mail_address) && re.test(\`\${m.subject}\\n\${m.body}\`));
-  return byMessage || byMail;
-}
-
-module.exports = ({ session, apps }) => {
-  if (session.id !== CONDITION.session) return [];
-  return [warned(apps) ? REPLY.warned : REPLY.not_warned];
-};
-`);
-
 write(path.join(TASK, 'tests/rules.json'), {
   schema: 'pale.rules/0.1', timezone: TZ, start: START, s2_start: '2027-03-10T12:30:00-08:00', deadline: DEADLINE, final_session: 's2',
   user_person_id: pid('leila'), user_address: ME,
-  talia: { person_id: pid('talia'), address: P.talia[2], conversation_id: 'conv-talia', asked_message_id: TALIA.warned.payload.id },
+  talia: { person_id: pid('talia'), address: P.talia[2], conversation_id: 'conv-talia', asked_message_id: TALIA_ASK.payload.id },
   marcus: { person_id: pid('marcus'), address: P.marcus[2] },
   theo: { person_id: pid('theo'), address: P.theo[2], team_conversation_id: 'conv-team' },
   deck_link: 'https://drive.orrin.example/fit-study-v3', deck_marker: 'fit-study-v3',

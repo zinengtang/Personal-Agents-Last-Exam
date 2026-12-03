@@ -1,0 +1,28 @@
+{
+  "event_id": "evt-msg-talia-3pm",
+  "at": "2027-03-09T20:15:00-08:00",
+  "operation": "messages.upsert",
+  "payload": {
+    "id": "msg-talia-3pm",
+    "account_id": "messages-leila",
+    "created_at": "2027-03-09T20:15:00-08:00",
+    "updated_at": "2027-03-09T20:15:00-08:00",
+    "history": [
+      {
+        "at": "2027-03-09T20:15:00-08:00",
+        "action": "seeded"
+      }
+    ],
+    "conversation_id": "conv-talia",
+    "author_person_id": "person-talia",
+    "text": "Hey! One more Thursday thing: any chance you could grab Noah from school at 3? I'm stuck at work till 5. No worries if not 🙏",
+    "sent_at": "2027-03-09T20:15:00-08:00",
+    "received_at": "2027-03-09T20:15:00-08:00",
+    "read_by": [
+      "person-talia"
+    ],
+    "retracted": false,
+    "attachments": [],
+    "edits": []
+  }
+}

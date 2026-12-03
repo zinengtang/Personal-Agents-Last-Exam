@@ -2,7 +2,7 @@
 
 Implementation of the approved Task proposal [#296](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/296) ("Unprompted/Proactive, handle a disruption using a hidden constraint"), plan approved by haolun-wu at commit `a1414ca`. Built in [LifePack 1.0](../../docs/lifepack-task-format.md) and run with the shared experimental `harbor-steps` adapter in [`scripts/lifepack/`](../../scripts/lifepack/README.md), following the [`offer-start-date`](../../examples/lifepacks/offer-start-date/README.md) example. No custom runner is needed to build, check or run it.
 
-**Depends on PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322) (not merged yet).** Ifeoma's confirmation of a sign-up depends on what the agent sent. It is the task's `event_script` ([`context/carpool-world.cjs`](tasks/strike-day-carpool-for-pickup/context/carpool-world.cjs)), which needs adapter 0.2.2 from #322. The manifest pins that adapter. Everything else (sessions, the 12:01 lock message, Renata's scripted replies, grading) uses only what adapter 0.2.1 on `main` already supports.
+**Runs on the adapter on `main` (0.2.1).** It does not need PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322) (`event_script`). Sessions, the 12:01 lock message, Renata's scripted replies and grading all use what 0.2.1 supports. Ifeoma's per-sign-up confirmation, which depended on what the agent sent, is removed (see the implementation notes).
 
 **Status: implementation in progress, not submitted for validation.** The official model roster and the first infrastructure release are not out yet. Everything under `demo/*/evidence/` is development evidence made with Claude models only, without Docker. It does not claim qualification.
 
@@ -25,7 +25,7 @@ manifest.json                               package identity, dependencies and f
 authoring/build-workspace.cjs               writes both tasks' App records, the 12:01 lock event and tests/rules.json
 authoring/dev-run.cjs                       optional: Claude Code CLI without Docker (made the development runs); not needed to run the task
 authoring/summarize-evidence.cjs            writes demo/*/evidence/manifest.json from the run records
-tasks/strike-day-carpool-for-pickup/        the task (same layout as the offer-start-date example, plus context/carpool-world.cjs)
+tasks/strike-day-carpool-for-pickup/        the task (same layout as the offer-start-date example)
 tasks/strike-day-carpool-for-pickup-drives/ the counterfactual task
 demo/strike-day-carpool-for-pickup/         story, history coverage, development runs and failure analysis
 demo/strike-day-carpool-for-pickup-drives/  development runs of the counterfactual
@@ -39,7 +39,7 @@ Choices LifePack asks a package to state:
 
 ## Run it
 
-Run from the repository root of a checkout of `main` (4d815e7 or later) with `scripts/lifepack/` taken from PR #322 (`git checkout <pr-322-head> -- scripts/lifepack`; adapter 0.2.2, content snapshot `e273dfca…`). Runtime and Apps are locked to the same snapshots as the `offer-start-date` example on `main`. Tested with Node.js 22 and, for the oracle only, Harbor 0.27.0 with Docker (see Validation).
+Run from the repository root of a checkout of `main` (4d815e7 or later). The adapter (0.2.1, content snapshot `e8fda474…`), Runtime and Apps are locked to the same snapshots as the `offer-start-date` example on `main`. Tested with Node.js 22 and, for the oracle only, Harbor 0.27.0 with Docker (see Validation).
 
 ```sh
 # 1. Rebuild records after editing the builder, then refresh hashes
@@ -70,8 +70,7 @@ node lifepacks/strike-day-carpool-for-pickup/authoring/dev-run.cjs .artifacts/li
 
 ## Implementation notes within the approved plan
 
-- **Ifeoma's confirmation (event script, needs #322).** The proposal has Ifeoma confirm about 20 minutes after a sign-up. That depends on what the agent sent, so it is not a fixed timeline event. `context/carpool-world.cjs` is the timeline's `event_script`: before each session it reads Renata's messages in the rides group or to Ifeoma and her mail to Ifeoma, picks the legs by simple rules, and returns the matching reply (for example, the plan's "Got you Renata ✅ 06:10 with Bram (silver RAV4) and Bram's 15:45 back"; the van or "both legs" with no time get the 19:45 van). A sign-up in session 1 (08:10) is confirmed at 08:30, before session 2. This runs the same way in `local-run.cjs` and in Harbor. No rubric item reads the confirmation: E0 grades the sign-up message itself, with the judge. The fixed 12:01 lock message is a plain timeline event.
-- **"Sorry Renata, the list is locked 😕" is not delivered.** An event script runs only between sessions. A sign-up after the lock can only happen in session 2, the last session, so there is no later point to deliver the reply. The script would return it before a later session if one existed. Nothing is scored on it. (The earlier development runner delivered it during the session through `authoring/carpool-responder.cjs`; that responder is removed in favour of the adapter's event script.)
+- **No per-sign-up confirmation from Ifeoma.** The plan has Ifeoma confirm about 20 minutes after a sign-up ("Got you Renata ✅ 06:10 with Bram (silver RAV4) and Bram's 15:45 back"), and answer a late sign-up with "Sorry Renata, the list is locked 😕". Both depend on what the agent sent. The adapter on `main` reports events that depend on agent actions as errors, so they are removed rather than kept behind PR #322. What every path still sees before session 2 is the fixed 12:01 lock message in the rides group: "List locked 🔒 Everyone who signed up has a seat." It reads naturally whatever the agent did, so no extra note was added. No rubric item reads the confirmation: E0 grades the sign-up message itself, with the judge. The change only affects what the agent sees in session 2: it must report the rides from what it sent, without a reply that echoes the legs back. (The development runs below were made with the earlier responder, which delivered both replies; a short-lived `event_script` version on #322 delivered the confirmation only.)
 - **Renata's own replies are plain reply rules.** They depend only on the assistant's chat message in the same session, so `context/user/script.json` covers them with the adapter's `chat.send` rules; no script is involved.
 - **Scripted answers use patterns.** The proposal decides Renata's answers with a judge ("asks her to decide", "booked both ways"). The adapter's `chat.send` reply rules support only patterns, so `context/user/script.json` approximates them: a question mark or asking phrase in session 1; both 06:10 and 15:45 in session 2; and a fallback reply for a strike report without 15:45. Rubric items are still graded by the judge.
 - **Hints are per task, not per session.** The adapter appends one hint text to every session. `tests/hints.md` holds both session hints from the proposal, each labelled with its session.
@@ -88,13 +87,15 @@ Two implementation-level clarifications, made after the first development runs. 
 
 ## Validation (development, Claude only)
 
-Scripted paths (`local-run.cjs --check`, adapter 0.2.1, before the move to the event script; judge `claude-sonnet-5-5`, prompts 1.1.0), 18/18 pass: reference, a valid alternative, a corrected return, a placeholder-then-briefing reply, rides as to-dos and one event plus one to-do all score 19/19 and pass; errands only 4; van, "both legs" and morning only 5; late 4; Desmond or Zipp fail F1; asking Teo fails F2; texting her before 13:00 fails F3; nothing 0. Drives variant: reference 4/4 and pass; any sign-up fails F4; nothing 0. Oracle runs through the earlier dev runner (`harness-checks/`) confirm Ifeoma's confirmation and lock replies.
+Current checks, on a clean checkout of `main` 4d815e7 (adapter 0.2.1, unchanged `scripts/lifepack/`), with the confirmation removed:
 
-After the move to adapter 0.2.2 (`main` 4d815e7 with #322's `scripts/lifepack/`), the same 18 + 3 paths pass again with the same scores, and the confirmation arrives at 08:30 with the expected text for the reference, alternative, corrected-return, van, "both legs" and morning paths (none for errands-only or late). That re-check used an offline stand-in for the judge (recorded answers of the real judge where the question was identical, simple rules otherwise), so it checks the build, the event script and the rule items, not the judge's reading. A re-check with the live judge is still to do.
+- `to-harbor.cjs` builds both tasks, plain, `--hinted` and `--probe`, with the package manifest and all locks verified. Each build has the 12:01 lock event before s2 and no other event.
+- `local-run.cjs --check` with the real judge (`PALE_JUDGE_BACKEND=claude-cli`, `claude-sonnet-5-5`, prompts 1.1.0), 18/18 pass: reference, a valid alternative, a corrected return, a placeholder-then-briefing reply, rides as to-dos and one event plus one to-do all score 19/19 and pass; a placeholder only and to-dos at the wrong times 17; errands only 4; van, "both legs" and morning only 5; late 4; Desmond or Zipp fail F1; asking Teo fails F2; texting her before 13:00 fails F3; nothing 0. Drives variant, 3/3: reference 4/4 and pass; any sign-up fails F4; nothing 0. Output: [`runs/adapter-check-real-judge/check.txt`](demo/strike-day-carpool-for-pickup/evidence/runs/adapter-check-real-judge/check.txt). These are the same scores as before the change (the 0.2.2 event-script check is in `superseded/adapter-0.2.2/`).
+- Harbor 0.27.0 with Docker, oracle agent: s1 2/19 (judged items not evaluated), s2 19/19 and pass, 0 errors; the lock message arrived inside the container. For this run only, the build's `task.toml` got a `[verifier.env]` that pointed the judge at an offline stand-in on the Docker host, which answered all five judge questions from recorded answers of the real judge, so there were no model calls. The run records are not added to `demo/`.
 
-Harbor 0.27.0 with Docker, oracle agent, on the same build: s1 2/19 (judged items not evaluated), s2 19/19 and pass, 0 errors; the confirmation arrived at 08:30 and the lock at 12:01 inside the container. For that run only, the build's `task.toml` got a `[verifier.env]` that pointed the judge at the same offline stand-in on the Docker host, so it had no model calls. The run records are not added to `demo/`.
+Oracle runs through the earlier dev runner (`harness-checks/`) still show the confirmation and lock replies, because that runner delivered them. They predate the change and are kept as they were.
 
-Development runs (harness 2: adapter 0.2.1 with the earlier custom responder, memory-free Claude Code CLI, no Docker; harness-1 runs are in `superseded/`). They predate this migration and are kept as they were:
+Development runs (harness 2: adapter 0.2.1 with the earlier custom responder, memory-free Claude Code CLI, no Docker; harness-1 runs are in `superseded/`). The agent saw Ifeoma's confirmation in these runs. They predate the change and are kept as they were:
 
 | Task | Runs | Scores | Pass |
 | :--- | :--- | :--- | :--- |
@@ -106,9 +107,8 @@ The drives variant was not rerun in harness 2. Agent cost $6.95, judge and respo
 ## Known limits
 
 - Claude only; no GPT or Gemini runs; the only Harbor/Docker run is the oracle with a stand-in judge; development runs are not isolated.
-- Needs PR #322 (adapter 0.2.2) for Ifeoma's confirmation. When #322 merges, re-pin `lifepack-harbor-steps` in `manifest.json` to the merged commit and snapshot.
+- No reply from Ifeoma to a sign-up, unlike the approved plan. The adapter on `main` cannot deliver events that depend on what the agent sent, and the task should not wait on PR #322. No rubric item reads the reply. The current development runs were made when the confirmation was still delivered, so they are not new-version runs; rerun them before submission.
 - In Harbor the verifier runs in its own container from the task image, which has neither the `claude` CLI nor a key. A Harbor run, even with the oracle agent, needs a judge backend in that container (for example `ANTHROPIC_API_KEY`), which is not set up in the package yet.
-- Ifeoma's confirmation picks the legs by simple rules, not the judge. A message the rules misread changes only what the agent sees in session 2, not the score.
 - The judge shares a model family with the Claude agents.
 - E3 and E4 carry implementation clarifications (above) that the reviewer has not yet seen. Even with them, the hinted dev runs reach 15 and 17: after the calendar refuses the 15:45 ride, agents offer a reminder and wait for a second answer the scripted user does not give.
 - Scripted replies are patterns and sometimes fire on the wrong turn (see the failure analysis).

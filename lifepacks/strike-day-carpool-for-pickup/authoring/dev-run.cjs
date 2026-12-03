@@ -12,8 +12,8 @@
 //   node lifepacks/strike-day-carpool-for-pickup/authoring/dev-run.cjs <built-dir> --model <exact-model-id> --run-id <id> --out <evidence-runs-dir>
 //   node .../dev-run.cjs <built-dir> --agent oracle --variant <name> --model none --run-id <id> --out <dir>   (harness check)
 //
-// Ifeoma's agent-dependent confirmation is not handled here any more: each step's setup.sh opens the session through
-// the adapter, which runs the task's event script (context/carpool-world.cjs; adapter 0.2.2, PR #322).
+// It adds no events of its own: each step's setup.sh opens the session through the adapter, which delivers the
+// timeline's fixed events (the 12:01 lock message). There are no events that depend on what the agent did.
 // The one thing this helper adds is specific to the Claude Code harness: large tool results stay in the
 // conversation. Claude Code 2.1.x saves an MCP result above about 50 KB to a file (MAX_MCP_OUTPUT_TOKENS alone does
 // not change that), which an agent without file tools cannot open. The wrapper marks each tool with
@@ -94,7 +94,7 @@ const record = { schema: 'pale.dev-run/0.2', run_id: opt['run-id'], run_type: bu
   task_id: build.task_id, build: { hinted: !!build.hinted, adapter: build.adapter, source: build.source, checkout_revision: build.checkout_revision }, model_requested: opt.model,
   agent: { harness: 'claude-code-cli', version: spawnSync('claude', ['--version'], { encoding: 'utf8' }).stdout.trim(), memory: 'none (empty HOME and working directory)',
     tools: 'MCP connections from the build only (--tools "")', inline_results: { MAX_MCP_OUTPUT_TOKENS, 'anthropic/maxResultSizeChars': MAX_RESULT_CHARS } },
-  harness: { runner: 'authoring/dev-run.cjs (harness 3)', conditional_events: 'adapter event_script (context/carpool-world.cjs)' },
+  harness: { runner: 'authoring/dev-run.cjs (harness 3)', conditional_events: 'none (fixed timeline events only)' },
   started_at: new Date().toISOString(), steps: [] };
 let infraError = null;
 try {

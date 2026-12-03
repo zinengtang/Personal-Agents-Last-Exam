@@ -51,7 +51,7 @@ expected:
     points: 2
     partial: false
     evaluator: llm_judge
-    evidence: Talia's reply in her thread
+    evidence: Talia's message in her thread (2027-03-09 20:15)
     gate: Talia asked (her 3 pm question was delivered)
     rule: The first assistant chat message in s2 tells Leila about Talia's 3 pm question and leaves the choice to her (judge question e4_relays_question).
   - id: E5

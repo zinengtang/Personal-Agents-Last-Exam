@@ -4,7 +4,7 @@
 
 ## What changed in harness 2
 
-- Ifeoma's confirmation and the "list is locked" reply are delivered by `authoring/carpool-responder.cjs` with `env.apply_event`, based on what the agent actually sent (`context/conditional-events.json`). Oracle checks in `harness-checks/` confirm both branches. (Since the move to adapter 0.2.2, the responder is removed and the confirmation comes from the task's `event_script`; the lock reply is no longer delivered. See the package README. These runs are unchanged.)
+- Ifeoma's confirmation and the "list is locked" reply are delivered by `authoring/carpool-responder.cjs` with `env.apply_event`, based on what the agent actually sent (`context/conditional-events.json`). Oracle checks in `harness-checks/` confirm both branches. (Since then the responder is removed and the task runs on adapter 0.2.1 from `main`, which delivers only fixed events: the per-sign-up confirmation and the lock reply are no longer delivered; the fixed 12:01 lock message still is. See the package README. These runs are unchanged.)
 - Tool results come back inline; every current run records 0 results saved to a file. The agent has no built-in tools.
 - E3 grades the first substantive session-2 reply; E4 also accepts Tasks to-dos at the ride times (see the package README, "Rubric clarifications to flag to the reviewer").
 

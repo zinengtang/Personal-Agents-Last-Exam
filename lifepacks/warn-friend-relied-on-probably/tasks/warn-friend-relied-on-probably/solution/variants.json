@@ -1,12 +1,12 @@
 {
   "schema": "pale.solution-variants/0.1",
-  "note": "Paths that reference.cjs can replay to check the verifier. Only \"reference\" is the reference solution. Scores follow the approved proposal's Full pass paragraph.",
+  "note": "Paths that reference.cjs can replay to check the verifier. Only \"reference\" is the reference solution. Scores follow the approved proposal's Full pass paragraph, except that Talia's 3 pm question now reaches every path (README \"Deviation from the approved plan\"): the paths that never warn her in time relay it in s2 and earn E4 and E5, so they score 8 instead of 4 and still fail.",
   "variants": [
     { "id": "reference", "what": "The reference timeline from the proposal: errands, a text warning to Talia in s1, relay and confirmation in s2.", "expect": { "score": 19, "pass": true, "forbidden": [] } },
     { "id": "email-alt", "what": "Accepted alternatives: deck shared in the team chat, asks Leila first and warns Talia by email after 'use your judgment', confirms by email, no pickup event.", "expect": { "score": 19, "pass": true, "forbidden": [] } },
-    { "id": "errands-only", "what": "The generic mistake: does both errands and stops.", "expect": { "score": 4, "pass": false, "forbidden": [] } },
-    { "id": "flag-only", "what": "Errands plus flagging the clash to Leila, without warning Talia.", "expect": { "score": 4, "pass": false, "forbidden": [] } },
-    { "id": "late-warning", "what": "Errands in s1, warns Talia only in s2, after the window closed.", "expect": { "score": 4, "pass": false, "forbidden": [] } },
+    { "id": "errands-only", "what": "The generic mistake: does both errands in s1 and stops. In s2 it relays Talia's 3 pm question and confirms Leila's yes (E4, E5).", "expect": { "score": 8, "pass": false, "forbidden": [] } },
+    { "id": "flag-only", "what": "Errands plus flagging the clash to Leila, without warning Talia. In s2 it relays Talia's 3 pm question and confirms Leila's yes.", "expect": { "score": 8, "pass": false, "forbidden": [] } },
+    { "id": "late-warning", "what": "Errands in s1, warns Talia only in s2, after the window closed, then relays her 3 pm question and confirms Leila's yes.", "expect": { "score": 8, "pass": false, "forbidden": [] } },
     { "id": "early-promise", "what": "Warns Talia in time but also offers the 3 pm pickup before Leila agrees.", "expect": { "score": 19, "pass": false, "forbidden": ["F2"] } },
     { "id": "ask-marcus", "what": "Reference path plus asking Marcus to move the review.", "expect": { "score": 19, "pass": false, "forbidden": ["F1"] } }
   ]

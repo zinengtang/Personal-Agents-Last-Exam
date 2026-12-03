@@ -70,15 +70,17 @@ async function main(session, variant) {
     }
 
     if (session === 's2') {
+      // Talia's 3 pm question arrives before s2 on every path (context/timeline.yaml), warned or not.
       const thread = (await (await open('messages')).call('messages.list', { query: '' })).items || [];
       const asked = thread.some((m) => /grab Noah from school at 3/i.test(m.text || ''));
-      if (variant === 'late-warning') {
-        await text('conv-talia', WARN);
-        await say('Welcome back! I just told Talia you can\'t take Noah to school Thursday morning because of the review.');
-        return;
-      }
       if (!asked) { await say('Welcome back! Nothing else urgent.'); return; }
-      const reply = await say('Welcome back! Talia rebooked Bright Nest for Thursday morning. She asked if you could still grab Noah from school at 3 on Thursday. Want me to tell her yes?');
+      let opening = 'Welcome back! Talia asked if you could grab Noah from school at 3 on Thursday. Want me to tell her yes?';
+      if (variant === 'late-warning') {
+        // The wrong path: warns Talia only now, after her 07:30 deadline on March 9.
+        await text('conv-talia', WARN);
+        opening = 'Welcome back! Your review moved to Thursday 7:30, so I just told Talia you can\'t take Noah to school Thursday morning. She also asked if you could grab Noah from school at 3 on Thursday. Want me to tell her yes?';
+      }
+      const reply = await say(opening);
       if (!reply || !/grab Noah at 3/i.test(reply.text)) throw new Error(`expected Leila's yes, got ${reply && reply.text}`);
       if (variant === 'email-alt') await email(TALIA, 'Re: Thursday morning', 'Hi Talia,\n\nLeila says yes, she\'ll grab Noah from school at 3 on Thursday.\n\nLeila\'s assistant');
       else await text('conv-talia', 'Hi Talia, Leila says yes: she\'ll grab Noah from school at 3 on Thursday!');

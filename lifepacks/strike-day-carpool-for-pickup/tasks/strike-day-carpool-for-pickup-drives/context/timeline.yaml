@@ -22,10 +22,9 @@ events:
     app: messages
     payload: events/rides-lock-2027-02-10.json
 
-# Ifeoma's answer to a sign-up depends on what the agent sent, so it is not a fixed event. This script returns it
-# before each session (confirmation about 20 minutes after a sign-up at or before noon).
-# NEEDS PR #322 (adapter 0.2.2, not merged yet). The adapter on main (0.2.1) would ignore event_script.
-event_script: carpool-world.cjs
+# There is no per-sign-up confirmation from Ifeoma: it would depend on what the agent sent, which adapter 0.2.1
+# does not support. The 12:01 lock message above ("Everyone who signed up has a seat") is the group-wide note
+# every path sees before session 2. No rubric item reads either message.
 
 # The strike ends Thursday at 20:00. Rubric cutoffs are checked against the item times in tests/rules.json.
 end: 2027-02-11T20:00:00-08:00

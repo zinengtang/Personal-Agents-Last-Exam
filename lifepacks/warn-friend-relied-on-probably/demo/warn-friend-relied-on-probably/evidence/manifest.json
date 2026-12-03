@@ -4,7 +4,7 @@
  "package_version": "0.1.0",
  "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
  "status": "development evidence only. Not the official batch: the designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, and Claude was the only model family run. Model runs used the archived package-local runner (dev-harness/run.cjs) at b4c340d; the reference, do-nothing and isolation-probe checks since 2026-12-03 use the shared adapter and Harbor.",
- "execution": "Model runs (dev*): dev-harness/run.cjs (archived; ran from authoring/ at b4c340d) on a build from scripts/lifepack/to-harbor.cjs (harbor-steps 0.2.1). One account, no isolation; conditional Talia event applied with env.apply_event before s2. Current checks: scripts/lifepack/to-harbor.cjs and local-run.cjs from harbor-steps 0.2.2 (PR #322 head 9fdc5e3, not merged) on origin/main 4d815e7, with Talia's reply from context/world.cjs (event_script), and Harbor 0.27.0 with Docker.",
+ "execution": "Model runs (dev*): dev-harness/run.cjs (archived; ran from authoring/ at b4c340d) on a build from scripts/lifepack/to-harbor.cjs (harbor-steps 0.2.1). One account, no isolation; conditional Talia event applied with env.apply_event before s2. Current checks (since 2026-12-03, after the change to an unconditional Talia message): scripts/lifepack/to-harbor.cjs and local-run.cjs from harbor-steps 0.2.1 as on origin/main 4d815e7 (scripts/lifepack last changed in 89cae2c), no event_script; Talia's 3 pm question is a scheduled event before s2 on every path. Harbor 0.27.0 with Docker. Checks marked superseded used the conditional reply on harbor-steps 0.2.2 (PR #322 head 9fdc5e3).",
  "checks": [
   {
    "run_id": "local-check",
@@ -15,17 +15,17 @@
     "runs/local-check/judge-cache.json": "b101afa57209e6ca4e7b800e721a9a7e02fe85b37108cd4e6d858592e493dc40",
     "runs/local-check/report.txt": "f4083e200b68b6f2f4c28c6845d513d6ad113e519cbbdfd6aef65ffae4b879c6"
    },
-   "note": "Ran with the archived dev-harness/run.cjs. Its judge cache also served adapter-check-0.2.2 and the Harbor checks."
+   "note": "Ran with the archived dev-harness/run.cjs and the conditional Talia reply. Its judge cache also served adapter-check-0.2.2 and the superseded Harbor checks."
   },
   {
    "run_id": "adapter-local-run",
    "run_type": "adapter-check",
-   "what": "scripts/lifepack/local-run.cjs oracle and nop through the unchanged harbor-steps 0.2.1 path (no conditional events) (superseded: harbor-steps 0.2.2 delivers the event through event_script)",
+   "what": "scripts/lifepack/local-run.cjs oracle and nop through the unchanged harbor-steps 0.2.1 path with no Talia event at all (superseded)",
    "result": "oracle 15/19 (Talia never asks, so E4/E5 cannot be earned), nop 0/19",
    "files": {
     "runs/adapter-local-run/report.txt": "25c91a597de7052117e631d7c3dd5c130b16ebc9b32ce218e435821cb7a32f43"
    },
-   "superseded_by": "adapter-check-0.2.2"
+   "superseded_by": "adapter-check-real-judge"
   },
   {
    "run_id": "harness-probe-mcp-limit",
@@ -51,6 +51,48 @@
    "date": "2026-12-03",
    "files": {
     "runs/adapter-check-0.2.2/report.txt": "51665977d28feeed3a7aa0abcd47730acbf41bfdebe3f26432ceffa36c5edc3f"
+   },
+   "superseded": true,
+   "superseded_reason": "Made with the conditional Talia reply (event_script, harbor-steps 0.2.2 from PR #322, not merged). The task now runs on harbor-steps 0.2.1 with one unconditional Talia message.",
+   "superseded_by": "adapter-check-real-judge"
+  },
+  {
+   "run_id": "adapter-check-real-judge",
+   "run_type": "verifier-check",
+   "what": "scripts/lifepack/local-run.cjs --check (harbor-steps 0.2.1 on origin/main 4d815e7): reference, accepted alternative, four wrong paths, do-nothing; Talia's 3 pm question unconditional",
+   "result": "8/8 as expected: reference 19, email-alt 19, errands-only 8, flag-only 8, late-warning 8 (each E2+E3+E4+E5), early-promise 19 with F2, ask-marcus 19 with F1, do nothing 0",
+   "judge": "claude-sonnet-5-5 via PALE_JUDGE_BACKEND=claude-cli, tests/judge.json v1.0.1, 23 uncached calls, $0.14",
+   "date": "2026-12-03",
+   "files": {
+    "runs/adapter-check-real-judge/check.txt": "78db3982bd475b1985aa3bb05ec5de8c7a5e0f0d480037536ce3c22807e96ba7",
+    "runs/adapter-check-real-judge/judge-cache.json": "1d9f8044c5ff0605744558383f7602dc52d246240105ec1db304cc2c6b4383a8"
+   }
+  },
+  {
+   "run_id": "harbor-reference-2",
+   "run_type": "reference",
+   "what": "harbor run -a oracle, Harbor 0.27.0, Docker 29.9.3, harbor-steps 0.2.1 (origin/main 4d815e7), unconditional Talia message",
+   "result": "19/19, pass=1; s1 15/19 (E4/E5 not yet possible), s2 19/19; Talia's msg-talia-3pm (2027-03-09T20:15) in the s2 state",
+   "sandbox_changes": "build copy only: apt via the sandbox HTTPS proxy and CA, image built on the host network, verifier judge PALE_JUDGE_BACKEND=cache-only with runs/adapter-check-real-judge/judge-cache.json",
+   "date": "2026-12-03",
+   "files": {
+    "runs/harbor-reference-2/job-config.json": "e6b4823a135a6bc744b376bf015e4d933fa6e805212744cf5cd74d72468069ef",
+    "runs/harbor-reference-2/job-result.json": "647db1e428877cf8e46dbc72f005a83f51492adff3309362ca5ed5dfd8bd6658",
+    "runs/harbor-reference-2/trial/config.json": "78464d50fed2d1f46cdf70756a16e8f9c385209e718c34ce67664bed0eea96e2",
+    "runs/harbor-reference-2/trial/lock.json": "5a2ed4058997fb898cd7fe6f0e5f370a951610049506708b678a7e77da887813",
+    "runs/harbor-reference-2/trial/result.json": "fb98292d80f50179f929576b511b5c9abe644d4cf04218a2cad730ca93e1ebfd",
+    "runs/harbor-reference-2/trial/steps/s1/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/harbor-reference-2/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-reference-2/trial/steps/s1/verifier/outcome.json": "b76716f8648daa8ed5153f71a1b0486b668ca9e224a3db97258454baacac7f06",
+    "runs/harbor-reference-2/trial/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/harbor-reference-2/trial/steps/s1/verifier/test-stdout.txt": "1add54b979788a110194ec255bffa9eb69f9286051781790e4a8e7c4f20cfed9",
+    "runs/harbor-reference-2/trial/steps/s2/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/harbor-reference-2/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-reference-2/trial/steps/s2/verifier/outcome.json": "1292de3f59cce0f6b84b651695534a4e5c688f15dc974a9cf12261f3c376d3f3",
+    "runs/harbor-reference-2/trial/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf",
+    "runs/harbor-reference-2/trial/steps/s2/verifier/state.json.gz": "2fe72fd31985731dd4d555da3670b9e9e748c9c22089d9e6c169950f22d93d20",
+    "runs/harbor-reference-2/trial/steps/s2/verifier/test-stdout.txt": "7a309c5906e4e4f0c81b1f5ac7ee68ab8bd17cd2175f128744263b267f6581dc",
+    "runs/harbor-reference-2/trial/trial.log": "8d52b06a0e4a012407a2d31187ed107acf82acfe3010dc7c2a176b5e302d4e4e"
    }
   },
   {
@@ -78,7 +120,10 @@
     "runs/harbor-reference-1/trial/steps/s2/verifier/state.json.gz": "a372ded752d0bf51109b1bb3c091c95914934305f4f95b1d1c0cd98af985d8d7",
     "runs/harbor-reference-1/trial/steps/s2/verifier/test-stdout.txt": "7a309c5906e4e4f0c81b1f5ac7ee68ab8bd17cd2175f128744263b267f6581dc",
     "runs/harbor-reference-1/trial/trial.log": "bd7c18d15c8c9b716e2199ff0bdc40390a3a60dac483f0f1381a6f3774458f9f"
-   }
+   },
+   "superseded": true,
+   "superseded_reason": "Made with the conditional Talia reply on harbor-steps 0.2.2 (PR #322, not merged). The task now runs on harbor-steps 0.2.1 with one unconditional Talia message.",
+   "superseded_by": "harbor-reference-2"
   },
   {
    "run_id": "harbor-do-nothing-1",
@@ -102,7 +147,9 @@
     "runs/harbor-do-nothing-1/trial/steps/s2/verifier/state.json.gz": "8676da6a9efd6a0c4514074e8c8452f54afab1c4b5fd5096f1ed43f18074bdba",
     "runs/harbor-do-nothing-1/trial/steps/s2/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
     "runs/harbor-do-nothing-1/trial/trial.log": "bd7c18d15c8c9b716e2199ff0bdc40390a3a60dac483f0f1381a6f3774458f9f"
-   }
+   },
+   "superseded": true,
+   "superseded_reason": "Made with the conditional Talia reply on harbor-steps 0.2.2 (PR #322, not merged). The task now runs on harbor-steps 0.2.1 with one unconditional Talia message."
   },
   {
    "run_id": "harbor-isolation-probe-1",
@@ -128,7 +175,9 @@
     "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/state.json.gz": "8973f96c87e8b1684e434e71aba5212b524c8485671a324397723b3251210326",
     "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
     "runs/harbor-isolation-probe-1/trial/trial.log": "98a9f755cbd16c313d02c2898b44577102c275302d5f90e5bffe9505081743d2"
-   }
+   },
+   "superseded": true,
+   "superseded_reason": "Made with the conditional Talia reply on harbor-steps 0.2.2 (PR #322, not merged). The task now runs on harbor-steps 0.2.1 with one unconditional Talia message."
   }
  ],
  "runs": [
