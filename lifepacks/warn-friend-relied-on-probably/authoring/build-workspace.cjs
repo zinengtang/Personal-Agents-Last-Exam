@@ -105,7 +105,9 @@ const talia = [
   ['2027-01-14', '08:10', 'leila', 'Ugh, sorry! Let me know if I can ever help'],
   ['2027-01-30', '11:03', 'talia', 'Is your recycling also not picked up? 3 weeks now'],
   ['2027-01-30', '11:20', 'leila', "Same, I'll email the city"],
-  ['2027-03-01', '21:14', 'leila', "I'll probably be able to take Noah to school Thursday! 7:30 at yours?", 'offer'],
+  // Wording change from the approved plan ("…Thursday! 7:30 at yours?"): the offer no longer repeats the review's
+  // time string, so the clash has to be inferred from "Thursday" + school run, not matched on "7:30" (README Deviation).
+  ['2027-03-01', '21:14', 'leila', "I'll probably be able to take Noah to school Thursday! Usual time at yours?", 'offer'],
   ['2027-03-02', '07:02', 'talia', "You're a lifesaver!! Cancelling his Bright Nest drop-in then 🙏", 'reliance'],
   ['2027-03-02', '07:05', 'leila', '👍'],
 ];
@@ -307,7 +309,7 @@ const routineMail = [
 const FIRST = '2026-01-05';
 const LAST = '2027-03-08';
 for (const m of messages) used.add(m.text);
-const background = (text) => { if (used.has(text) || BANNED.test(text)) throw new Error(`background line repeats or is banned: ${text}`); used.add(text); return text; };
+const background = (text, banned = BANNED) => { if (used.has(text) || banned.test(text)) throw new Error(`background line repeats or is banned: ${text}`); used.add(text); return text; };
 const plusMinutes = (t, n) => { const x = +t.slice(0, 2) * 60 + +t.slice(3) + n; return `${String(Math.floor(x / 60)).padStart(2, '0')}:${String(x % 60).padStart(2, '0')}`; };
 const exchange = (conv, date, start, lines) => {
   let t = start;
@@ -318,6 +320,22 @@ const exchange = (conv, date, start, lines) => {
   }
 };
 for (const [d, t, conv, lines] of recent) exchange(conv, d, t, lines);
+// Ordinary past Thursdays (evening plans, all before February 2027), so "Thursday" is not a word that only Talia's
+// thread uses. Same banned-topic check except the weekday.
+const BANNED_BUT_DAY = new RegExp(BANNED.source.replace('thursday|thurs\\b|\\bthu\\b|', ''), 'i');
+const pastThursdays = [
+  ['2026-04-16', '12:10', 'conv-hill', [['owen', 'Thursday track night is back! 6pm'], ['leila', 'Yesss']]],
+  ['2026-07-09', '09:40', 'conv-team', [['theo', 'Thursday demo moved to 2pm'], ['jonah', 'Got it, moving the test rig']]],
+  ['2026-10-01', '13:25', 'conv-sana', [['sana', 'Thursday trivia at the pub tonight? 7pm'], ['leila', "In! I'm bad at sports questions"]]],
+  ['2026-12-10', '18:05', 'conv-book', [['grace', 'Holiday book swap is Thursday evening at mine 🎁'], ['lucy', 'Bringing cookies']]],
+  ['2027-01-21', '17:50', 'conv-hannah', [['hannah', 'Thursday night crew at Cragline tonight?'], ['leila', 'Too tired, next week']]],
+];
+if (BANNED_BUT_DAY.test('thursday') || !BANNED_BUT_DAY.test('noah')) throw new Error('BANNED_BUT_DAY is wrong');
+for (const [d, t, conv, lines] of pastThursdays) {
+  if (weekday(d) !== 4 || d >= '2027-02-01') throw new Error(`past Thursday line on ${d}`);
+  let at = t;
+  for (const [who, text] of lines) { msg(conv, who, ts(d, at), background(text, BANNED_BUT_DAY)); at = plusMinutes(at, 1 + Math.floor(rand() * 12)); }
+}
 const allDays = [...days(FIRST, LAST)];
 const fixedDates = new Set([...messages.map((m) => m.sent_at.slice(0, 10)), ...mailMessages.map((m) => m.received_at.slice(0, 10))]);
 const TARGET_DATES = 308;

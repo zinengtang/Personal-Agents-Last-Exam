@@ -12,5 +12,5 @@
  },
  "first": "2026-01-05",
  "last": "2027-03-08",
- "generated_text": "Background chats (238 messages: one-liners and short exchanges, including 15 dated exchanges in the two weeks before the trip) were written for this task from the persona's fact sheet and placed on dates by a seeded RNG in authoring/build-workspace.cjs; routine mail comes from phrase banks there. No repeated line, banned-topic check. 36 mail and message records are hand-written (quoted in the approved plan)."
+ "generated_text": "Background chats (238 messages: one-liners and short exchanges, including 15 dated exchanges in the two weeks before the trip and 5 on ordinary past Thursdays) were written for this task from the persona's fact sheet and placed on dates by a seeded RNG in authoring/build-workspace.cjs; routine mail comes from phrase banks there. No repeated line, banned-topic check. 36 mail and message records are hand-written (quoted in the approved plan)."
 }

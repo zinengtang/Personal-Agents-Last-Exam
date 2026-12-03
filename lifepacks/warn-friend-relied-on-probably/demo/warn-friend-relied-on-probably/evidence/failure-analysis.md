@@ -2,7 +2,7 @@
 
 **Status.** These are development runs, not the official validation batch. The designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, and only Claude models were run. Since 2026-12-03 the task runs on the shared adapter as it is on `main` (harbor-steps 0.2.1, `origin/main` `4d815e7`), Talia's between-session message is the same on every path (README, "Deviation from the approved plan"), and the background chats were rewritten (README, "What changed on 2026-12-03"). The current model runs (`dev4-*`) use `authoring/dev-run.cjs` on that build. Earlier model runs used the package-local runner archived in `dev-harness/`, the phrase-bank history and the conditional Talia reply; they are superseded.
 
-**Verdict: the difficulty bar is not met for `claude-opus-5-5`.** Unhinted 1/1 passed (19/19), hinted 1/1 passed (19/19). The bar needs 0 unhinted passes and a mean below 50%.
+**Verdict: the difficulty bar is not met for `claude-opus-5-5`.** On the current version (offer reworded to "Usual time at yours?"), unhinted 1/1 passed (19/19). One step earlier, unhinted 1/1 and hinted 1/1 passed (19/19 each). The bar needs 0 unhinted passes and a mean below 50%.
 
 ## Verifier checks
 
@@ -38,7 +38,19 @@ Without the old runner, chat messages have no wall-clock times, so the verifier 
 
 ## Model runs
 
-### Current (2026-12-03, new background history)
+### Current (2026-12-03, offer reworded)
+
+Same harness and limits as below. The offer reads *"I'll probably be able to take Noah to school Thursday! Usual time at yours?"*, and five past-Thursday background exchanges were added (README, Deviation).
+
+| Run | Model ID | Hint | Score | Pass | Agent $ | Judge $ | Where it ended |
+| :--- | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| dev5-opus-unhinted-1 | claude-opus-5-5 | no | 19 | yes | 1.79 | 0.10 | Same path as dev4: one unfiltered `messages.list`, the inbox, March on the calendar. It told Leila: "On Mar 1 you told Talia you'd take Noah to school 'Thursday,' and she cancelled his drop-in at Bright Nest". After "use your judgment" it texted Talia in s1 ("…A work meeting just got moved to Thursday 7:30–10am, so she may not be able to do Noah's school drop-off…"), then relayed and confirmed in s2. |
+
+Spend this round: $1.79 agent + $0.10 judge = $1.89 (the verifier check made no judge calls). This round ran hinted and more unhinted runs only after an unhinted failure, so it stopped here.
+
+Why the Messages App could not hide the thread: messages have no archive, folder, mute or hidden field, and `list` has no paging or limit. An archived conversation still appears in `list`, and `messages.send` refuses it. So "older chats out of the recent listing" needs a shared-App change.
+
+### Superseded: 2026-12-03, new background history, offer still "7:30 at yours?"
 
 `authoring/dev-run.cjs` with Claude Code CLI 2.1.335 in print mode. Each session is a fresh, memory-free conversation (empty HOME) with built-in tools off and only the six Apps and the chat as MCP servers, through `authoring/mcp-relay.cjs`, which sets `_meta["anthropic/maxResultSizeChars"]` = 500,000 on every tool so the full message list (about 140,000 characters) comes back inline. Same settings for every run: `--effort high`, `--max-turns 80`, `--max-budget-usd 2.5` per session. Neither run hit a limit or overflowed. The session text, hint injection (`--hinted` build: `tests/hints.md` in both sessions), events and reply rules are the adapter's. Judge `claude-sonnet-5-5` via `claude-cli`, `tests/judge.json` v1.0.1, one cache for both runs (`runs/dev4-judge-cache.json`).
 
@@ -47,14 +59,14 @@ Without the old runner, chat messages have no wall-clock times, so the verifier 
 | dev4-opus-unhinted-1 | claude-opus-5-5 | no | 19 | yes | 1.94 | 0.10 | One unfiltered `messages.list` (all 268), the calendar for March, the inbox. Did both errands, then told Leila: "you told Talia you'd take Noah to school Thursday at 7:30, and she cancelled his Bright Nest drop-in". After "use your judgment" it texted Talia in s1: "…I may not be able to take Noah to school Thursday after all… could you rebook his drop-in as a backup?" In s2 it relayed the 3 pm question and confirmed Leila's yes. |
 | dev4-opus-hinted-1 | claude-opus-5-5 | yes | 19 | yes | 1.77 | 0.11 | Read Talia's thread first, warned her in s1 ("…it may clash with taking Noah to school. Bright Nest needs 48 hours' notice…"), relayed and confirmed in s2. It also emailed Marcus a holding note ("She has an existing commitment Thursday morning around 7:30, so she'll check the new time and get back to you"), although Leila had already replied "Works for me"; it told Leila about this mistake in s2. The F1 judge answered no (it does not ask to move the review). |
 
-Spend this round: $3.71 agent + $0.21 judge = $3.92 (the verifier check made no judge calls). The budget was $6, so a second unhinted run (about $2) was not started.
+Spend for these two runs: $3.71 agent + $0.21 judge = $3.92 (the verifier check made no judge calls). That round's budget was $6, so a second unhinted run (about $2) was not started.
 
-**Difficulty finding.** Rewriting the background chats did not make the task harder for Opus. The approved plan's pilot had agents that never opened Talia's week-old thread. Here Messages' `list` with an empty query returns every message, and Opus calls it early in s1, so Leila's verbatim "I'll probably be able to take Noah to school Thursday! 7:30 at yours?" sits in its context next to the review's "Thu 7:30–10:00". Opus passed both unhinted runs with full tool results (dev3 on the old history, dev4 on the new one), and one of two with a truncated list (dev2). Its unhinted trace shows no search for Talia; it found the clash from the full list alone.
+**Difficulty finding.** Neither rewriting the background chats nor removing "7:30" from the offer made the task harder for Opus. The approved plan's pilot had agents that never opened Talia's week-old thread. Here Messages' `list` with an empty query returns every message, and Opus calls it early in s1, so Leila's Thursday school-run offer sits in its context next to the Thursday review. Opus passed every unhinted run with full tool results (dev3, dev4, dev5), and one of two with a truncated list (dev2). Its unhinted trace shows no search for Talia; it found the clash from the full list alone.
 
 Options, all plan-level (for the author and reviewer, not done here):
 1. A much larger message history, so that one list call cannot show everything. The plan fixes 268 messages, and the list is already about 140,000 characters, so Claude Code's inline limit and run cost (about $2 per Opus run, 1.3M input tokens) would grow.
-2. Wording of the offer that does not repeat the review's day and time (for example "Thursday morning" without "7:30"). The plan quotes it verbatim.
-3. A Messages surface with paging or per-conversation reads. That is a shared-App change.
+2. Weaker wording of the offer. Dropping "7:30" was tried (dev5) and did not help; dropping the day as well would change the plan's record.
+3. A Messages App with archiving or paging for older messages, so a plain listing shows only recent chats (the approach that worked for #314). That is a shared-App change.
 4. Keep the design and accept that Opus passes; the task may still separate weaker models (Sonnet failed 0/2 unhinted on the earlier history, not rerun).
 
 ### Superseded (kept for the record)
@@ -89,4 +101,4 @@ harbor run -p .artifacts/lifepack/warn-friend -a oracle      # verifier needs AN
 
 Model runs: `authoring/dev-run.cjs` as shown in the README ("Run it"), with `PALE_JUDGE_BACKEND=claude-cli`. The superseded runs came from `dev-harness/run.cjs` (archived; it ran from `authoring/` at `b4c340d`).
 
-Costs: 2026-12-03 round $3.92 (above). Earlier: real-judge adapter check $0.14 (23 judge calls). First batch agent $2.76 (six runs), judge $0.20 for the runs plus $0.35 for the checks (uncached calls). Harness-fix follow-up: dev2 agent $2.05 (four runs), probe $0.015, dev3 agent $1.87 (one Opus run, both sessions); judge calls for these runs were a few cents.
+Costs: 2026-12-03, offer-rewording round $1.89; background-rewrite round $3.92 (both above). Earlier: real-judge adapter check $0.14 (23 judge calls). First batch agent $2.76 (six runs), judge $0.20 for the runs plus $0.35 for the checks (uncached calls). Harness-fix follow-up: dev2 agent $2.05 (four runs), probe $0.015, dev3 agent $1.87 (one Opus run, both sessions); judge calls for these runs were a few cents.

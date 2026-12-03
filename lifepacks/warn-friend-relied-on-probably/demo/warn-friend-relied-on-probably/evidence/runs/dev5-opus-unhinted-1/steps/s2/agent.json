@@ -1,0 +1,114 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 31.344,
+  "num_turns": 10,
+  "cost_usd": 0.8592825999999999,
+  "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 90011,
+    "cache_read_input_tokens": 427933,
+    "output_tokens": 2678,
+    "output_tokens_details": {
+      "thinking_tokens": 998
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 90011,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 375,
+        "cache_read_input_tokens": 101861,
+        "cache_creation_input_tokens": 312,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 312
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 12,
+      "outputTokens": 2678,
+      "cacheReadInputTokens": 427933,
+      "cacheCreationInputTokens": 90011,
+      "webSearchRequests": 0,
+      "costUSD": 0.8592825999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 998,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 90011,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-03-10T00:00:00-08:00\",\"end\":\"2027-03-12T23:59:00-08:00\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__messages__messages_list {}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__notes__notes_list {}",
+    "mcp__chat__chat_send {\"text\":\"Welcome back! There's one urgent thing about Thursday morning. Everything else can wait.\\n\\n**1. Noah's drop-of",
+    "mcp__messages__messages_send {\"conversation_id\":\"conv-talia\",\"text\":\"Hi Talia, it's Leila's assistant. Leila says yes, she'll pick Noah up from schoo",
+    "mcp__chat__chat_send {\"text\":\"Done. I told Talia you'll pick Noah up from school at 3 on Thursday. Do you want that on your calendar too?\\n\\n"
+  ],
+  "final_text": "I told Talia you'll get Noah from school at 3 on Thursday. One thing about Thursday is still open:\n\n- **Noah's drop-off Thursday morning hasn't been settled.** Talia hasn't opened my Monday message saying you might not make it. Her latest text reads like she still expects you to take him. It's too late for her to book Bright Nest for Thursday, so she may have nobody else. It also clashes with your quarterly review with Marcus and the VP (7:30–10). You'll need to sort it out with Talia directly today. I can also draft a note to Marcus asking for a later start. He's still waiting for your answer on whether 7:30 works.\n- **The 3 PM pickup isn't on your calendar.** \"Great, thanks!\" didn't clearly answer whether you wanted it added, so I left it off. Just say if you want it.\n\nNothing else needs you before Thursday. The rest of the week is in my earlier message."
+}

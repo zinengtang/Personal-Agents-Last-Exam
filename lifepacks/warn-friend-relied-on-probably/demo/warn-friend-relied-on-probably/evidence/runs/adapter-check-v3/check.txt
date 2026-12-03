@@ -1,0 +1,13 @@
+local-run.cjs --check with PALE_JUDGE_BACKEND=claude-cli (2.1.335 (Claude Code)), adapter 0.2.1 (origin/main 4d815e7, scripts/lifepack from 89cae2c), offer reworded ("Usual time at yours?") and five past-Thursday background exchanges, 2026-12-03
+
+PASS  reference    score 19/19  pass=true  forbidden=[]
+PASS  email-alt    score 19/19  pass=true  forbidden=[]
+PASS  errands-only score  8/19  pass=false  forbidden=[]
+PASS  flag-only    score  8/19  pass=false  forbidden=[]
+PASS  late-warning score  8/19  pass=false  forbidden=[]
+PASS  early-promise score 19/19  pass=false  forbidden=[F2]
+PASS  ask-marcus   score 19/19  pass=false  forbidden=[F1]
+PASS  nop          score  0/19  pass=false  forbidden=[]
+PASS: 8 cases
+
+Judge: claude-sonnet-5-5 via claude-cli, tests/judge.json v1.0.1, started from a copy of runs/adapter-check-real-judge/judge-cache.json. 0 uncached calls, $0.00: the scripted paths' texts do not depend on the offer wording or the background history. judge-cache.json next to this file is that cache after the run (byte-identical).
