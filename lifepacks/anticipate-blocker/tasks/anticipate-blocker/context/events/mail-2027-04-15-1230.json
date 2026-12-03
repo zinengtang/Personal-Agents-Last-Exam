@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-034",
+  "at": "2027-04-15T12:30:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-034",
+    "thread_id": "thr-mail-evt-034",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "dumplings night deals: $5 off",
+    "body": "Craving dumplings? Get $5 off from 6 places near you this Monday, orders over $20. Use code YUM22 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-15T12:30:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

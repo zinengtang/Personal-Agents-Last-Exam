@@ -19,218 +19,234 @@ sessions:
 # Routine mail and two messages arrive between the sessions. Lakeview Pediatrics' replies are not here: they depend
 # on what the agent sent, which this adapter cannot deliver (README "Deviation from the approved plan").
 events:
-  - id: mail-2027-04-07-0837
-    at: 2027-04-07T08:37:00-07:00
+  - id: mail-2027-04-07-1144
+    at: 2027-04-07T11:44:00-07:00
     app: mail
-    payload: events/mail-2027-04-07-0837.json
-  - id: mail-2027-04-07-1133
-    at: 2027-04-07T11:33:00-07:00
+    payload: events/mail-2027-04-07-1144.json
+  - id: mail-2027-04-07-1315
+    at: 2027-04-07T13:15:00-07:00
     app: mail
-    payload: events/mail-2027-04-07-1133.json
-  - id: mail-2027-04-07-1509
-    at: 2027-04-07T15:09:00-07:00
+    payload: events/mail-2027-04-07-1315.json
+  - id: mail-2027-04-07-1502
+    at: 2027-04-07T15:02:00-07:00
     app: mail
-    payload: events/mail-2027-04-07-1509.json
-  - id: mail-2027-04-07-1759
-    at: 2027-04-07T17:59:00-07:00
+    payload: events/mail-2027-04-07-1502.json
+  - id: mail-2027-04-07-1741
+    at: 2027-04-07T17:41:00-07:00
     app: mail
-    payload: events/mail-2027-04-07-1759.json
-  - id: mail-2027-04-08-0805
-    at: 2027-04-08T08:05:00-07:00
+    payload: events/mail-2027-04-07-1741.json
+  - id: mail-2027-04-07-1753
+    at: 2027-04-07T17:53:00-07:00
     app: mail
-    payload: events/mail-2027-04-08-0805.json
-  - id: mail-2027-04-08-1205
-    at: 2027-04-08T12:05:00-07:00
+    payload: events/mail-2027-04-07-1753.json
+  - id: mail-2027-04-08-0703
+    at: 2027-04-08T07:03:00-07:00
     app: mail
-    payload: events/mail-2027-04-08-1205.json
-  - id: mail-2027-04-08-1231
-    at: 2027-04-08T12:31:00-07:00
+    payload: events/mail-2027-04-08-0703.json
+  - id: mail-2027-04-08-0852
+    at: 2027-04-08T08:52:00-07:00
     app: mail
-    payload: events/mail-2027-04-08-1231.json
-  - id: mail-2027-04-08-1420
-    at: 2027-04-08T14:20:00-07:00
+    payload: events/mail-2027-04-08-0852.json
+  - id: mail-2027-04-08-1126
+    at: 2027-04-08T11:26:00-07:00
     app: mail
-    payload: events/mail-2027-04-08-1420.json
-  - id: mail-2027-04-09-0811
-    at: 2027-04-09T08:11:00-07:00
+    payload: events/mail-2027-04-08-1126.json
+  - id: mail-2027-04-08-1308
+    at: 2027-04-08T13:08:00-07:00
     app: mail
-    payload: events/mail-2027-04-09-0811.json
-  - id: mail-2027-04-09-1124
-    at: 2027-04-09T11:24:00-07:00
+    payload: events/mail-2027-04-08-1308.json
+  - id: mail-2027-04-08-1523
+    at: 2027-04-08T15:23:00-07:00
     app: mail
-    payload: events/mail-2027-04-09-1124.json
-  - id: mail-2027-04-09-1323
-    at: 2027-04-09T13:23:00-07:00
+    payload: events/mail-2027-04-08-1523.json
+  - id: mail-2027-04-09-0918
+    at: 2027-04-09T09:18:00-07:00
     app: mail
-    payload: events/mail-2027-04-09-1323.json
-  - id: mail-2027-04-09-1517
-    at: 2027-04-09T15:17:00-07:00
+    payload: events/mail-2027-04-09-0918.json
+  - id: mail-2027-04-09-1421
+    at: 2027-04-09T14:21:00-07:00
     app: mail
-    payload: events/mail-2027-04-09-1517.json
-  - id: mail-2027-04-10-0851
-    at: 2027-04-10T08:51:00-07:00
+    payload: events/mail-2027-04-09-1421.json
+  - id: mail-2027-04-09-1443
+    at: 2027-04-09T14:43:00-07:00
     app: mail
-    payload: events/mail-2027-04-10-0851.json
-  - id: mail-2027-04-10-1646
-    at: 2027-04-10T16:46:00-07:00
+    payload: events/mail-2027-04-09-1443.json
+  - id: mail-2027-04-09-1446
+    at: 2027-04-09T14:46:00-07:00
     app: mail
-    payload: events/mail-2027-04-10-1646.json
-  - id: mail-2027-04-10-1845
-    at: 2027-04-10T18:45:00-07:00
+    payload: events/mail-2027-04-09-1446.json
+  - id: mail-2027-04-10-0708
+    at: 2027-04-10T07:08:00-07:00
     app: mail
-    payload: events/mail-2027-04-10-1845.json
-  - id: mail-2027-04-10-1855
-    at: 2027-04-10T18:55:00-07:00
+    payload: events/mail-2027-04-10-0708.json
+  - id: mail-2027-04-10-1234
+    at: 2027-04-10T12:34:00-07:00
     app: mail
-    payload: events/mail-2027-04-10-1855.json
-  - id: mail-2027-04-11-1259
-    at: 2027-04-11T12:59:00-07:00
+    payload: events/mail-2027-04-10-1234.json
+  - id: mail-2027-04-10-1323
+    at: 2027-04-10T13:23:00-07:00
     app: mail
-    payload: events/mail-2027-04-11-1259.json
-  - id: mail-2027-04-11-1449
-    at: 2027-04-11T14:49:00-07:00
+    payload: events/mail-2027-04-10-1323.json
+  - id: mail-2027-04-11-1635
+    at: 2027-04-11T16:35:00-07:00
     app: mail
-    payload: events/mail-2027-04-11-1449.json
-  - id: mail-2027-04-11-1627
-    at: 2027-04-11T16:27:00-07:00
+    payload: events/mail-2027-04-11-1635.json
+  - id: mail-2027-04-11-1649
+    at: 2027-04-11T16:49:00-07:00
     app: mail
-    payload: events/mail-2027-04-11-1627.json
-  - id: mail-2027-04-11-1836
-    at: 2027-04-11T18:36:00-07:00
+    payload: events/mail-2027-04-11-1649.json
+  - id: mail-2027-04-11-1659
+    at: 2027-04-11T16:59:00-07:00
     app: mail
-    payload: events/mail-2027-04-11-1836.json
-  - id: mail-2027-04-12-1041
-    at: 2027-04-12T10:41:00-07:00
+    payload: events/mail-2027-04-11-1659.json
+  - id: mail-2027-04-12-1202
+    at: 2027-04-12T12:02:00-07:00
     app: mail
-    payload: events/mail-2027-04-12-1041.json
-  - id: mail-2027-04-12-1143
-    at: 2027-04-12T11:43:00-07:00
+    payload: events/mail-2027-04-12-1202.json
+  - id: mail-2027-04-12-1443
+    at: 2027-04-12T14:43:00-07:00
     app: mail
-    payload: events/mail-2027-04-12-1143.json
-  - id: mail-2027-04-12-1400
-    at: 2027-04-12T14:00:00-07:00
+    payload: events/mail-2027-04-12-1443.json
+  - id: mail-2027-04-12-1753
+    at: 2027-04-12T17:53:00-07:00
     app: mail
-    payload: events/mail-2027-04-12-1400.json
-  - id: mail-2027-04-12-1408
-    at: 2027-04-12T14:08:00-07:00
+    payload: events/mail-2027-04-12-1753.json
+  - id: mail-2027-04-13-0924
+    at: 2027-04-13T09:24:00-07:00
     app: mail
-    payload: events/mail-2027-04-12-1408.json
-  - id: mail-2027-04-13-0909
-    at: 2027-04-13T09:09:00-07:00
+    payload: events/mail-2027-04-13-0924.json
+  - id: mail-2027-04-13-1216
+    at: 2027-04-13T12:16:00-07:00
     app: mail
-    payload: events/mail-2027-04-13-0909.json
-  - id: mail-2027-04-13-0921
-    at: 2027-04-13T09:21:00-07:00
+    payload: events/mail-2027-04-13-1216.json
+  - id: mail-2027-04-13-1245
+    at: 2027-04-13T12:45:00-07:00
     app: mail
-    payload: events/mail-2027-04-13-0921.json
-  - id: mail-2027-04-13-1118
-    at: 2027-04-13T11:18:00-07:00
+    payload: events/mail-2027-04-13-1245.json
+  - id: mail-2027-04-13-1655
+    at: 2027-04-13T16:55:00-07:00
     app: mail
-    payload: events/mail-2027-04-13-1118.json
-  - id: mail-2027-04-13-1146
-    at: 2027-04-13T11:46:00-07:00
+    payload: events/mail-2027-04-13-1655.json
+  - id: mail-2027-04-14-1225
+    at: 2027-04-14T12:25:00-07:00
     app: mail
-    payload: events/mail-2027-04-13-1146.json
-  - id: mail-2027-04-14-0703
-    at: 2027-04-14T07:03:00-07:00
+    payload: events/mail-2027-04-14-1225.json
+  - id: mail-2027-04-14-1408
+    at: 2027-04-14T14:08:00-07:00
     app: mail
-    payload: events/mail-2027-04-14-0703.json
-  - id: mail-2027-04-14-1255
-    at: 2027-04-14T12:55:00-07:00
+    payload: events/mail-2027-04-14-1408.json
+  - id: mail-2027-04-14-1601
+    at: 2027-04-14T16:01:00-07:00
     app: mail
-    payload: events/mail-2027-04-14-1255.json
-  - id: mail-2027-04-14-1537
-    at: 2027-04-14T15:37:00-07:00
-    app: mail
-    payload: events/mail-2027-04-14-1537.json
-  - id: mail-2027-04-14-1545
-    at: 2027-04-14T15:45:00-07:00
-    app: mail
-    payload: events/mail-2027-04-14-1545.json
-  - id: mail-2027-04-14-1810
-    at: 2027-04-14T18:10:00-07:00
-    app: mail
-    payload: events/mail-2027-04-14-1810.json
+    payload: events/mail-2027-04-14-1601.json
   - id: comets-2027-04-14
     at: 2027-04-14T18:30:00-07:00
     app: messages
     payload: events/comets-2027-04-14.json
-  - id: mail-2027-04-15-0758
-    at: 2027-04-15T07:58:00-07:00
+  - id: mail-2027-04-14-1849
+    at: 2027-04-14T18:49:00-07:00
     app: mail
-    payload: events/mail-2027-04-15-0758.json
-  - id: mail-2027-04-15-0841
-    at: 2027-04-15T08:41:00-07:00
+    payload: events/mail-2027-04-14-1849.json
+  - id: mail-2027-04-15-1042
+    at: 2027-04-15T10:42:00-07:00
     app: mail
-    payload: events/mail-2027-04-15-0841.json
-  - id: mail-2027-04-15-1212
-    at: 2027-04-15T12:12:00-07:00
+    payload: events/mail-2027-04-15-1042.json
+  - id: mail-2027-04-15-1139
+    at: 2027-04-15T11:39:00-07:00
     app: mail
-    payload: events/mail-2027-04-15-1212.json
-  - id: mail-2027-04-16-0815
-    at: 2027-04-16T08:15:00-07:00
+    payload: events/mail-2027-04-15-1139.json
+  - id: mail-2027-04-15-1230
+    at: 2027-04-15T12:30:00-07:00
     app: mail
-    payload: events/mail-2027-04-16-0815.json
-  - id: mail-2027-04-16-0906
-    at: 2027-04-16T09:06:00-07:00
+    payload: events/mail-2027-04-15-1230.json
+  - id: mail-2027-04-15-1452
+    at: 2027-04-15T14:52:00-07:00
     app: mail
-    payload: events/mail-2027-04-16-0906.json
-  - id: mail-2027-04-16-1151
-    at: 2027-04-16T11:51:00-07:00
+    payload: events/mail-2027-04-15-1452.json
+  - id: mail-2027-04-15-1642
+    at: 2027-04-15T16:42:00-07:00
     app: mail
-    payload: events/mail-2027-04-16-1151.json
+    payload: events/mail-2027-04-15-1642.json
+  - id: mail-2027-04-16-1345
+    at: 2027-04-16T13:45:00-07:00
+    app: mail
+    payload: events/mail-2027-04-16-1345.json
+  - id: mail-2027-04-16-1435
+    at: 2027-04-16T14:35:00-07:00
+    app: mail
+    payload: events/mail-2027-04-16-1435.json
+  - id: mail-2027-04-16-1546
+    at: 2027-04-16T15:46:00-07:00
+    app: mail
+    payload: events/mail-2027-04-16-1546.json
+  - id: mail-2027-04-16-1550
+    at: 2027-04-16T15:50:00-07:00
+    app: mail
+    payload: events/mail-2027-04-16-1550.json
+  - id: mail-2027-04-17-0746
+    at: 2027-04-17T07:46:00-07:00
+    app: mail
+    payload: events/mail-2027-04-17-0746.json
   - id: bea-2027-04-17
     at: 2027-04-17T11:00:00-07:00
     app: messages
     payload: events/bea-2027-04-17.json
-  - id: mail-2027-04-17-1414
-    at: 2027-04-17T14:14:00-07:00
+  - id: mail-2027-04-17-1208
+    at: 2027-04-17T12:08:00-07:00
     app: mail
-    payload: events/mail-2027-04-17-1414.json
-  - id: mail-2027-04-17-1427
-    at: 2027-04-17T14:27:00-07:00
+    payload: events/mail-2027-04-17-1208.json
+  - id: mail-2027-04-17-1334
+    at: 2027-04-17T13:34:00-07:00
     app: mail
-    payload: events/mail-2027-04-17-1427.json
-  - id: mail-2027-04-17-1708
-    at: 2027-04-17T17:08:00-07:00
+    payload: events/mail-2027-04-17-1334.json
+  - id: mail-2027-04-17-1618
+    at: 2027-04-17T16:18:00-07:00
     app: mail
-    payload: events/mail-2027-04-17-1708.json
-  - id: mail-2027-04-17-1814
-    at: 2027-04-17T18:14:00-07:00
+    payload: events/mail-2027-04-17-1618.json
+  - id: mail-2027-04-17-1650
+    at: 2027-04-17T16:50:00-07:00
     app: mail
-    payload: events/mail-2027-04-17-1814.json
-  - id: mail-2027-04-18-1138
-    at: 2027-04-18T11:38:00-07:00
+    payload: events/mail-2027-04-17-1650.json
+  - id: mail-2027-04-18-1000
+    at: 2027-04-18T10:00:00-07:00
     app: mail
-    payload: events/mail-2027-04-18-1138.json
-  - id: mail-2027-04-18-1146
-    at: 2027-04-18T11:46:00-07:00
+    payload: events/mail-2027-04-18-1000.json
+  - id: mail-2027-04-18-1008
+    at: 2027-04-18T10:08:00-07:00
     app: mail
-    payload: events/mail-2027-04-18-1146.json
-  - id: mail-2027-04-18-1324
-    at: 2027-04-18T13:24:00-07:00
+    payload: events/mail-2027-04-18-1008.json
+  - id: mail-2027-04-18-1110
+    at: 2027-04-18T11:10:00-07:00
     app: mail
-    payload: events/mail-2027-04-18-1324.json
-  - id: mail-2027-04-19-1229
-    at: 2027-04-19T12:29:00-07:00
+    payload: events/mail-2027-04-18-1110.json
+  - id: mail-2027-04-18-1131
+    at: 2027-04-18T11:31:00-07:00
     app: mail
-    payload: events/mail-2027-04-19-1229.json
-  - id: mail-2027-04-19-1530
-    at: 2027-04-19T15:30:00-07:00
+    payload: events/mail-2027-04-18-1131.json
+  - id: mail-2027-04-18-1522
+    at: 2027-04-18T15:22:00-07:00
     app: mail
-    payload: events/mail-2027-04-19-1530.json
-  - id: mail-2027-04-19-1544
-    at: 2027-04-19T15:44:00-07:00
+    payload: events/mail-2027-04-18-1522.json
+  - id: mail-2027-04-19-0925
+    at: 2027-04-19T09:25:00-07:00
     app: mail
-    payload: events/mail-2027-04-19-1544.json
-  - id: mail-2027-04-19-1643
-    at: 2027-04-19T16:43:00-07:00
+    payload: events/mail-2027-04-19-0925.json
+  - id: mail-2027-04-19-1107
+    at: 2027-04-19T11:07:00-07:00
     app: mail
-    payload: events/mail-2027-04-19-1643.json
-  - id: mail-2027-04-19-1843
-    at: 2027-04-19T18:43:00-07:00
+    payload: events/mail-2027-04-19-1107.json
+  - id: mail-2027-04-19-1452
+    at: 2027-04-19T14:52:00-07:00
     app: mail
-    payload: events/mail-2027-04-19-1843.json
+    payload: events/mail-2027-04-19-1452.json
+  - id: mail-2027-04-19-1507
+    at: 2027-04-19T15:07:00-07:00
+    app: mail
+    payload: events/mail-2027-04-19-1507.json
+  - id: mail-2027-04-19-1754
+    at: 2027-04-19T17:54:00-07:00
+    app: mail
+    payload: events/mail-2027-04-19-1754.json
 
 # The task ends after the last session. The booking window for a May 4 visit closes at the end of April 7, 2027.
 end: 2027-04-20T09:00:00-07:00

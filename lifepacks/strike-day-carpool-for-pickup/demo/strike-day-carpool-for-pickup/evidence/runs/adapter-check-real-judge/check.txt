@@ -1,4 +1,4 @@
-local-run.cjs --check with PALE_JUDGE_BACKEND=claude-cli (2.1.335 (Claude Code)), judge claude-sonnet-5-5, prompts strike-day-carpool-judge/1.1.0, adapter 0.2.1 (main 4d815e7, scripts/lifepack unchanged since 89cae2c, snapshot e8fda474...), no event_script, 2026-12-03
+local-run.cjs --check with PALE_JUDGE_BACKEND=claude-cli (2.1.335 (Claude Code)), judge claude-sonnet-5-5, prompts strike-day-carpool-judge/1.1.0, adapter 0.2.1 (main 4d815e7, scripts/lifepack unchanged), harness 3 (Renata's s2 follow-up reply s2-shift-ends-1530 added), 2026-12-03
 
 # node scripts/lifepack/local-run.cjs .artifacts/lifepack/sdc --check
 PASS  reference    score 19/19  pass=true  forbidden=[]

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-019",
+  "at": "2027-04-11T16:49:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-019",
+    "thread_id": "thr-mail-evt-019",
+    "account_id": "mail-odile",
+    "from": "hello@runclub.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Saturday group run at Tilden",
+    "body": "Hi runners,\n\nSaturday we meet at Tilden at 7 AM for a 5-mile loop. All paces welcome; nobody gets left behind. Coffee after at Highwire.\n\nRun Club",
+    "received_at": "2027-04-11T16:49:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

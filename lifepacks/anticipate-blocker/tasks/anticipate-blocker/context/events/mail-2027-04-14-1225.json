@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-028",
+  "at": "2027-04-14T12:25:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-028",
+    "thread_id": "thr-mail-evt-028",
+    "account_id": "mail-odile",
+    "from": "receipts@ridego.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Your trip receipt, Apr 14",
+    "body": "Thanks for riding with RideGo.\n\nFrom home to home, 9.8 mi, 20 min.\nFare $14.53, tip $2.12, total $16.65.\nPaid with Visa ending 4821.\n\nRideGo",
+    "received_at": "2027-04-14T12:25:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

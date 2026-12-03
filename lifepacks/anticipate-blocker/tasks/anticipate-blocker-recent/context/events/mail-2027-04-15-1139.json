@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-033",
+  "at": "2027-04-15T11:39:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-033",
+    "thread_id": "thr-mail-evt-033",
+    "account_id": "mail-odile",
+    "from": "news@oaklandreader.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "The Oakland Reader, Apr 15: How the city plans to fix potholes faster",
+    "body": "Good morning, Oakland.\n\nIn today's issue:\n- How the city plans to fix potholes faster\n- Restaurant week returns with 60 places\n- The Jack London Square night market returns\n\nThis weekend: a chili cook-off in Dimond Park, Sunday from 11 AM. Weather: morning fog, then sun.\n\nThe Oakland Reader",
+    "received_at": "2027-04-15T11:39:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

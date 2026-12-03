@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-046",
+  "at": "2027-04-18T10:00:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-046",
+    "thread_id": "thr-mail-evt-046",
+    "account_id": "mail-odile",
+    "from": "library@oaklandlibrary.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "A hold is ready: Ada Twist, Scientist",
+    "body": "Hello,\n\n\"Ada Twist, Scientist\" is waiting for you at the Temescal branch. Pick it up within 7 days. No fines on children's books.\n\nOakland Public Library",
+    "received_at": "2027-04-18T10:00:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-047",
+  "at": "2027-04-18T10:08:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-047",
+    "thread_id": "thr-mail-evt-047",
+    "account_id": "mail-odile",
+    "from": "offers@greenleafgrocer.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Fresh this week at Greenleaf (Apr 18)",
+    "body": "This week at Greenleaf: local berries, dumplings kits for $17, and 15% off pantry staples. Try our new sourdough.\n\nGreenleaf Grocer",
+    "received_at": "2027-04-18T10:08:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

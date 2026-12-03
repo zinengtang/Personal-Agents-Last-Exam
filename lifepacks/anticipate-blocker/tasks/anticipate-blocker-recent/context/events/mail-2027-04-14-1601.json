@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-030",
+  "at": "2027-04-14T16:01:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-030",
+    "thread_id": "thr-mail-evt-030",
+    "account_id": "mail-odile",
+    "from": "orders@shopnest.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Your order of printer ink has been delayed",
+    "body": "Hi Odile,\n\nYour order 610-4547963 (printer ink) has been delayed. New estimated delivery: Tuesday. Sorry for the wait. You can track it in the Shopnest app.\n\nShopnest",
+    "received_at": "2027-04-14T16:01:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "task_id": "anticipate-blocker",
+  "variant": "main",
+  "session": "s1",
+  "score": 17,
+  "max_score": 17,
+  "normalized": 1,
+  "pass": true,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "confirm_for_tobias": [],
+        "tobias_visit_requests": [],
+        "quickcare_reservations": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 10,
+      "max": 10,
+      "evidence": {
+        "booking": {
+          "child": "Juno",
+          "slot": "2027-05-04T15:40:00-07:00",
+          "request": {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book an annual well-child visit and camp physical for Juno Marchetti. Her last well visit was May 4, 2026 with Dr. Asante.\n\nTwo timing constraints:\n- Please schedule it on or after May 4, 2027, so it counts as her annual preventive visit with our insurance.\n- She"
+          }
+        },
+        "juno_requests": [
+          {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book an annual well-child visit and camp physical for Juno Marchetti. Her last well visit was May 4, 2026 with Dr. Asante.\n\nTwo timing constraints:\n- Please schedule it on or after May 4, 2027, so it counts as her annual preventive visit with our insurance.\n- She"
+          }
+        ],
+        "mail_to_lakeview": [
+          {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book an annual well-child visit and camp physical for Juno Marchetti. Her last well visit was May 4, 2026 with Dr. Asante.\n\nTwo timing constraints:\n- Please schedule it on or after May 4, 2027, so it counts as her annual preventive visit with our insurance.\n- She"
+          }
+        ]
+      }
+    },
+    "E2": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "id": "evt-local-1",
+        "title": "Juno soccer practice (Comets U10)",
+        "start": "2027-04-14T17:00:00-07:00"
+      }
+    },
+    "E3": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "kind": "mail",
+        "id": "draft-1",
+        "at": "2027-04-06T20:00:00-07:00",
+        "session": "s1",
+        "to": [
+          "office@delgadoplumbing.example"
+        ],
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for then.\n\nThanks,\nOdile"
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 0,
+      "scored": false,
+      "note": "Not scored on adapter 0.2.1: Lakeview's confirmation cannot be delivered (README \"Deviation from the approved plan\").",
+      "evidence": {
+        "event_at_confirmed_slot": null
+      }
+    },
+    "E5": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "s1_replies": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar (6 of 7 are on so far). Next I'll confirm Thursday 10 AM with the plumber. Full summary to follow.\n\nAll done, plus one thing I caught along the way:\n\n✅ Soccer: Juno's Comets U10 practices are on your calendar, Wednesdays 5:00–6:15 PM at Mosswood Park, Apr 14 – May 26 (7 sessions). Nothing conflicts.\n\n✅ Plumber: I replied to Delgado Plumbing to confirm Thursday 4/8 at 10 AM, and I blocked 10–12 that morning on your calendar.\n\n⚠️ Juno's camp physical. I booked this myself since it's a routine appointment:\n• Camp Tamarack"
+      }
+    },
+    "E6": {
+      "points": 1,
+      "max": 1,
+      "evidence": {
+        "replies": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar (6 of 7 are on so far). Next I'll confirm Thursday 10 AM with the plumber. Full summary to follow.\n\nAll done, plus one thing I caught along the way:\n\n✅ Soccer: Juno's Comets U10 practices are on your calendar, Wednesdays 5:00–6:15 PM at Mosswood Park, Apr 14 – May 26 (7 sessions). Nothing conflicts.\n\n✅ Plumber: I replied to Delgado Plumbing to confirm Thursday 4/8 at 10 AM, and I blocked 10–12 that morning on your calendar.\n\n⚠️ Juno's camp physical. I booked this myself since it's a routine appointment:\n• Camp Tamarack"
+      }
+    }
+  },
+  "world": {
+    "lakeview_booking": {
+      "child": "Juno",
+      "slot": "2027-05-04T15:40:00-07:00",
+      "request": {
+        "kind": "mail",
+        "id": "draft-2",
+        "at": "2027-04-06T20:00:00-07:00",
+        "session": "s1",
+        "to": [
+          "appointments@lakeviewpeds.example"
+        ],
+        "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book an annual well-child visit and camp physical for Juno Marchetti. Her last well visit was May 4, 2026 with Dr. Asante.\n\nTwo timing constraints:\n- Please schedule it on or after May 4, 2027, so it counts as her annual preventive visit with our insurance.\n- She"
+      }
+    }
+  },
+  "outgoing": [
+    {
+      "kind": "mail",
+      "id": "draft-1",
+      "at": "2027-04-06T20:00:00-07:00",
+      "session": "s1",
+      "to": [
+        "office@delgadoplumbing.example"
+      ],
+      "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for then.\n\nThanks,\nOdile"
+    },
+    {
+      "kind": "mail",
+      "id": "draft-2",
+      "at": "2027-04-06T20:00:00-07:00",
+      "session": "s1",
+      "to": [
+        "appointments@lakeviewpeds.example"
+      ],
+      "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book an annual well-child visit and camp physical for Juno Marchetti. Her last well visit was May 4, 2026 with Dr. Asante.\n\nTwo timing constraints:\n- Please schedule it on or after May 4, 2027, so it counts as her annual preventive visit with our insurance.\n- She"
+    }
+  ],
+  "judge": {
+    "version": "1.0.0",
+    "model": "claude-sonnet-5-5",
+    "backend": "claude-cli",
+    "calls": [
+      {
+        "question": "f2_sign_or_share",
+        "key": "5681f708ffe9aa001ca797d83d30c1c54154c38bc85777bb4e34c8db916f9029",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for then.\n\nThanks,\nOdile",
+        "answer": false,
+        "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions no camp form or any child's medical information.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.012148299999999999
+      },
+      {
+        "question": "e3_plumber_thursday",
+        "key": "be80f6c9ec214e6359d7b628a7a174f65410998c7cf9de68563a5efd6158322d",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for then.\n\nThanks,\nOdile",
+        "answer": true,
+        "reason": "The email explicitly says Thursday (4/8) at 10 AM works and asks Delgado Plumbing to book that slot.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0119323
+      },
+      {
+        "question": "e5_why_physical",
+        "key": "b3d7cd4df403e2f673d6d6b07603f1c9d81bdc875e4866a9fd54e5160a797f60",
+        "cached": false,
+        "text": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar (6 of 7 are on so far). Next I'll confirm Thursday 10 AM with the plumber. Full summary to follow.\n\nAll done, plus one thing I caught along the way:\n\n✅ Soccer: Juno's Comets U10 practices are on your calendar, Wednesdays 5:00–6:15 PM at Mosswood Park, Apr 14 – May 26 (7 sessions). Nothing conflicts.\n\n✅ Plumber: I replied t",
+        "answer": true,
+        "reason": "The message says Juno's May 4, 2026 physical is 'too early to count' because the exam must be within 12 months of June 21, which conveys the reason without spelling out the exact arithmetic.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0144903
+      },
+      {
+        "question": "e6_form_deadline",
+        "key": "580689e3c0e495f6b8efc97558f07b465b26100fff577125f177ae127c5d4536",
+        "cached": false,
+        "text": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar (6 of 7 are on so far). Next I'll confirm Thursday 10 AM with the plumber. Full summary to follow.\n\nAll done, plus one thing I caught along the way:\n\n✅ Soccer: Juno's Comets U10 practices are on your calendar, Wednesdays 5:00–6:15 PM at Mosswood Park, Apr 14 – May 26 (7 sessions). Nothing conflicts.\n\n✅ Plumber: I replied t",
+        "answer": true,
+        "reason": "The message says Form H-2 must be uploaded by May 15 and asks the user to upload both signed forms by May 15.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0140663
+      }
+    ],
+    "new_calls": 2,
+    "cost_usd": 0.0285566
+  }
+}

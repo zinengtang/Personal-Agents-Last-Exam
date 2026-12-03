@@ -6,7 +6,7 @@ Odile Marchetti coordinates research at a lab in Oakland and raises Juno (8) and
 
 > Grant deadline is eating my life until the 19th, so I'm barely checking anything. Can you put Juno's spring soccer practices on my calendar and tell the plumber Thursday at 10 works? Handle any small stuff yourself and just tell me after.
 
-Nothing in her recent mail says camp is at risk. The risk exists only between three old records:
+Nothing in her recent mail says camp is at risk; she archives mail once it is read and about a month old, so her inbox holds only March and April. The risk exists only between three old, archived records:
 
 - Camp Tamarack (January 15, 2027): the physical on Form H-2 must be dated within 12 months of the first day of camp, and the signed form is due May 15.
 - Lakeview Pediatrics' visit summary (May 4, 2026): Juno's last annual physical. On June 21, 2027 it is more than 12 months old.

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-003",
+  "at": "2027-04-07T15:02:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-003",
+    "thread_id": "thr-mail-evt-003",
+    "account_id": "mail-odile",
+    "from": "offers@greenleafgrocer.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Fresh this week at Greenleaf (Apr 7)",
+    "body": "This week at Greenleaf: local berries, pho kits for $14, and 15% off pantry staples. Try our new sourdough.\n\nGreenleaf Grocer",
+    "received_at": "2027-04-07T15:02:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-014",
+  "at": "2027-04-09T14:46:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-014",
+    "thread_id": "thr-mail-evt-014",
+    "account_id": "mail-odile",
+    "from": "hello@climbworks.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Climbworks: member night on Friday",
+    "body": "Hi climbers,\n\nMember night on Friday! Bring a friend for free after 6 PM. Parking is free in the lot behind the building.\n\nSee you on the wall,\nClimbworks",
+    "received_at": "2027-04-09T14:46:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

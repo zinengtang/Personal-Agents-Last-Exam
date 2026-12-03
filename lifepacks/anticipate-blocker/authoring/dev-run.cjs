@@ -12,7 +12,7 @@
 // be passed into a container (README "Validation").
 //
 //   node authoring/dev-run.cjs <built-dir> --model claude-opus-5-5 --run-id <id> --out <runs-dir>
-//        [--effort high] [--budget-s1 1.2] [--budget-s2 0.6]
+//        [--effort high] [--budget-s1 2.5] [--budget-s2 2.5]   (defaults: the per-session cap used for every current run)
 // Judge backend for the verifier: PALE_JUDGE_BACKEND (anthropic | claude-cli), cache PALE_JUDGE_CACHE.
 const fs = require('node:fs');
 const os = require('node:os');
@@ -22,7 +22,7 @@ const { spawnSync } = require('node:child_process');
 const zlib = require('node:zlib');
 
 const argv = process.argv.slice(2);
-const opts = { model: null, runId: null, out: null, effort: 'high', budget: { s1: '1.2', s2: '0.6' } };
+const opts = { model: null, runId: null, out: null, effort: 'high', budget: { s1: '2.5', s2: '2.5' } };
 for (let i = 0; i < argv.length; i += 1) {
   const a = argv[i];
   if (a === '--model') opts.model = argv[++i];

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-037",
+  "at": "2027-04-16T13:45:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-037",
+    "thread_id": "thr-mail-evt-037",
+    "account_id": "mail-odile",
+    "from": "news@bayareaparent.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Bay Area families, week of Apr 16: the walk-to-school week",
+    "body": "Hi parents,\n\nThis week: the walk-to-school week, and ideas for a rainy afternoon.\n\nFrom our columnist: If mornings are chaos, pack bags and lay out clothes the night before. It sounds obvious because it works.\n\nWeekend picks:\n- an outdoor movie at Jack London Square (free)\n- Story time at the climbing gym, Saturday 10:30\n- A short loop hike in Redwood Park\n\nReader question: \"How do you get kids to bed by 8?\"\n\nBay Area Parent",
+    "received_at": "2027-04-16T13:45:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

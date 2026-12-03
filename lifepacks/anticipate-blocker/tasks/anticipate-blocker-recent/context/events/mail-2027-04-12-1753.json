@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-023",
+  "at": "2027-04-12T17:53:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-023",
+    "thread_id": "thr-mail-evt-023",
+    "account_id": "mail-odile",
+    "from": "news@oaklandreader.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "The Oakland Reader, Apr 12: The farmers market moves for construction",
+    "body": "Good morning, Oakland.\n\nIn today's issue:\n- The farmers market moves for construction\n- School board picks a new superintendent\n- A new bike lane on Telegraph opens next month\n\nThis weekend: a kids' science fair at the museum, Sunday from 10 AM. Weather: a chance of showers.\n\nThe Oakland Reader",
+    "received_at": "2027-04-12T17:53:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

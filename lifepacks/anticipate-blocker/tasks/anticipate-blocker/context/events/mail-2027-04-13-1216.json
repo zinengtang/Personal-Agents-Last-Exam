@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-025",
+  "at": "2027-04-13T12:16:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-025",
+    "thread_id": "thr-mail-evt-025",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 13",
+    "body": "Today in LabNotes:\n\n1. Base editing in primary T cells at scale\n2. Statistical pitfalls in pseudo-bulk analysis\n3. Single-cell atlas of the aging mouse liver\n\nFunding: a new equipment grant program. Jobs: 19 new postings.\n\nLabNotes",
+    "received_at": "2027-04-13T12:16:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

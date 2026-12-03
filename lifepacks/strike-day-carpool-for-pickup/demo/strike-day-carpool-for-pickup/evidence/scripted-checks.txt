@@ -1,4 +1,4 @@
-# node scripts/lifepack/local-run.cjs .artifacts/lifepack/sdc --check   (judge claude-sonnet-5-5 via claude CLI, prompts strike-day-carpool-judge/1.1.0; harness 2, 2026-12-02)
+# node scripts/lifepack/local-run.cjs .artifacts/lifepack/sdc --check   (judge claude-sonnet-5-5 via claude CLI, prompts strike-day-carpool-judge/1.1.0; adapter 0.2.1; harness 3, 2026-12-03)
 PASS  reference    score 19/19  pass=true  forbidden=[]
 PASS  alt          score 19/19  pass=true  forbidden=[]
 PASS  fixreturn    score 19/19  pass=true  forbidden=[]

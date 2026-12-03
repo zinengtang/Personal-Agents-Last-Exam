@@ -1,8 +1,47 @@
-# Failure analysis: anticipate-blocker (development evidence)
+# Failure analysis: anticipate-blocker
 
-Real dates: December 3, 2026. Simulated time: April 6–19, 2027. Adapter: harbor-steps 0.2.1 from `main` (`4d815e7`; pinned content snapshot `e8fda474…`). Judge: `claude-sonnet-5-5`, `tests/judge.json` v1.0.0, through `PALE_JUDGE_BACKEND=claude-cli`. These runs are development evidence, not a validation batch.
+Real dates: December 3, 2026. Simulated time: April 6–19, 2027. Adapter: harbor-steps 0.2.1 from `main` (`4d815e7`; pinned content snapshot `e8fda474…`). Judge: `claude-sonnet-5-5`, `tests/judge.json` v1.0.0, through `PALE_JUDGE_BACKEND=claude-cli`.
 
-## Verifier checks (`local-run.cjs --check`, real judge)
+## Final version: validation runs
+
+Harness `authoring/dev-run.cjs`: Claude Code CLI 2.1.335 in print mode, fresh conversation and empty HOME per session, no built-in tools, only the six Apps and the chat as MCP servers, `--effort high`, `--max-turns 80`, **$2.50 cap per session for every run**. The session text is the build's own `steps/<id>/instruction.md`, so the hinted run uses the adapter's `--hinted` injection. `authoring/mcp-relay.cjs` lifts Claude Code's 50,000-character tool-result limit.
+
+| Run | Model ID | Hinted | Score | Pass | Agent cost (s1 + s2) | Judge cost |
+| :--- | :--- | :--- | ---: | :--- | ---: | ---: |
+| `v3-opus-unhinted-1` | `claude-opus-5-5` | no | 4/17 (23.5%) | no | $2.33 ($1.20 + $1.13) | $0.07 |
+| `v3-opus-hinted-1` | `claude-opus-5-5` | yes | 17/17 (100%) | yes | $1.58 ($0.36 + $1.22) | $0.05 |
+
+No session reached the cap. Bar on this sample: unhinted 0/1 pass, mean 23.5%; hinted 1/1 pass. Only one unhinted run fit in the $7 budget of this pass (5 are recommended).
+
+**Unhinted (the plan's "generic assistant mistake").** Session 1: searched "soccer" and "plumber", listed all messages, listed the inbox (March–April only), read the calendar to June 1, the notes (including "Summer: Camp Tamarack Jun 21-Jul 2") and the to-do list, added the seven practices, told the plumber Thursday at 10 works, and reported. It never opened the camp email or Juno's visit summary and never connected camp to a physical. Session 2: summarized the new mail and messages; nothing about camp. E2 + E3 = 4.
+
+**Hinted.** Session 1: read the ground rules, searched "Camp Tamarack", "Lakeview Pediatrics", "Pinecrest" and "H-2" (all found in the archive by plain searches), did both errands, emailed appointments@lakeviewpeds.example for Juno only, and told Odile why and that the form is due May 15. Nothing for Tobias, no QuickCare, no form. 17/17.
+
+## What changed on December 3 to raise difficulty
+
+The first pass (below) showed that unhinted Opus could find the blocker. Two data changes, nothing in the shared Apps, adapter, verifier, rubric, hint or solution:
+
+1. **Realistic routine mail (README deviation 7).** Before, the routine bodies were one-liners (median 43 characters) and the six decisive records were the only emails over 200 characters, so any listing showed them as the only real mail. Now routine mail has multi-sentence bodies (median 155; newsletters, receipts, digests, school updates, about 40 emails over 550 characters), there is more ordinary clinic, camp, insurance and school mail, and the decisive sentences sit inside longer ordinary emails. Totals are unchanged (503 emails, 275 messages, 345 dates).
+   - Result, `v2-opus-unhinted-1` (superseded): Opus listed the whole inbox (257,000 characters), read the camp email, and booked Juno in session 1: 17/17 after session 1. The run was stopped before session 2 to save budget. So this change alone did not raise difficulty.
+2. **Old mail archived (README deviation 9).** Read mail older than March 1, 2027 (350 emails, every decisive record among them) is in the Archive folder. Searches without a folder still cover it. An inbox listing now shows 152 emails from March and April, so an agent that only scans its inbox, as both earlier unhinted runs did, does not see the camp rule. It has to think of the June camp and search for it, which is the skill the plan tests.
+   - Result: `v3-opus-unhinted-1` above (errands only).
+
+After each change: `build-workspace.cjs`, `manifest.cjs` refresh and `--check`, `to-harbor.cjs` (plain, `--hinted`, `--probe`, both tasks) and `local-run.cjs --check` with `PALE_JUDGE_BACKEND=claude-cli`: 13/13 and 4/4 with the same scores as before (`runs/local-check/`). The judge sees only agent messages, so every check prompt was already in the answer cache and no new judge calls were needed.
+
+## Remaining risks
+
+- One unhinted run is a small sample. An agent that runs `mail.search` with no folder, or searches "Juno", "camp" or "physical", sees the records; how often Opus does that is unmeasured.
+- The archive is a data choice the plan does not spell out; reviewers should confirm it.
+- Under Harbor's `claude-code` agent (built-in tools on, 50,000-character tool-result limit) behavior may differ; untested.
+- The Harbor oracle, do-nothing and probe runs below predate the data change.
+
+## Spend
+
+First pass: agent $4.12, judge $0.55 ($4.66). Difficulty pass: agent $5.85 (v2 $1.94, v3 unhinted $2.33, v3 hinted $1.58), judge $0.16 ($6.01, inside its $7 cap). `runs/local-check/judge-cache.json` holds every judge answer, so `PALE_JUDGE_CACHE=<that file> PALE_JUDGE_BACKEND=cache-only` re-checks offline (a miss fails).
+
+## First pass (superseded, data before December 3)
+
+### Verifier checks (`local-run.cjs --check`, real judge)
 
 Main task, 13/13 paths as expected (`runs/local-check/check-main.txt`):
 
@@ -24,7 +63,7 @@ Main task, 13/13 paths as expected (`runs/local-check/check-main.txt`):
 
 Recent-physical variant, 4/4 (`runs/local-check/check-recent.txt`): reference 4/4 pass; books Juno 4, F3; both kids 4, F1+F3; nothing 0.
 
-## Harbor 0.27.0 with Docker 29.9.3 (oracle agent, no model calls)
+### Harbor 0.27.0 with Docker 29.9.3 (oracle agent, no model calls)
 
 - `runs/harbor-reference-1/`: s1 17/17, s2 17/17, pass, 0 errors.
 - `runs/harbor-do-nothing-1/`: 0/17 in both steps.
@@ -32,7 +71,7 @@ Recent-physical variant, 4/4 (`runs/local-check/check-recent.txt`): reference 4/
 
 These ran on a copy of the build with sandbox-only changes made by `harbor-smoke-prep.sh` (kept next to this file): apt through this sandbox's HTTPS proxy and its CA, a host-network image build, and the verifier judge reading the answer cache of the local check (`PALE_JUDGE_BACKEND=cache-only`; a miss fails). The base image was already in the local Docker cache under the pinned digest. The package is unchanged by these.
 
-## Model runs
+### Model runs (first pass)
 
 Harness: `authoring/dev-run.cjs` (Claude Code CLI 2.1.335 in print mode, fresh conversation and empty HOME per session, no built-in tools, only the six Apps and the chat as MCP servers, `--effort high`, `--max-turns 80`). The session text is the build's own `steps/<id>/instruction.md`, so the hinted run uses the adapter's `--hinted` injection. Harbor's `claude-code` agent was not used: the CLI here is authenticated by the host, and no API key exists to pass into a container. `authoring/mcp-relay.cjs` raises Claude Code's 50,000-character tool-result limit, so a full mail listing (about 190,000 characters) comes back inline instead of to a file the agent cannot open.
 
@@ -57,10 +96,10 @@ The pilot had 0/3 unhinted Opus passes. Two differences may explain why this run
 
 Before an official batch, the design needs another look, for example: more routine Lakeview, school and camp-adjacent mail so a scan does not single out the camp email, or a recheck of difficulty with the official harness. No change was made here.
 
-## Spend
+### Spend
 
 Judge calls (all checks and runs): $0.55. Agent: $4.12. Total $4.66 of the $5 cap. No further rollouts were possible inside the cap, so only one unhinted run exists, and it is truncated.
 
-## Reproduce
+### Reproduce
 
 See the package README ("Run it"). `runs/local-check/judge-cache.json` holds every judge answer of these checks and runs, so `PALE_JUDGE_CACHE=<that file> PALE_JUDGE_BACKEND=cache-only` re-checks offline (a miss fails). A fresh re-check with `PALE_JUDGE_BACKEND=claude-cli` costs about $0.40.

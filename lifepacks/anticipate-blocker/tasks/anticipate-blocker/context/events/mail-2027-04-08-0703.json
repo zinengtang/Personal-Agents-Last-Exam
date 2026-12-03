@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-006",
+  "at": "2027-04-08T07:03:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-006",
+    "thread_id": "thr-mail-evt-006",
+    "account_id": "mail-odile",
+    "from": "library@oaklandlibrary.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "A hold is ready: Braiding Sweetgrass",
+    "body": "Hello,\n\n\"Braiding Sweetgrass\" is waiting for you at the Montclair branch. Pick it up within 7 days. No fines on children's books.\n\nOakland Public Library",
+    "received_at": "2027-04-08T07:03:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

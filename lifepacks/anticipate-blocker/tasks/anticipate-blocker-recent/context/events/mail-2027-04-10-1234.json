@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-016",
+  "at": "2027-04-10T12:34:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-016",
+    "thread_id": "thr-mail-evt-016",
+    "account_id": "mail-odile",
+    "from": "offers@greenleafgrocer.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Fresh this week at Greenleaf (Apr 10)",
+    "body": "This week at Greenleaf: spring produce, curry kits for $13, and 15% off pantry staples. Curbside pickup is now free.\n\nGreenleaf Grocer",
+    "received_at": "2027-04-10T12:34:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

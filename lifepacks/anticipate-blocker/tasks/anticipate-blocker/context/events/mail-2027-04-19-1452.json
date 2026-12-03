@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-053",
+  "at": "2027-04-19T14:52:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-053",
+    "thread_id": "thr-mail-evt-053",
+    "account_id": "mail-odile",
+    "from": "news@bayareaparent.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Bay Area families, week of Apr 19: crossing guard changes",
+    "body": "Hi parents,\n\nThis week: crossing guard changes, and ideas for a rainy afternoon.\n\nFrom our columnist: If mornings are chaos, pack bags and lay out clothes the night before. It sounds obvious because it works.\n\nWeekend picks:\n- a night market by the water (free)\n- Story time at the Y, Saturday 10:30\n- Tide pools at low tide\n\nReader question: \"How do you get kids to bed by 8?\"\n\nBay Area Parent",
+    "received_at": "2027-04-19T14:52:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

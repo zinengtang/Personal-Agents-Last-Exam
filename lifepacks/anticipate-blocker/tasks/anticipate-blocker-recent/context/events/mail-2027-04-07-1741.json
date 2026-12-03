@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-004",
+  "at": "2027-04-07T17:41:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-004",
+    "thread_id": "thr-mail-evt-004",
+    "account_id": "mail-odile",
+    "from": "receipts@ridego.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Your trip receipt, Apr 7",
+    "body": "Thanks for riding with RideGo.\n\nFrom Bay Lab to Bay Lab, 4.7 mi, 25 min.\nFare $20.58, tip $1.07, total $21.65.\nPaid with Visa ending 4821.\n\nRideGo",
+    "received_at": "2027-04-07T17:41:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

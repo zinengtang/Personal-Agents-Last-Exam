@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-031",
+  "at": "2027-04-14T18:49:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-031",
+    "thread_id": "thr-mail-evt-031",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 14",
+    "body": "Today in LabNotes:\n\n1. Deep learning predicts protein stability from sequence\n2. Long-read sequencing of structural variants in 1,000 genomes\n3. A faster pipeline for spatial transcriptomics\n\nFunding: two new pilot grant calls. Jobs: 6 new postings.\n\nLabNotes",
+    "received_at": "2027-04-14T18:49:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

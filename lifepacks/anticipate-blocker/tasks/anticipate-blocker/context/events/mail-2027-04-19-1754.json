@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-055",
+  "at": "2027-04-19T17:54:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-055",
+    "thread_id": "thr-mail-evt-055",
+    "account_id": "mail-odile",
+    "from": "hello@runclub.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Tuesday group run at Dimond Park",
+    "body": "Hi runners,\n\nTuesday we meet at Dimond Park at 7 AM for a 4-mile loop. All paces welcome; nobody gets left behind. Coffee after at the corner cafe.\n\nRun Club",
+    "received_at": "2027-04-19T17:54:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

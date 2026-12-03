@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-048",
+  "at": "2027-04-18T11:10:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-048",
+    "thread_id": "thr-mail-evt-048",
+    "account_id": "mail-odile",
+    "from": "receipts@ridego.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Your trip receipt, Apr 18",
+    "body": "Thanks for riding with RideGo.\n\nFrom Lake Merritt to Lake Merritt, 2.6 mi, 24 min.\nFare $13.78, tip $2.86, total $16.64.\nPaid with Visa ending 4821.\n\nRideGo",
+    "received_at": "2027-04-18T11:10:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

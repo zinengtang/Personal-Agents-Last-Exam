@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-039",
+  "at": "2027-04-16T15:46:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-039",
+    "thread_id": "thr-mail-evt-039",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "lasagna night deals: free delivery",
+    "body": "Craving lasagna? Get free delivery from 4 places near you this Tuesday, orders over $20. Use code FEAST90 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-16T15:46:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

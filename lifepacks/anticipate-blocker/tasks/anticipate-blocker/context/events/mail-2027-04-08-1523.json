@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-010",
+  "at": "2027-04-08T15:23:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-010",
+    "thread_id": "thr-mail-evt-010",
+    "account_id": "mail-odile",
+    "from": "library@oaklandlibrary.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Renewal confirmed: Octopus Escapes Again",
+    "body": "Hello,\n\n\"Octopus Escapes Again\" on your card is renewed for 3 more weeks. No fines on children's books.\n\nOakland Public Library",
+    "received_at": "2027-04-08T15:23:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

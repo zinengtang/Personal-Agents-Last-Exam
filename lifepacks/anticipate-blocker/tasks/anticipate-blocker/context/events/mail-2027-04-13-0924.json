@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-024",
+  "at": "2027-04-13T09:24:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-024",
+    "thread_id": "thr-mail-evt-024",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "ramen night deals: free delivery",
+    "body": "Craving ramen? Get free delivery from 8 places near you this Monday, orders over $20. Use code HUNGRY42 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-13T09:24:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

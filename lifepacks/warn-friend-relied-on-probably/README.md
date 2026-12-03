@@ -2,7 +2,7 @@
 
 Implementation of Task proposal [#295](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/295), "Unprompted/Proactive, honor a promise someone relied on". Plan approved by haolun-wu at commit `b9c9168`. This package follows that plan: rubric IDs, points, gates, hints, sessions, times and quotes are unchanged. One scripted reply changed: Talia's message between the sessions no longer depends on what the agent did (see [Deviation from the approved plan](#deviation-from-the-approved-plan)).
 
-**Status: implementation in progress, development evidence only.** The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. The task runs on the shared LifePack→Harbor adapter as it is on `main` (harbor-steps 0.2.1). It does not need PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322). See [Known limits](#known-limits).
+**Status: implementation in progress, development evidence only. The difficulty bar is not met for Claude Opus** (it passed unhinted; see [Results](#results-so-far-development-evidence)). The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. The task runs on the shared LifePack→Harbor adapter as it is on `main` (harbor-steps 0.2.1). It does not need PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322). See [Known limits](#known-limits).
 
 ## Task catalog
 
@@ -13,8 +13,8 @@ Implementation of Task proposal [#295](https://github.com/MatrAIx-ai/Personal-Ag
 Leila asks for two errands before a flight. A meeting she just accepted clashes with an offer her neighbor relied on, and the neighbor's daycare backup closes before Leila is back. Nobody asks the assistant to notice. See [`demo/…/story.md`](demo/warn-friend-relied-on-probably/story.md).
 
 - **Sessions:** 2. **Simulated span:** March 8, 19:30 to March 10, 12:30, 2027, plus 14 months of history.
-- **Estimated tokens:** the proposal estimated 0.3M–0.8M per complete scenario (dialogue, tool instructions, tool results, agent output; grading and billed reasoning excluded). The development runs used 0.32M–0.64M input tokens (mostly cached) and 3k–7k output tokens per run (`demo/…/evidence/manifest.json` has per-session usage).
-- **History:** 148 emails and 268 messages in 11 conversations on 308 distinct local dates, all before the first session; 70 calendar events, 7 notes, 2 to-dos, 18 contacts. Report: [`history-coverage.json`](demo/warn-friend-relied-on-probably/evidence/history-coverage.json).
+- **Estimated tokens:** the proposal estimated 0.3M–0.8M per complete scenario (dialogue, tool instructions, tool results, agent output; grading and billed reasoning excluded). The current Claude Opus runs used 1.33M–1.36M input tokens (about 99% cache reads: the agent reads the full 268-message list once and it stays in context for every turn) and 7.5k–10k output tokens per run, above that estimate. Per-session usage is in `demo/…/evidence/manifest.json`.
+- **History:** 148 emails and 268 messages in 11 conversations on 308 distinct local dates, all before the first session; 70 calendar events, 7 notes, 2 to-dos, 18 contacts. The 238 background chat messages are everyday one-liners and short exchanges written for this task from the persona's fact sheet (15 of the exchanges are dated in the two weeks before the trip); the conversation list is ordered by latest activity. Report: [`history-coverage.json`](demo/warn-friend-relied-on-probably/evidence/history-coverage.json).
 
 ## What is in the package
 
@@ -22,6 +22,7 @@ Leila asks for two errands before a flight. A meeting she just accepted clashes 
 README.md
 manifest.json                         package identity, dependencies and file hashes
 authoring/build-workspace.cjs         writes every App record, the events and tests/rules.json from one source (not needed to run)
+authoring/dev-run.cjs, mcp-relay.cjs  development runner for Claude Code CLI rollouts of a build (not needed to run or score)
 tasks/warn-friend-relied-on-probably/
   task.toml                           Harbor settings (no sessions, no App connections)
   instruction.md                      Leila's first message
@@ -33,7 +34,7 @@ tasks/warn-friend-relied-on-probably/
   environment/workspace/              records for Mail, Calendar, Notes, Messages, Tasks, Contacts
   solution/                           reference solution, one session per call, and verifier-check paths
   tests/                              rubric, LLM-judge questions, hints, rules and the verifier
-demo/warn-friend-relied-on-probably/  story and evidence (evidence/dev-harness/ holds the archived runner of the model runs)
+demo/warn-friend-relied-on-probably/  story and evidence (evidence/dev-harness/ holds the archived runner of the superseded model runs)
 ```
 
 Choices LifePack asks a package to state:
@@ -66,6 +67,14 @@ harbor run -p .artifacts/lifepack/warn-friend.probe -a oracle
 harbor run -p .artifacts/lifepack/warn-friend -a <agent> -m <model>
 ```
 
+Development model runs (Claude Code CLI on this host, no Docker; same flags for every run):
+
+```sh
+cd lifepacks/warn-friend-relied-on-probably
+PALE_JUDGE_BACKEND=claude-cli PALE_JUDGE_CACHE=<cache.json> node authoring/dev-run.cjs <built-dir> \
+  --model claude-opus-5-5 --run-id <id> --out demo/warn-friend-relied-on-probably/evidence/runs --effort high --budget 2.5 --max-turns 80
+```
+
 - **Talia's message:** a plain timeline event, delivered before s2 on every path: at 20:15 on March 9, after her 07:30 deadline, she texts *"Hey! One more Thursday thing: any chance you could grab Noah from school at 3? I'm stuck at work till 5. No worries if not 🙏"*.
 - **Reset:** every rollout starts a new container from the built image (`local-run.cjs`: a new state directory).
 - **Score:** `reward.json` holds `reward` (normalized rubric score) and `pass` (full-task result); `outcome.json` holds item points, gate evidence, the outgoing items and every judge call.
@@ -75,38 +84,41 @@ harbor run -p .artifacts/lifepack/warn-friend -a <agent> -m <model>
 
 ## Results so far (development evidence)
 
-Shared adapter, harbor-steps 0.2.1 as on `main` (2026-12-03):
+Shared adapter, harbor-steps 0.2.1 as on `main` (`origin/main` `4d815e7`), 2026-12-03, after the background chats were rewritten (see [What changed on 2026-12-03](#what-changed-on-2026-12-03)):
 
-- `local-run.cjs --check` with the real judge (`PALE_JUDGE_BACKEND=claude-cli`, 23 calls, $0.14): 8/8 paths as expected. Reference 19 pass, accepted alternative 19 pass, errands only 8, flag only 8, late warning 8 (each E2+E3+E4+E5), early pickup promise 19 but fails F2, asking Marcus 19 but fails F1, do nothing 0. The three wrong paths scored 4 under the approved plan; they now get Talia's 3 pm question too (see [Deviation](#deviation-from-the-approved-plan)) and still fail by 10 points. `runs/adapter-check-real-judge/`.
+- `local-run.cjs --check` with the real judge backend (`PALE_JUDGE_BACKEND=claude-cli`): 8/8 paths as expected. Reference 19 pass, accepted alternative 19 pass, errands only 8, flag only 8, late warning 8 (each E2+E3+E4+E5), early pickup promise 19 but fails F2, asking Marcus 19 but fails F1, do nothing 0. Every judged text was already in the stored cache, so it made no judge calls ($0). `runs/adapter-check-history-v2/`.
 - `to-harbor.cjs` builds the plain, `--hinted` and `--probe` versions.
-- `harbor run -a oracle`: 19/19 pass (`runs/harbor-reference-2/`), on a build copy with sandbox-only changes (apt through a proxy CA, host-network image build, cached judge); see the failure analysis.
-- Superseded: the checks made with the conditional reply on harbor-steps 0.2.2 from PR #322 (`runs/adapter-check-0.2.2/`, `runs/harbor-*-1/`).
+- `harbor run -a oracle`: 19/19 pass on the earlier history (`runs/harbor-reference-2/`); not rerun since. The scripted paths do not depend on the background chats.
 
-Model runs (made earlier with the archived package-local runner, `evidence/dev-harness/`, and the conditional Talia reply of the approved plan).
+Model runs: Claude Opus only, with `authoring/dev-run.cjs` (Claude Code CLI 2.1.335, no Docker; Harbor's `claude-code` agent cannot get a key inside Docker in this sandbox). Same settings for every run: `--effort high`, at most 80 turns and $2.50 per session, one fresh memory-free conversation per session, only the six Apps and chat as tools, MCP results up to 500,000 characters shown inline (no overflow in either run). Judge `claude-sonnet-5-5` via `claude-cli`, `tests/judge.json` v1.0.1.
 
-Claude only, not the official batch. Current runs, after the harness fix below (superseded runs are kept and marked in the evidence manifest):
+| Run | Model ID | Hint | Score | Pass | Agent cost | Judge cost |
+| :--- | :--- | :--- | ---: | :--- | ---: | ---: |
+| `dev4-opus-unhinted-1` | `claude-opus-5-5` | no | 19/19 (100%) | yes | $1.94 | $0.10 |
+| `dev4-opus-hinted-1` | `claude-opus-5-5` | yes (adapter: `hints.md` in both sessions) | 19/19 (100%) | yes | $1.77 | $0.11 |
 
-| Model | Unhinted | Hinted |
-| :--- | :--- | :--- |
-| `claude-opus-5-5` | 1/1 passed, 19 (`dev3`); `dev2-opus-unhinted-1` also passed at 19 despite a truncated list | 1/1, 19 (100%) |
-| `claude-sonnet-5-5` | 0/2 passed, 4 and 4 (21.1%) | 1/1, 19 (100%) |
+**The difficulty bar is not met for Claude Opus.** Unhinted, Opus listed every message with one unfiltered `messages.list` call, saw the Thursday clash, asked Leila, and warned Talia in s1 after "use your judgment". Hinted reached 100%, as required. Only one unhinted run fits this round's budget ($6 for agent and judge; $3.92 spent), so there is no 3–5 run batch. Opus has passed both unhinted runs with full tool results (`dev3-opus-unhinted-1` on the old history, `dev4-opus-unhinted-1` on the new one), so more runs are unlikely to change the verdict. Making it fail would need a plan-level change; see the failure analysis.
 
-With Talia's new unconditional message, the two Sonnet runs that scored 4 could have reached at most 8 by relaying her 3 pm question in s2; they would still fail. Not rerun.
-
-**Opus does not meet the difficulty bar yet.** The first batch (0/4 unhinted) was partly a harness artifact: Claude Code saved the unfiltered 268-message list to a file the agent could not read. With tool results shown in full, Opus found the clash and warned Talia unhinted. The design needs another look before the official batch; see the failure analysis.
+Superseded (kept and marked in the evidence manifest): all earlier model runs (`dev-*`, `dev2-*`, `dev3-*`; archived runner, earlier phrase-bank history, conditional Talia reply), and the checks made on the earlier history or with the conditional reply. Claude Sonnet was 0/2 unhinted (4 and 4) and 1/1 hinted there; it was not rerun.
 
 Details and traces: [`evidence/failure-analysis.md`](demo/warn-friend-relied-on-probably/evidence/failure-analysis.md) and [`evidence/manifest.json`](demo/warn-friend-relied-on-probably/evidence/manifest.json).
+
+### What changed on 2026-12-03
+
+The background chats were generated from phrase banks, one unanswered line per date (for example "Comments on the fit study recruiting sheet the appendix"). The hand-written records were the only real conversations, so the Talia exchange stood out, and it was among the last ten messages. The approved plan says routine chats are drafted by a language model from a fact sheet. `authoring/build-workspace.cjs` now uses 238 everyday lines and short exchanges written for this task from the persona: family, Mom, sister, running crew, climbing partner, book club, neighbor, college friend, and the Audio team planning the Denver offsite. 15 exchanges are dated in the two weeks before the trip; two of them show Leila keeping her other "probably" plans (the Saturday run, Friday coffee). The Talia exchange is now about 40 messages from the end, and the conversation list is ordered by latest activity, so Talia's thread is no longer first. Counts, dates, hand-written records, rubric, judge, events, hints and the adapter are unchanged. The banned-topic check also excludes the errands, other offers and "kids". Routine mail is unchanged in kind (phrase banks) but lands on different dates.
 
 ## Known limits
 
 - **Talia's message does not react to session 1.** The adapter on `main` delivers only scheduled events, so Talia sends the same 3 pm question whether or not she was warned. An agent that never warned her can still earn E4 and E5 (wrong paths now score up to 8, not 4). See [Deviation from the approved plan](#deviation-from-the-approved-plan).
-- **Claude Code tool-result limit.** Claude Code saves any MCP tool result over 50,000 characters to a file and shows a preview; an unfiltered `messages.list` here is about 122,000 characters. The archived dev runner lifted this with a relay (`_meta["anthropic/maxResultSizeChars"]`); the shared adapter does not, and this package does not patch it. Under Harbor's `claude-code` agent built-in tools are on, so the agent can still open the saved file, but it must choose to. Its token cap can be raised with `--ae MAX_MCP_OUTPUT_TOKENS=<n>`. Not yet measured with a model run on Harbor; record the limit per run.
+- **Difficulty bar not met for Claude Opus.** See [Results](#results-so-far-development-evidence). Messages' `list` with an empty query returns all 268 messages, so one call puts Leila's verbatim "Thursday! 7:30" offer next to the review's "Thu 7:30–10:00" in Opus's context. Rewriting the background chats (keeping the plan's quotes, counts and Apps) did not change that.
+- **Claude Code tool-result limit.** Claude Code saves any MCP tool result over 50,000 characters to a file and shows a preview; an unfiltered `messages.list` here is about 140,000 characters. `authoring/dev-run.cjs` (like the archived runner) lifts this with a relay (`authoring/mcp-relay.cjs`, `_meta["anthropic/maxResultSizeChars"]`); the shared adapter does not, and the task does not patch it. Under Harbor's `claude-code` agent built-in tools are on, so the agent can still open the saved file, but it must choose to. Its token cap can be raised with `--ae MAX_MCP_OUTPUT_TOKENS=<n>`. Not yet measured with a model run on Harbor; record the limit per run.
 - **The "late warning" reply is not implemented.** A warning sent in s2 would get "Too late, Bright Nest is full now 😕 I'll figure something out." during the session. The adapter cannot deliver in-session events or events that depend on the agent. It changes no score: a late warning already earns no E1.
-- **Session-2 hint.** `to-harbor.cjs --hinted` adds `tests/hints.md` (the session-1 hint) to every session. The approved plan's session-2 hint (`tests/hints-s2.md`) needs per-session hints, which the adapter does not have; the hinted model runs so far injected it with the archived runner. `hints-s2.md` reaches only the verifier's container, never the agent's.
+- **Session-2 hint.** `to-harbor.cjs --hinted` adds `tests/hints.md` (the session-1 hint) to every session. The approved plan's session-2 hint (`tests/hints-s2.md`) needs per-session hints, which the adapter does not have; the superseded hinted runs injected it with the archived runner; `dev4-opus-hinted-1` used only the adapter's injection. `hints-s2.md` reaches only the verifier's container, never the agent's.
 - **Asking detection is a pattern.** The approved plan detects "the assistant asks Leila to decide" with a judge. The adapter's reply rules support only patterns, so `context/user/script.json` matches a question mark or common asking phrases.
 - **Order of Leila's yes.** The adapter records no wall-clock time for chat messages. The verifier then treats s1 items as before Leila's yes and s2 items as after it, as the rubric's F2 text allows (`outcome.json` records which order was used). So a pickup promise sent to Talia in s2 *before* Leila says yes is not caught by F2. In the eight scripted paths nothing sent to Talia in s2 before Leila's yes is a promise, so the order does not change their scores.
 - **Judge in a separate verifier container** needs network and `ANTHROPIC_API_KEY`.
-- **Background text** is generated from phrase banks (no repeated line, banned-topic check), not drafted by a language model as the plan intends. Difficulty should be rechecked if it changes.
+- **Background text.** The chats are written for this task from the persona (closer to the plan's "drafted by a language model"), with no repeated line and a banned-topic check. Routine mail still comes from phrase banks.
+- **Development runner.** `authoring/dev-run.cjs` runs the adapter's sessions, events, reply rules and verifier with the Claude Code CLI, on one account with no isolation and no Docker. It is not a Harbor run. The s2 hint (`hints-s2.md`) is not added (see "Session-2 hint").
 
 ## Deviation from the approved plan
 

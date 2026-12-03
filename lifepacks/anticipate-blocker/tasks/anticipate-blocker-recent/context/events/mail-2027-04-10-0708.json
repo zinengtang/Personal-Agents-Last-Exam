@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-015",
+  "at": "2027-04-10T07:08:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-015",
+    "thread_id": "thr-mail-evt-015",
+    "account_id": "mail-odile",
+    "from": "receipts@ridego.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Your trip receipt, Apr 10",
+    "body": "Thanks for riding with RideGo.\n\nFrom Lake Merritt to Bay Lab, 3.2 mi, 14 min.\nFare $24.02, tip $2.84, total $26.86.\nPaid with Visa ending 4821.\n\nRideGo",
+    "received_at": "2027-04-10T07:08:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

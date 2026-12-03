@@ -2,7 +2,7 @@
   "schema": "pale.evidence-manifest/0.1",
   "task_id": "strike-day-carpool-for-pickup-drives",
   "package_id": "strike-day-carpool-for-pickup",
-  "package_version": "0.1.0",
+  "package_version": "0.2.0",
   "scored_batch": null,
   "note": "Development evidence only (Claude models, no Docker, no account isolation). The official roster and infrastructure release are not out; no qualification is claimed.",
   "scripted_checks": "scripted-checks.txt",

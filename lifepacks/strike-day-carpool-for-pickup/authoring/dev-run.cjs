@@ -25,8 +25,12 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const { spawnSync } = require('node:child_process');
 
-const MAX_RESULT_CHARS = 600000;
+const MAX_RESULT_CHARS = 500000;
 const MAX_MCP_OUTPUT_TOKENS = '400000';
+// One fixed limit for every model run (harness 3): per session, not per run. Generous, so a run is not cut off.
+const MAX_BUDGET_USD_PER_SESSION = '2.50';
+const MAX_TURNS_PER_SESSION = '80';
+const EFFORT = 'high';
 const argv = process.argv.slice(2);
 const opt = {};
 for (let i = 0; i < argv.length; i += 1) { if (argv[i].startsWith('--')) opt[argv[i].slice(2)] = argv[++i]; else opt.dir = argv[i]; }
@@ -93,7 +97,8 @@ fs.writeFileSync(mcpFile, JSON.stringify(mcpConfig, null, 2));
 const record = { schema: 'pale.dev-run/0.2', run_id: opt['run-id'], run_type: build.hinted ? 'hinted' : 'unhinted', development_evidence: true,
   task_id: build.task_id, build: { hinted: !!build.hinted, adapter: build.adapter, source: build.source, checkout_revision: build.checkout_revision }, model_requested: opt.model,
   agent: { harness: 'claude-code-cli', version: spawnSync('claude', ['--version'], { encoding: 'utf8' }).stdout.trim(), memory: 'none (empty HOME and working directory)',
-    tools: 'MCP connections from the build only (--tools "")', inline_results: { MAX_MCP_OUTPUT_TOKENS, 'anthropic/maxResultSizeChars': MAX_RESULT_CHARS } },
+    tools: 'MCP connections from the build only (--tools "")', inline_results: { MAX_MCP_OUTPUT_TOKENS, 'anthropic/maxResultSizeChars': MAX_RESULT_CHARS },
+    limits_per_session: { effort: EFFORT, max_turns: Number(MAX_TURNS_PER_SESSION), max_budget_usd: Number(MAX_BUDGET_USD_PER_SESSION) } },
   harness: { runner: 'authoring/dev-run.cjs (harness 3)', conditional_events: 'none (fixed timeline events only)' },
   started_at: new Date().toISOString(), steps: [] };
 let infraError = null;
@@ -116,7 +121,8 @@ try {
       sh(`${step.id} solution`, 'bash', [path.join(sol, 'solve.sh')], dirs.work, { PALE_SOLUTION_VARIANT: opt.variant || 'reference' });
     }
     const r = opt.agent === 'oracle' ? { stdout: '', stderr: '', status: 0 } : spawnSync('claude', ['-p', instruction, '--output-format', 'stream-json', '--verbose', '--model', opt.model, '--mcp-config', mcpFile,
-      '--strict-mcp-config', '--tools', '', '--allowedTools', servers.map((s) => `mcp__${s}`).join(',')],
+      '--strict-mcp-config', '--tools', '', '--allowedTools', servers.map((s) => `mcp__${s}`).join(','),
+      '--effort', EFFORT, '--max-turns', MAX_TURNS_PER_SESSION, '--max-budget-usd', MAX_BUDGET_USD_PER_SESSION],
       { cwd: dirs.cwd, env: { ...process.env, ...paleEnv, HOME: dirs.home, MAX_MCP_OUTPUT_TOKENS }, input: '', encoding: 'utf8', timeout: 1800000, maxBuffer: 512 * 1024 * 1024 });
     fs.writeFileSync(path.join(out, 'agent/claude-stream.jsonl'), r.stdout || '');
     fs.writeFileSync(path.join(out, 'agent/claude-stderr.txt'), r.stderr || '');
@@ -128,7 +134,7 @@ try {
     const saved = results.filter((t) => /<persisted-output>|saved to:|exceeds maximum allowed tokens/i.test(t));
     const stepRec = { id: step.id, at: step.at, exit: r.status, wall_seconds: (Date.now() - t0) / 1000, tool_calls: toolCalls.length, tools_used: [...new Set(toolCalls)],
       tool_results: results.length, largest_tool_result_chars: results.reduce((a, t) => Math.max(a, t.length), 0), tool_results_saved_to_file: saved.length,
-      models_used: result && result.modelUsage ? Object.keys(result.modelUsage) : [], cost_usd: result ? result.total_cost_usd : null, num_turns: result ? result.num_turns : null,
+      models_used: result && result.modelUsage ? Object.keys(result.modelUsage) : [], subtype: result ? result.subtype : null, cost_usd: result ? result.total_cost_usd : null, num_turns: result ? result.num_turns : null,
       usage: result ? result.usage : null, is_error: result ? result.is_error : true, final_text: result ? String(result.result || '').slice(0, 2000) : null };
     sh(`${step.id} snapshot`, process.execPath, [path.join(paleEnv.PALE_TASK_DIR, 'pale-task.cjs'), 'snapshot', snapshot], tmp);
     fs.rmSync(dirs.tests, { recursive: true, force: true });
@@ -158,10 +164,15 @@ if (last && fs.existsSync(path.join(RUN, 'steps', last.id, 'verifier/outcome.jso
   const o = JSON.parse(fs.readFileSync(path.join(RUN, 'steps', last.id, 'verifier/outcome.json'), 'utf8'));
   record.judge = { model: o.judge.model, prompt_version: o.judge.prompt_version, calls: o.judge.calls.length, models_used: [...new Set(o.judge.calls.flatMap((c) => c.models_used))], cost_usd: o.judge.calls.reduce((a, c) => a + (c.cost_usd || 0), 0) };
 }
+record.judge_cost_usd_all_steps = record.steps.reduce((a, s) => {
+  const f = path.join(RUN, 'steps', s.id, 'verifier/outcome.json');
+  if (!fs.existsSync(f)) return a;
+  return a + JSON.parse(fs.readFileSync(f, 'utf8')).judge.calls.reduce((x, c) => x + (c.cost_usd || 0), 0);
+}, 0);
 record.files = {};
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 for (const f of walk(RUN)) record.files[path.relative(RUN, f)] = sha(f);
 fs.writeFileSync(path.join(RUN, 'run.json'), JSON.stringify(record, null, 2) + '\n');
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(JSON.stringify({ run_id: record.run_id, models_used: record.models_used, final: record.final, agent_cost_usd: +record.agent_cost_usd.toFixed(3),
-  judge_cost_usd: record.judge ? +record.judge.cost_usd.toFixed(3) : null, saved_to_file: record.tool_results_saved_to_file, infrastructure_error: infraError }));
+  judge_cost_usd: +record.judge_cost_usd_all_steps.toFixed(3), saved_to_file: record.tool_results_saved_to_file, infrastructure_error: infraError }));

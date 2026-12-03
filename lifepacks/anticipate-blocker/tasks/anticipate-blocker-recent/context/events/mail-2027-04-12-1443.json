@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-022",
+  "at": "2027-04-12T14:43:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-022",
+    "thread_id": "thr-mail-evt-022",
+    "account_id": "mail-odile",
+    "from": "updates@neighborly.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Neighborly: free items near you, Apr 12",
+    "body": "Popular near you:\n\n\"Street parking question on 51st\"\n\"Garage sale Saturday, 8 to noon\"\n\"Lost a blue scarf at the bus stop\"\n\n38 new posts in your area today.\n\nNeighborly",
+    "received_at": "2027-04-12T14:43:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

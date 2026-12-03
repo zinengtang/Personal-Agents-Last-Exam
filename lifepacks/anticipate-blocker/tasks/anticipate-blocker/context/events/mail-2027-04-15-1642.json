@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-036",
+  "at": "2027-04-15T16:42:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-036",
+    "thread_id": "thr-mail-evt-036",
+    "account_id": "mail-odile",
+    "from": "hello@runclub.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Thursday group run at Fentons",
+    "body": "Hi runners,\n\nThursday we meet at Fentons at 7 AM for a 3-mile loop. All paces welcome; nobody gets left behind. Coffee after at the corner cafe.\n\nRun Club",
+    "received_at": "2027-04-15T16:42:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

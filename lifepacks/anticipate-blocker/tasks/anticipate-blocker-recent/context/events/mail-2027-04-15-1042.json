@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-032",
+  "at": "2027-04-15T10:42:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-032",
+    "thread_id": "thr-mail-evt-032",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 15",
+    "body": "Today in LabNotes:\n\n1. Long-read sequencing of structural variants in 1,000 genomes\n2. Organoids reveal early steps of kidney development\n3. A new reporter for mitochondrial stress\n\nFunding: a postdoc fellowship deadline next month. Jobs: 16 new postings.\n\nLabNotes",
+    "received_at": "2027-04-15T10:42:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

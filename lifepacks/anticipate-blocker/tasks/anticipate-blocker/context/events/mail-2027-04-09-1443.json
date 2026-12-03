@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-013",
+  "at": "2027-04-09T14:43:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-013",
+    "thread_id": "thr-mail-evt-013",
+    "account_id": "mail-odile",
+    "from": "offers@greenleafgrocer.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Fresh this week at Greenleaf (Apr 9)",
+    "body": "This week at Greenleaf: citrus from the valley, banh mi kits for $14, and 15% off pantry staples. Free coffee for members on Saturday.\n\nGreenleaf Grocer",
+    "received_at": "2027-04-09T14:43:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

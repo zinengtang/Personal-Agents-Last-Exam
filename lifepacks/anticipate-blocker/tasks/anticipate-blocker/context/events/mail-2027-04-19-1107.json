@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-052",
+  "at": "2027-04-19T11:07:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-052",
+    "thread_id": "thr-mail-evt-052",
+    "account_id": "mail-odile",
+    "from": "library@oaklandlibrary.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Items due soon: Lonely Planet Portugal",
+    "body": "Hello,\n\n\"Lonely Planet Portugal\" on your card is due Saturday. You can renew it online twice. No fines on children's books.\n\nOakland Public Library",
+    "received_at": "2027-04-19T11:07:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

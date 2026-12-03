@@ -1,0 +1,116 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 32.292,
+  "num_turns": 12,
+  "cost_usd": 1.1297334,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 126985,
+    "cache_read_input_tokens": 258867,
+    "output_tokens": 3102,
+    "output_tokens_details": {
+      "thinking_tokens": 1297
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 126985,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 614,
+        "cache_read_input_tokens": 136949,
+        "cache_creation_input_tokens": 1611,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1611
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 10,
+      "outputTokens": 3102,
+      "cacheReadInputTokens": 258867,
+      "cacheCreationInputTokens": 126985,
+      "webSearchRequests": 0,
+      "costUSD": 1.1297334,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1297,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 126985,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"grant\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-19T00:00:00-07:00\",\"end\":\"2027-05-03T00:00:00-07:00\"}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__notes__notes_list {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-06-15T00:00:00-07:00\",\"include_cancelled\":true}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__messages__messages_conversations {}",
+    "mcp__mail__mail_search {\"folder\":\"sent\"}",
+    "mcp__messages__messages_list {}",
+    "mcp__chat__chat_send {\"text\":\"Congrats!! 🎉 I went through everything that came in while you were heads-down. Most of it was newsletters and "
+  ],
+  "final_text": "I checked your email, texts, calendar, tasks and notes and sent you a summary in chat. I didn't send, change or reply to anything, and you haven't answered yet.\n\n- **Needs your reply:** On Saturday, Bea texted \"Good luck with the grant!! Dinner when you surface?\" You haven't answered.\n- **Wednesday 4/21:** Juno has soccer practice, 5:00–6:15 PM at Mosswood Park. Coach Imani still hasn't sent the game schedule.\n- **Saturday 4/24:** Tobias's basketball tournament in San Leandro runs 9 AM to 3 PM. His coach wants the white jersey, and you told him you'd wash it.\n- **Library:** \"Lonely Planet Portugal\" is due Saturday. \"Ada Twist, Scientist\" is ready to pick up at the Temescal branch, and that hold ends around Sunday.\n- **Plumber:** Delgado Plumbing never replied to confirm Thursday 4/8 at 10. Did they replace the water heater? If they didn't, I can follow up with them.\n- **More library:**\n  - \"The Thursday Murder Club\" was due 4/12. There's no renewal notice, so it's probably overdue.\n  - The hold on \"Braiding Sweetgrass\" at the Montclair branch probably expired around 4/15.\n- **Printer ink:** Your \"Order printer ink\" task is still open, and it was due 4/10. Shopnest says an ink order is on the way but delayed until Tuesday, so I asked whether you want me to mark the task done.\n- **Coming up:** Juno's field trip to Chabot is 5/7 (her permission slip is in), your dentist appointment is 5/20 at 8:30 AM, and the Tahoe trip is 5/28–31.\n\nEverything else was newsletters and promos."
+}

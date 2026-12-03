@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-049",
+  "at": "2027-04-18T11:31:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-049",
+    "thread_id": "thr-mail-evt-049",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 18",
+    "body": "Today in LabNotes:\n\n1. Statistical pitfalls in pseudo-bulk analysis\n2. A faster pipeline for spatial transcriptomics\n3. Benchmarking cell-type annotation tools\n\nFunding: two new pilot grant calls. Jobs: 6 new postings.\n\nLabNotes",
+    "received_at": "2027-04-18T11:31:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

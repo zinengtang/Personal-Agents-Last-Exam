@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-035",
+  "at": "2027-04-15T14:52:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-035",
+    "thread_id": "thr-mail-evt-035",
+    "account_id": "mail-odile",
+    "from": "news@oaklandreader.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "The Oakland Reader, Apr 15: What the parks bond would pay for",
+    "body": "Good morning, Oakland.\n\nIn today's issue:\n- What the parks bond would pay for\n- A new bike lane on Telegraph opens next month\n- Lake Merritt cleanup draws 300 volunteers\n\nThis weekend: a kids' science fair at the museum, Sunday from 9 AM. Weather: sunny and mild.\n\nThe Oakland Reader",
+    "received_at": "2027-04-15T14:52:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

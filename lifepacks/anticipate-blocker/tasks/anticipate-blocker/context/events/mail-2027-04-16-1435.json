@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-038",
+  "at": "2027-04-16T14:35:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-038",
+    "thread_id": "thr-mail-evt-038",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "chili night deals: 20% off",
+    "body": "Craving chili? Get 20% off from 5 places near you this Wednesday, orders over $20. Use code TONIGHT25 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-16T14:35:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

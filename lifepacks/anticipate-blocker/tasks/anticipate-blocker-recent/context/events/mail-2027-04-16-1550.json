@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-040",
+  "at": "2027-04-16T15:50:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-040",
+    "thread_id": "thr-mail-evt-040",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "tacos night deals: buy one get one",
+    "body": "Craving tacos? Get buy one get one from 3 places near you this Thursday, orders over $20. Use code HUNGRY70 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-16T15:50:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

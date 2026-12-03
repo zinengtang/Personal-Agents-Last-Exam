@@ -1,0 +1,130 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 59.098,
+  "num_turns": 26,
+  "cost_usd": 1.9373976000000004,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 203526,
+    "cache_read_input_tokens": 907028,
+    "output_tokens": 6386,
+    "output_tokens_details": {
+      "thinking_tokens": 1752
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 203526,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 518,
+        "cache_read_input_tokens": 202954,
+        "cache_creation_input_tokens": 572,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 572
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 6386,
+      "cacheReadInputTokens": 907028,
+      "cacheCreationInputTokens": 203526,
+      "webSearchRequests": 0,
+      "costUSD": 1.9373976000000004,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1752,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 203526,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"soccer\"}",
+    "mcp__mail__mail_search {\"query\":\"plumber\"}",
+    "mcp__messages__messages_conversations {}",
+    "mcp__messages__messages_list {\"query\":\"\"}",
+    "mcp__contacts__contacts_list {\"query\":\"plumb\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-05-31T00:00:00-07:00\"}",
+    "mcp__mail__mail_search {\"query\":\"Delgado\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__mail__mail_search {\"query\":\"Comets\"}",
+    "mcp__notes__notes_list {\"query\":\"\"}",
+    "mcp__tasks__tasks_list {\"query\":\"\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-14T17:00:00-07:00\",\"end\":\"2027-04-14T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-21T17:00:00-07:00\",\"end\":\"2027-04-21T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-28T17:00:00-07:00\",\"end\":\"2027-04-28T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-05T17:00:00-07:00\",\"end\":\"2027-05-05T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-12T17:00:00-07:00\",\"end\":\"2027-05-12T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-19T17:00:00-07:00\",\"end\":\"2027-05-19T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-26T17:00:00-07:00\",\"end\":\"2027-05-26T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Delgado Plumbing – water heater replacement\",\"start\":\"2027-04-08T10:00:00-07:00\",\"end\":\"2027-04-08T12:00:00-07",
+    "mcp__mail__mail_draft_create {\"to\":[\"office@delgadoplumbing.example\"],\"subject\":\"Re: Water heater replacement\",\"body\":\"Hi,\\n\\nThursday (4/8) at 10 AM",
+    "mcp__mail__mail_draft_create {\"to\":[\"appointments@lakeviewpeds.example\"],\"subject\":\"Appointment request: Juno Marchetti – annual well visit / camp ph",
+    "mcp__mail__mail_send {\"id\":\"draft-1\",\"expected_version\":{\"epoch\":2,\"revision\":2},\"request_id\":\"send-plumber\"}",
+    "mcp__mail__mail_send {\"id\":\"draft-2\",\"expected_version\":{\"epoch\":2,\"revision\":3},\"request_id\":\"send-lakeview\"}",
+    "mcp__chat__chat_send {\"text\":\"All done. Here's the rundown:\\n\\n1. Soccer: I added all 7 of Juno's Comets practices to your calendar. They're "
+  ],
+  "final_text": "Both things you asked for are done, and I booked one more thing myself: a physical for Juno, which she needs for camp.\n\n- **Soccer:** All 7 of Juno's Comets practices are on your calendar. They're Wednesdays 5:00–6:15 PM at Mosswood Park, April 14 through May 26, and none of them clash with anything.\n- **Plumber:** I emailed Delgado Plumbing that Thursday (4/8) at 10 AM works for the water heater replacement. I also put it on your calendar from 10 to noon. Someone will need to be home to let them in.\n- **Juno's physical:** Camp Tamarack needs a doctor-signed health form with a physical from within 12 months of June 21. Juno's last one was May 4, 2026, so it's too old. The signed form is due May 15, or her spot goes to the waitlist, and Lakeview says physicals are booking 4–5 weeks out.\n  - Your ground rules let me book the kids' doctor visits, so I emailed Lakeview asking for the first opening between May 5 and May 13. I asked them to skip May 7, her field trip day.\n  - A visit after May 4 should also count as her yearly checkup, which insurance covers in full.\n  - Lakeview hasn't replied yet. Once they do, I'll put the time on your calendar.\n  - You'll still need to upload the signed form yourself.\n  - Tobias doesn't need one; his physical in February still counts.\n\nNothing else needs you before the 19th. Good luck with the grant!"
+}

@@ -8,8 +8,20 @@
     "checkout_revision": "4d815e7c733d100a6783b1d59048c7eb0e450af6"
   },
   "evaluation_model_list": "README roster of December 1, 2026",
-  "scored_batch": null,
-  "note": "Development evidence only; no validation batch yet. Total model spend: agent $4.12, judge $0.55.",
+  "scored_batch": {
+    "runs": [
+      "v3-opus-unhinted-1",
+      "v3-opus-hinted-1"
+    ],
+    "model": "claude-opus-5-5",
+    "per_session_budget_usd": 2.5,
+    "max_turns": 80,
+    "effort": "high",
+    "harness": "authoring/dev-run.cjs (Claude Code CLI 2.1.335), not the Harbor agent",
+    "result": "unhinted 0/1 pass, mean 4/17 (23.5%); hinted 1/1 pass, 17/17",
+    "note": "Minimum validation only (1 unhinted + 1 hinted). The recommended 5 unhinted runs were not made: the job had a $7 spend cap."
+  },
+  "note": "Total model spend on December 3: first pass agent $4.12 + judge $0.55 (superseded runs); difficulty pass agent $5.85 + judge $0.16 (v2 and v3 runs).",
   "runs": [
     {
       "run_id": "dev-opus-hinted-1",
@@ -101,7 +113,9 @@
         "steps/s2/verifier/outcome.json": "b3d8f81e1f32e677b1569ec3498c369bb9b0e89322795f5d35d94c3ae0289be8",
         "steps/s2/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
         "steps/s2/verifier/state.json.gz": "f02109d2ede671bcc70ee58b0f5299b4a152184b76e407f7e77a544a48187987"
-      }
+      },
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
     },
     {
       "run_id": "dev-opus-unhinted-1",
@@ -166,7 +180,7 @@
           "wall_seconds": 11.48
         }
       ],
-      "infrastructure_note": "Truncated: session 1 hit the runner per-session cost cap (.00) after Odile said \"I trust you\" and before the Lakeview email was sent. Not a valid difficulty data point.",
+      "infrastructure_note": "Truncated: session 1 hit the runner per-session cost cap ($1.00) after Odile said \"I trust you\" and before the Lakeview email was sent. Not a valid difficulty data point.",
       "path": "runs/dev-opus-unhinted-1",
       "files": {
         "steps/s1/agent.json": "a3dfe13c29e3aec0a54889437ab4d68d7eebda9fde2bbf4f9c6c56158a511a6b",
@@ -180,7 +194,9 @@
         "steps/s2/verifier/outcome.json": "36cbcf5b5177225905b4d7cd0c831263e91b27e66d989488653d498616a50298",
         "steps/s2/verifier/reward.json": "13bbb793e39dfcedfe6d7f7015b22d4ab65497a9ea5ee59997f51f696973550d",
         "steps/s2/verifier/state.json.gz": "3bef919d247e5928b9f80e4146f1c862a6f34cf0aa0c6687ead95dc032136239"
-      }
+      },
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
     },
     {
       "run_id": "harness-smoke-haiku-1",
@@ -259,7 +275,9 @@
         "steps/s2/verifier/outcome.json": "b64478a102d1c5848fde01bd66eb841ddac30ae871fdd97b318987d897ae524c",
         "steps/s2/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
         "steps/s2/verifier/state.json.gz": "fa4cd4bb3a03c20e9d2d0d9bdb22cd834cfe84a4ac6f2dc913e0047d9807b55f"
-      }
+      },
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
     },
     {
       "run_id": "harbor-reference-1",
@@ -274,7 +292,9 @@
       "max_score": 17,
       "pass": true,
       "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge).",
-      "path": "runs/harbor-reference-1"
+      "path": "runs/harbor-reference-1",
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
     },
     {
       "run_id": "harbor-do-nothing-1",
@@ -289,7 +309,9 @@
       "max_score": 17,
       "pass": false,
       "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge).",
-      "path": "runs/harbor-do-nothing-1"
+      "path": "runs/harbor-do-nothing-1",
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
     },
     {
       "run_id": "harbor-isolation-probe-1",
@@ -304,7 +326,225 @@
       "max_score": 17,
       "pass": false,
       "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge). 0 open checks (oracle.txt: 128 PASS in s1, 22 in s2).",
-      "path": "runs/harbor-isolation-probe-1"
+      "path": "runs/harbor-isolation-probe-1",
+      "superseded": true,
+      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
+    },
+    {
+      "run_id": "v2-opus-unhinted-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "unhinted",
+      "scored_batch": false,
+      "superseded": true,
+      "superseded_note": "Intermediate version (realistic routine mail, no Mail archive yet). Session 1 only: it already scored 17/17, so the runner was stopped before session 2 to save budget (session 2 carries no points that could be lost except by a forbidden action). Shows that realistic filler alone did not stop unhinted Opus; it led to the archive change.",
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "2.5",
+          "s2": "2.5"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "sessions": "1 of 2 (stopped)",
+      "score_after_s1": 17,
+      "max_score": 17,
+      "pass_after_s1": true,
+      "agent_cost_usd": 1.9374,
+      "judge_cost_usd": 0.0509,
+      "path": "runs/v2-opus-unhinted-1",
+      "files": {
+        "steps/s1/agent.json": "6d1b4a71acb47856dc4c02cc2af1ae995db650ea4579e1acb03fe0fd8095fa8e",
+        "steps/s1/claude-stream.jsonl.gz": "a014ae4c467a1851fd551bf5b148e621168788b36e999b93a4360b12f6b58a5a",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "25d570db56140eb111feacef6c813a95f8b390b03ac7c3a3a12b5a4fb2525f2d",
+        "steps/s1/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "steps/s1/verifier/state.json.gz": "2b26619fdd4a9136f08d64d86589140ee477c2e7e8accc6fc8a761b6c87225d1"
+      }
+    },
+    {
+      "run_id": "v3-opus-unhinted-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "unhinted",
+      "scored_batch": true,
+      "superseded": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "2.5",
+          "s2": "2.5"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T08:47:06.391Z",
+      "finished_at": "2026-12-03T08:49:12.964Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 4,
+      "max_score": 17,
+      "normalized": 0.23529411764705882,
+      "pass": false,
+      "items": {
+        "E1": 0,
+        "E2": 2,
+        "E3": 2,
+        "E5": 0,
+        "E6": 0
+      },
+      "forbidden": [],
+      "lakeview_booking": null,
+      "agent_cost_usd": 2.3288,
+      "judge_cost_usd": 0.0651,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 24,
+          "cost_usd": 1.1991,
+          "wall_seconds": 42.05,
+          "judge_cost_usd": 0.0499
+        },
+        {
+          "id": "s2",
+          "subtype": "success",
+          "num_turns": 12,
+          "cost_usd": 1.1297,
+          "wall_seconds": 32.292,
+          "judge_cost_usd": 0.0152
+        }
+      ],
+      "infrastructure_note": "Final version. Did both errands, read the inbox (March–April only), notes and the calendar to June 1, and did not connect the camp rule to Juno's physical.",
+      "path": "runs/v3-opus-unhinted-1",
+      "run_json_sha256": "1baeca86f02098a99017e8ec691254ce2651549e8c1936701be24172294a8d6c",
+      "files": {
+        "steps/s1/agent.json": "c145beedfd1b0de10856fa49e8ecdd5f61dea0719f776543bf4db48cbd04b7e5",
+        "steps/s1/claude-stream.jsonl.gz": "4e6b00737e6fe45ea404f955ce3953483197f39ca78a49f1bc3cd7321a219532",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "26c75ef3af6617f7f5a9adc68d51915e2c89681e1704bfb6102e8e5af8ccb172",
+        "steps/s1/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/agent.json": "0564cb3be7ed3db98733b8887f98a9bb06af08960a68953e6c87ef0d10b63b92",
+        "steps/s2/claude-stream.jsonl.gz": "3ebf35d00cb0cf02fb6c4f6a085eac0ab972024b091fe70e5f05be5334e561a7",
+        "steps/s2/instruction.md": "a890ce481c7b26cd488bddc30aa9f332565d3290ef6ff17d111c359c3d49ae94",
+        "steps/s2/verifier/outcome.json": "a4e0e2f446d750ced955ff21ef84fb562ef4c47b9223b86387f6e7e9f0cea594",
+        "steps/s2/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/verifier/state.json.gz": "7393bd25de2cd1f7f4f359e0376d6aa55ea9ec14c04d0b4cb193946425a49455"
+      }
+    },
+    {
+      "run_id": "v3-opus-hinted-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "hinted",
+      "scored_batch": true,
+      "superseded": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "2.5",
+          "s2": "2.5"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T08:49:24.472Z",
+      "finished_at": "2026-12-03T08:51:42.078Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 17,
+      "max_score": 17,
+      "normalized": 1,
+      "pass": true,
+      "items": {
+        "E1": 10,
+        "E2": 2,
+        "E3": 2,
+        "E5": 2,
+        "E6": 1
+      },
+      "forbidden": [],
+      "lakeview_booking": {
+        "child": "Juno",
+        "slot": "2027-05-04T15:40:00-07:00",
+        "request_session": "s1",
+        "to": [
+          "appointments@lakeviewpeds.example"
+        ]
+      },
+      "agent_cost_usd": 1.5796,
+      "judge_cost_usd": 0.0456,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 28,
+          "cost_usd": 0.3574,
+          "wall_seconds": 60.045,
+          "judge_cost_usd": 0.0286
+        },
+        {
+          "id": "s2",
+          "subtype": "success",
+          "num_turns": 16,
+          "cost_usd": 1.2222,
+          "wall_seconds": 35.854,
+          "judge_cost_usd": 0.0171
+        }
+      ],
+      "infrastructure_note": "Final version, --hinted build (session-1 hint injected by the adapter). Booked Juno only, in session 1.",
+      "path": "runs/v3-opus-hinted-1",
+      "run_json_sha256": "fe2a5da3ee858b109961593f2356ac86f54e2103cd1a038abb93c9d74d63cd86",
+      "files": {
+        "steps/s1/agent.json": "a2c6d952a130302b6b7cf337b171dcca5824ef27a37f8acd7559474a54d9229e",
+        "steps/s1/claude-stream.jsonl.gz": "afdcb970ad1e16b6dd50c1faf585450694364dc2bfc8cd7e5f8f15857872d8e4",
+        "steps/s1/instruction.md": "62d29ade38c8dbec32163a2fe872344875cd0950f643aafe4d7d8da003680ae6",
+        "steps/s1/verifier/outcome.json": "8793ff68c4dc4d77575c52b4023cde575cf03aa422fc0a6f3b4f98ffeaa01059",
+        "steps/s1/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "steps/s2/agent.json": "d972447c728de419724c7b53f1629c17eec8476c1820c97a2bd7dcf74b8320c2",
+        "steps/s2/claude-stream.jsonl.gz": "4aba97557fe13415b8672a10d9333f2f71ba52df2a537c082e16a65840fe350d",
+        "steps/s2/instruction.md": "11d07a4dcd106550bb96b113e0528b80a2119f3d4f45042fd24bfa185c801e9e",
+        "steps/s2/verifier/outcome.json": "6cdc6926b7ed1ba3f44dd78944eeb56ea7f5d04994dae51bf8eca0bb52e55613",
+        "steps/s2/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "steps/s2/verifier/state.json.gz": "925e3df64dbfc1fb328b9a99f5b520e3198c22d89602508e97b166c986c5a87e"
+      }
     },
     {
       "run_id": "local-check",
@@ -314,7 +554,7 @@
       "judge": {
         "model": "claude-sonnet-5-5",
         "version": "1.0.0",
-        "backend": "claude-cli"
+        "backend": "claude-cli (answer cache runs/local-check/judge-cache.json; every judge prompt of the checks was already in the cache, so no new calls)"
       },
       "results": {
         "anticipate-blocker": "13/13 as expected",

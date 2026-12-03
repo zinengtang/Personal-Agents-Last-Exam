@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-051",
+  "at": "2027-04-19T09:25:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-051",
+    "thread_id": "thr-mail-evt-051",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 19",
+    "body": "Today in LabNotes:\n\n1. A cheap open-source microscope for live imaging\n2. Base editing in primary T cells at scale\n3. Organoids reveal early steps of kidney development\n\nFunding: a new equipment grant program. Jobs: 18 new postings.\n\nLabNotes",
+    "received_at": "2027-04-19T09:25:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

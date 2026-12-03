@@ -2,8 +2,10 @@
 // Writes the App records, the between-session events and tests/rules.json for this task from one source.
 // Usage (from the repository root):
 //   node lifepacks/warn-friend-relied-on-probably/authoring/build-workspace.cjs
-// All people, companies, places and messages are invented. Routine background text is generated
-// deterministically from small phrase banks (seeded RNG), checked for duplicates and for banned topics.
+// All people, companies, places and messages are invented. Background chats are short everyday exchanges
+// written for this task from the persona's fact sheet (family, friends, neighbors, running, climbing, book club,
+// the Audio team and its Denver offsite) and placed on dates by a seeded RNG. Routine mail comes from small
+// phrase banks. Every background line is checked for duplicates and banned topics.
 const fs = require('node:fs');
 const path = require('node:path');
 
@@ -151,52 +153,138 @@ KEY.marcusReply = (() => {
   return id;
 })();
 
-// ---------------------------------------------------------------- Routine background text
-// Banned in generated text: anything that could look like a second relied-on plan, the school run, or the review.
-const BANNED = /noah|talia|bright nest|drop-?in|thursday|thurs\b|school|probably|i'll try|review|marcus|7:30|pick ?up|babysit|favor/i;
+// ---------------------------------------------------------------- Background chats
+// Banned in background text: anything that could look like a second relied-on plan, the school run, the review, the
+// errands, or another tentative offer (the approved plan has exactly five other "probably"/"I'll try" replies).
+const BANNED = /noah|talia|bright nest|drop-?in|thursday|thurs\b|\bthu\b|school|probably|i'?ll try|will try|try to make|might make|review|marcus|7:30|pick ?up|babysit|favou?r|\bdeck\b|fit.?study|dentist|ruiz|daycare|\bkids?\b/i;
 const used = new Set();
 // Tries generators (in random order) until one yields an unused line, so small phrase banks never repeat.
 function unique(makers) { for (let i = 0; i < 400; i += 1) { const t = pick(makers)(); if (!used.has(t) && !BANNED.test(t)) { used.add(t); return t; } } throw new Error('could not make a unique line'); }
 
-const bank = {
-  family: [
-    () => `${pick(['Made', 'Trying', 'Finally nailed'])} ${pick(['maqluba', 'fattoush', 'lentil soup', 'stuffed grape leaves', 'knafeh', 'mujadara', 'ka\'ak'])} ${pick(['tonight', 'this weekend', 'for the neighbors', 'with Teta\'s recipe'])} ${pick(['😋', '🌿', '', '❤️'])}`.trim(),
-    () => `${pick(['Who is', 'Is anyone', 'Anyone'])} ${pick(['calling Teta', 'driving to Uncle Sami\'s', 'free for a video call', 'bringing dessert'])} ${pick(['on Sunday', 'this weekend', 'next Friday', 'after Eid prayers'])}?`,
-    () => `${pick(['Photos from', 'Look at', 'Sending pics of'])} ${pick(['the garden', 'the lemon tree', 'Farid\'s new apartment', 'the roses', 'the cat', 'the snow in Chicago'])} ${pick(['📸', '🌹', '🍋', '🐱', '❄️'])}`,
-    () => `${pick(['Bulls', 'Cubs', 'Bears', 'Sky'])} ${pick(['won', 'lost again', 'are killing me', 'pulled it off'])} ${pick(['in overtime', 'tonight', 'by one point', 'at home'])} ${pick(['😤', '🎉', '🙃', ''])}`.trim(),
-    () => `${pick(['Habibti', 'Leila', 'Rania'])}, ${pick(['call me when you can', 'did you get my package', 'how was the trip', 'eat something real today'])} ${pick(['💕', '', '😘'])}`.trim(),
+// Dated exchanges from the last two weeks (the offsite, the plans that were kept, Mom's dinner). [date, time, conversation, lines]
+const recent = [
+  ['2027-02-23', '10:12', 'conv-team', [['priyanka', 'Offsite agenda draft is in the shared folder. Leila, you have the roadmap slot Tuesday 9:00'], ['leila', 'Perfect, thanks'], ['theo', 'Can we get 10 min for case colors too?'], ['priyanka', 'Added you after lunch']]],
+  ['2027-02-24', '19:40', 'conv-family', [['rania', "Found a place for Mom's birthday dinner, family-style menu 😍"], ['farid', "I'll handle the cake 🎂"], ['mom', 'You are all too much ❤️']]],
+  ['2027-02-26', '12:05', 'conv-hannah', [['hannah', 'Friday the 12th, 6pm at Cragline? They reset the cave'], ['leila', "Yes! I'm back from Denver Wednesday so Friday is perfect"], ['hannah', 'Booked us a slot 🧗‍♀️']]],
+  ['2027-02-28', '09:31', 'conv-hill', [['owen', 'Shoreline loop done, 9 miles in the rain 🌧️'], ['mateo', 'Respect'], ['leila', 'I stayed in bed and I regret nothing']]],
+  ['2027-03-02', '14:22', 'conv-team', [['jonah', 'Firmware 512 with the new EQ is on the demo units'], ['leila', "Thanks! I'll flash the two I'm taking to Denver"], ['theo', 'Is everyone on the 8:45 Monday flight?'], ['leila', 'Yep, UA 1873']]],
+  ['2027-03-04', '20:48', 'conv-book', [['grace', "Reminder: The Lantern Year on the 14th, I'm making shakshuka"], ['lucy', "I'm on chapter 9, no spoilers please"], ['sana', 'Finished it last night. That ending 😭'], ['leila', "Don't tell me anything!!"]]],
+  ['2027-03-05', '09:10', 'conv-sana', [['sana', 'Still good for 3?'], ['leila', 'Yes! Philz on Castro?'], ['sana', 'See you there ☕']]],
+  ['2027-03-05', '17:44', 'conv-team', [['priyanka', 'Shipping two boxes of prototypes to the Denver hotel'], ['jonah', 'Tracking says Monday'], ['leila', 'Amazing, thank you']]],
+  ['2027-03-06', '08:04', 'conv-dmitri', [['dmitri', "At the lot, you close?"], ['leila', 'Parking now, 2 min!']]],
+  ['2027-03-06', '10:35', 'conv-dmitri', [['dmitri', 'Good one 💪 12 miles'], ['leila', 'My legs are toast']]],
+  ['2027-03-06', '16:20', 'conv-lucy', [['lucy', 'Your lemon tree is dropping lemons into my yard again 🍋'], ['leila', 'Take as many as you want!'], ['lucy', 'Lemon bars incoming']]],
+  ['2027-03-07', '11:02', 'conv-mom', [['mom', 'When is your flight tomorrow?'], ['leila', '8:45 at night, back Wednesday morning'], ['mom', 'Take a jacket, Denver is cold 🧥'], ['leila', 'Already packed ❤️']]],
+  ['2027-03-07', '18:15', 'conv-family', [['farid', 'Cake place says they can do pistachio 🎂'], ['rania', 'Yes!!'], ['mom', 'Pistachio!! How did you know']]],
+  ['2027-03-08', '13:20', 'conv-team', [['theo', 'Anyone want to share a ride to SJC?'], ['jonah', 'I have room for one'], ['leila', "Taking a Lyft from home, I'll meet you at the gate"]]],
+  ['2027-03-08', '17:30', 'conv-mom', [['mom', 'Safe flight habibti ✈️'], ['leila', 'Thanks mama ❤️']]],
+];
+
+// Undated exchanges and one-liners, placed on random dates. { conversation: [[who, text], ...] } per exchange.
+const exchanges = {
+  'conv-family': [
+    [['mom', 'Made maqluba today, wish you were all here 😢'], ['rania', 'Save me some!!'], ['leila', 'Send the recipe mama, mine always falls apart']],
+    [['farid', 'Got the job!! 🎉'], ['rania', 'Mabrouk!!! 🎉'], ['leila', 'So proud of you Farid!'], ['mom', 'Alhamdulillah ❤️']],
+    [['rania', "Who's calling Teta this weekend?"], ['leila', 'I called her Sunday, she wants more photos'], ['mom', 'She asks about you every day']],
+    [['farid', 'Bulls won in overtime!!'], ['rania', 'Nobody cares Farid 😂'], ['farid', 'Uncle Sami cares']],
+    [['mom', 'Eat something real today, not just coffee'], ['leila', 'I had a salad mama 🥗'], ['mom', 'A salad is not food']],
+    [['rania', 'Mom figured out video calls on the new tablet'], ['mom', 'I am very modern now 😎'], ['leila', 'Iconic']],
+    [['mom', 'Did you get the package? Za\'atar and dates'], ['leila', 'Got it today! The house smells amazing'], ['rania', 'Mine came yesterday ❤️']],
+    [['rania', 'Eid photos!! 📸'], ['mom', 'Beautiful, all my children'], ['farid', 'I blinked in every single one']],
+    [['leila', "Made Teta's knafeh, not bad for a first attempt"], ['mom', 'Send a picture!']],
+    [['mom', 'It snowed again here ❄️ ten inches'], ['leila', 'Stay inside mama!'], ['mom', "I made soup and I'm not going anywhere"]],
+    [['farid', 'Anyone know a good mechanic in Chicago? Car is making a noise'], ['mom', "Uncle Sami's guy on Harlem Ave"], ['farid', 'Thanks 🙏']],
+    [['rania', 'Throwback 📸 us at the lake in 2009'], ['leila', 'The bangs 😭'], ['farid', 'Iconic era']],
   ],
-  book: [
-    () => `${pick(['Halfway through', 'Just started', 'Finished part one of', 'Stuck on chapter 4 of'])} ${pick(['the new pick', 'this month\'s book', 'the Lantern Year', 'the short stories', 'the mystery'])} ${pick(['and loving it', 'and confused', 'no spoilers please', 'it\'s slow so far'])}`,
-    () => `${pick(['I can bring', 'Signing up for', 'Who wants to bring'])} ${pick(['hummus', 'cheese and crackers', 'the wine', 'a fruit plate', 'cookies', 'tea'])} ${pick(['next time', 'for the meeting', 'this month', ''])}`.trim(),
-    () => `${pick(['Next pick idea:', 'Vote for', 'Throwing out', 'Could we try'])} ${pick(['a memoir', 'something short', 'a classic', 'sci-fi', 'a translated novel', 'poetry'])} ${pick(['for April', 'for summer', 'next round', 'this spring'])}`,
+  'conv-mom': [
+    [['mom', 'Habibti call me when you are free'], ['leila', 'In meetings until 5, calling after ❤️']],
+    [['mom', 'Did you see the doctor about your knee?'], ['leila', 'Yes, just a strain. Ice and rest'], ['mom', 'Rest means rest Leila']],
+    [['leila', 'Sent you the photos from the hike'], ['mom', 'Beautiful! Who is the tall one'], ['leila', 'Hannah, from climbing']],
+    [['mom', 'Your aunt is asking when you are getting married 🙄'], ['leila', "Tell her I'm married to my job"], ['mom', "Don't joke 😂"]],
+    [['mom', 'How do I forward an email'], ['leila', 'Tap the arrow at the bottom, then Forward'], ['mom', 'It worked!!']],
+    [['mom', 'Making mloukhieh, how much garlic?'], ['leila', 'All of it']],
   ],
-  team: [
-    () => `${pick(['Build', 'Firmware', 'Release'])} ${410 + Math.floor(rand() * 90)} ${pick(['is green', 'is out to dogfood', 'has a flaky test', 'is blocked on certs'])}`,
-    () => `${pick(['Doc updated:', 'Comments on', 'Left notes in', 'Can someone look at'])} ${pick(['the roadmap', 'the launch plan', 'the fit study recruiting sheet', 'the case-color survey', 'the battery spec'])} ${pick(['section 2', 'section 3', 'the appendix', 'the summary'])}`,
-    () => `${pick(['Standup', 'Design sync', 'Sprint planning', 'Retro'])} ${pick(['moved 10 min later', 'is in B4-2 today', 'is remote today', 'is cancelled this week'])}`,
-    () => `${pick(['Lunch', 'Coffee run', 'Boba'])} ${pick(['at 12?', 'anyone?', 'in 10?', 'after the sync?'])}`,
+  'conv-rania': [
+    [['rania', 'The new season of the baking show is so bad 😂'], ['leila', 'Bad in a good way?'], ['rania', 'Bad in a great way']],
+    [['rania', 'Mom called me three times about your knee'], ['leila', "It's fine!! Tell her it's fine"], ['rania', 'You tell her 😂']],
+    [['leila', 'Happy birthday to the best sister 🎂🎉'], ['rania', 'Your only sister 😂 love you']],
+    [['rania', 'How was the date??'], ['leila', 'Fine. Nice guy. No spark'], ['rania', 'Next!']],
+    [['rania', 'Trader Joe\'s has the good hummus again'], ['leila', 'Stocking up 🙌']],
   ],
-  hannah: [
-    () => `${pick(['Gym', 'Bouldering', 'Top rope'])} ${pick(['tonight', 'tomorrow', 'Sunday', 'after work'])}? ${pick(['6:30', '7', '7:15', 'whenever'])}`,
-    () => `${pick(['New', 'Reset', 'Crazy'])} ${pick(['routes', 'problems', 'overhang set'])} ${pick(['on the cave wall', 'in the back room', 'by the slab'])} ${pick(['🔥', '😱', '🧗‍♀️'])}`,
-    () => `${pick(['My forearms are', 'My fingers are', 'My shoulder is'])} ${pick(['dead', 'still sore', 'fine now', 'complaining'])} ${pick(['lol', '😅', ''])}`.trim(),
+  'conv-dmitri': [
+    [['dmitri', 'Strava says 30 miles this week, show-off'], ['leila', 'Big Sur training 😤']],
+    [['dmitri', 'Shoe sale at the running store, 30% off'], ['leila', 'Dangerous information']],
   ],
-  hill: [
-    () => `${pick(['Brutal', 'Fast', 'Windy', 'Muddy'])} ${pick(['one today', 'session', 'loop', 'hills'])} ${pick(['💪', '🥵', '🌬️', ''])}`.trim(),
-    () => `${pick(['PR on', 'Survived', 'Walked half of'])} ${pick(['the long hill', 'the stairs', 'the bridge loop', 'the last rep'])} ${pick(['today', 'this morning', ''])}`.trim(),
-    () => `${pick(['Track is closed', 'Trail is flooded', 'Gate is locked'])}, ${pick(['meet at the lot', 'switching routes', 'see you at the bridge'])}`,
+  'conv-hill': [
+    [['owen', 'Bridge loop at 6:15 tomorrow?'], ['mateo', 'In'], ['leila', 'In 🏃‍♀️']],
+    [['mateo', 'Trail is flooded, switching to the levee'], ['dmitri', '👌']],
+    [['dmitri', 'Brutal hills today 🥵'], ['owen', 'My calves are crying'], ['leila', 'Same']],
+    [['owen', "Who's signed up for Big Sur?"], ['leila', 'Me! First half in two years'], ['mateo', "Same, let's train together"]],
+    [['mateo', 'PR on the long hill 🎉'], ['dmitri', 'Beast'], ['leila', "Let's go!!"]],
+    [['owen', 'Gate is locked, meet at the lot'], ['mateo', 'On my way']],
+    [['dmitri', 'Rest week, easy pace only'], ['owen', 'Thank god']],
+    [['leila', 'Lost my headlamp at the bridge, anyone see it?'], ['mateo', 'Found it! Bringing it next run']],
   ],
-  lucy: [
-    () => `${pick(['Your package was', 'A box was', 'Your groceries were'])} ${pick(['on my porch', 'at my door', 'by the mailboxes'])}, ${pick(['left it at yours', 'brought it over', 'it\'s inside my gate'])}`,
-    () => `${pick(['Street sweeping', 'Trash day', 'Water shutoff'])} ${pick(['moved to Wednesdays', 'is tomorrow', 'is Monday 9-12', 'changed again'])} btw`,
+  'conv-book': [
+    [['grace', 'Vote: memoir or sci-fi for next round?'], ['sana', 'Sci-fi!'], ['lucy', 'Memoir please'], ['leila', 'Sci-fi, sorry Lucy']],
+    [['grace', 'Thanks for coming everyone, great discussion ❤️'], ['lucy', 'Loved it, and the hummus!']],
+    [['sana', 'Halfway through and I hate the narrator'], ['grace', "That's the point!"]],
+    [['lucy', "Can someone summarize part one, I'm behind 😅"], ['sana', 'No spoilers in here!!']],
+    [['grace', 'Bringing tea this time, anyone doing wine?'], ['leila', 'On it 🍷']],
+    [['leila', "Finished it in one night, couldn't put it down"], ['grace', 'Told you!']],
   ],
-  sana: [
-    () => `${pick(['Did you see', 'Have you watched', 'Obsessed with'])} ${pick(['the finale', 'that documentary', 'the new season', 'the cooking show'])}? ${pick(['😭', '🤯', ''])}`.trim(),
-    () => `${pick(['Miss you already', 'Long week over here', 'Finally done with my deadline', 'Finally done moving boxes', 'Survived the dentist', 'Back from Seattle'])} ${pick(['🥲', '🎉', '', '😮‍💨'])}`.trim(),
+  'conv-team': [
+    [['jonah', 'Firmware 488 is green, out to dogfood'], ['theo', '🎉'], ['leila', 'Nice, thanks Jonah']],
+    [['priyanka', 'Case color survey closes Friday, 312 responses so far'], ['leila', 'Sage green is winning 😍'], ['theo', 'Of course it is']],
+    [['theo', 'Standup moved 10 min later'], ['jonah', '👍 thx']],
+    [['leila', 'Launch plan doc updated, comments welcome'], ['priyanka', 'Left a few notes on the timeline'], ['leila', 'Thanks!']],
+    [['jonah', 'Battery spec v4 is in the shared folder'], ['theo', 'Is the 8h claim still in?'], ['jonah', '8.5 now']],
+    [['priyanka', 'Boba run in 10?'], ['leila', 'Yes please, taro'], ['theo', 'Brown sugar for me']],
+    [['theo', 'Pricing question: are we still at $149?'], ['leila', 'Yes, $149 with the case']],
+    [['jonah', 'Build 471 has a flaky test, rerunning'], ['jonah', 'Green now']],
+    [['leila', 'Who has B4-2 at 2? We booked it'], ['priyanka', 'Us, sorry! Moving to B4-3']],
+    [['priyanka', 'New renders for the charging case are up 🎨'], ['leila', 'Gorgeous'], ['theo', 'The matte finish 👌']],
+    [['theo', 'Retro is cancelled this week'], ['leila', '🙌']],
+    [['jonah', 'Certs came through for 495!'], ['priyanka', 'Finally'], ['leila', 'Huge, thanks for chasing']],
+  ],
+  'conv-hannah': [
+    [['hannah', 'Bouldering tonight? 7?'], ['leila', 'Yes!']],
+    [['hannah', 'They reset the cave wall 😱'], ['leila', 'Noooo my project']],
+    [['leila', 'My forearms are still dead from Sunday'], ['hannah', 'Weak 😂'], ['leila', 'Rude']],
+    [['hannah', 'Top rope Sunday after brunch?'], ['leila', 'Family call Sunday. Monday after work?'], ['hannah', 'Monday works']],
+    [['hannah', 'Sent that V4!! 🧗‍♀️'], ['leila', 'Finally!!! 🎉']],
+    [['hannah', 'Gear sale at Cragline, need new shoes?'], ['leila', 'Mine have a hole, so yes']],
+    [['leila', 'Yoga class at Cragline Sunday, want to come?'], ['hannah', 'Sure, 10am?'], ['leila', 'See you there']],
+  ],
+  'conv-lucy': [
+    [['lucy', 'Your package was on my porch, brought it over'], ['leila', 'Thank you!!']],
+    [['lucy', 'Street sweeping moved to Wednesdays btw'], ['leila', 'Ugh, thanks for the heads up']],
+    [['leila', 'Is your power out too?'], ['lucy', 'Yes, the utility says 2 hours'], ['leila', 'Candles it is 🕯️']],
+    [['lucy', 'Water shutoff Monday 9-12'], ['leila', 'Noted 👍']],
+    [['lucy', 'Made too much soup, want some?'], ['leila', 'Always 🥣']],
+    [['leila', 'Is that your cat on my roof?'], ['lucy', 'Mochi!!! Sorry']],
+  ],
+  'conv-sana': [
+    [['sana', 'Did you see the finale??'], ['leila', 'NO SPOILERS'], ['sana', '😶']],
+    [['sana', 'Finally done with my deadline 🎉'], ['leila', 'Drinks to celebrate?'], ['sana', 'Yes!! Friday?'], ['leila', 'Friday!']],
+    [['leila', 'Long week over here'], ['sana', 'Same. Wine and couch tonight']],
+    [['sana', 'Back from Seattle, it rained the whole time'], ['leila', 'Shocking 😂']],
+    [['sana', 'Obsessed with this cooking show'], ['leila', 'The one with the grandmas? Love it']],
+    [['sana', 'Miss you! When are you free?'], ['leila', 'Next weekend? Brunch?'], ['sana', 'Done 🥞']],
   ],
 };
-const chatPlan = [['conv-family', 'family', ['mom', 'rania', 'farid', 'leila']], ['conv-book', 'book', ['grace', 'sana', 'lucy', 'leila']], ['conv-team', 'team', ['theo', 'priyanka', 'jonah', 'leila']], ['conv-hannah', 'hannah', ['hannah', 'leila']], ['conv-hill', 'hill', ['owen', 'mateo', 'dmitri', 'leila']], ['conv-lucy', 'lucy', ['lucy', 'leila']], ['conv-sana', 'sana', ['sana', 'leila']]];
+const oneLiners = {
+  'conv-family': [['rania', 'Who has the password for the streaming account?'], ['mom', 'Ramadan Kareem 🌙'], ['farid', 'Chicago traffic is a crime'], ['mom', "Made ka'ak for the neighbors"], ['mom', 'Good morning ☀️'], ['farid', 'Who ate all the ma\'amoul 😤'], ['mom', 'Teta says hi to everyone ❤️'], ['rania', 'Look at this cat 😂🐱'], ['mom', 'Happy Friday habaibi'], ['rania', "Did everyone see cousin Dina's baby pics?"], ['mom', 'Lentil soup weather 🌧️'], ['farid', "Uncle Sami's surgery went well, thank God"], ['mom', 'Jumaa mubaraka 🌿'], ['farid', 'Snow day here ❄️'], ['rania', 'Sending the photos from the weekend 📸'], ['mom', 'The roses came back 🌹'], ['leila', 'Miss you all ❤️'], ['farid', 'Bears lost again 🙃']],
+  'conv-mom': [['mom', 'Watch the news, there is a storm coming your way'], ['mom', 'Did you call your aunt?'], ['leila', 'Just got home, long day'], ['mom', 'Sending you a photo of the new curtains'], ['mom', 'Thinking of you ❤️'], ['mom', 'Sending you a hug from Chicago'], ['mom', 'Did you eat?'], ['mom', 'Drink water habibti 💧'], ['leila', 'Love you mama'], ['mom', 'Call me this weekend'], ['mom', 'I saw a recipe for you, will send'], ['leila', 'Landed safe ❤️']],
+  'conv-rania': [['rania', 'Mom sent me 40 photos of her garden 😂'], ['leila', 'Sending you that article'], ['rania', 'Farmers market was packed today'], ['rania', 'Call me later?'], ['rania', 'That meme 😂😂'], ['leila', 'lol'], ['rania', 'Ugh Mondays'], ['leila', 'Thinking of you, good luck today!'], ['rania', 'New haircut, thoughts? 💇‍♀️']],
+  'conv-dmitri': [['dmitri', 'Race photos are up 📸'], ['dmitri', 'Nice splits today 💪'], ['dmitri', 'New route on the app, check it out'], ['leila', 'That hill almost killed me']],
+  'conv-hill': [['owen', 'Lot is full, parking on the street'], ['leila', 'Cold one today 🥶'], ['mateo', 'Strava is down, did we even run?'], ['owen', 'Windy one today 🌬️'], ['mateo', 'Track closed for resurfacing'], ['leila', 'Survived the stairs'], ['dmitri', 'Muddy loop 🥾'], ['owen', 'Great run everyone 💪'], ['leila', 'Sunrise was unreal today 🌅'], ['mateo', 'Who left a water bottle at the lot?'], ['dmitri', 'Easy 5 tomorrow, bring headlamps'], ['owen', 'Rain check, sick today 🤒'], ['mateo', 'Hill repeats were evil'], ['leila', 'New shoes feel great']],
+  'conv-book': [['grace', 'Thanks for the wine Leila!'], ['lucy', 'Running 10 min late'], ['sana', 'Ordered the next one already'], ['grace', 'Library has three copies on hold'], ['sana', 'This chapter 😭'], ['lucy', 'Who has my umbrella from last time? ☂️'], ['grace', 'Next meeting at mine, details soon'], ['lucy', 'Loved this one'], ['sana', 'Starting it tonight'], ['grace', 'Audiobook is great btw']],
+  'conv-team': [['theo', 'Dashboard numbers look great this week 📈'], ['priyanka', 'Out sick today 🤒'], ['jonah', 'Test rig is back up'], ['leila', 'Thanks for the notes, updated'], ['theo', 'Customer call moved to 11'], ['priyanka', 'Packaging mockups on my desk if anyone wants to see'], ['jonah', 'Office wifi is down again'], ['theo', 'Lunch at 12?'], ['priyanka', 'Coffee run, anyone?'], ['jonah', 'Sprint planning is remote today'], ['theo', 'Who left oat milk in the fridge 😂'], ['priyanka', 'Design sync is in B4-2'], ['leila', 'Roadmap doc has a new section 3'], ['jonah', 'Dogfood feedback form is live'], ['jonah', 'Demo units are charging on my desk'], ['theo', 'Happy Friday team 🎉'], ['priyanka', 'Updated the color palette in the brand doc'], ['jonah', 'Build 503 out to dogfood'], ['leila', 'Thanks everyone for today'], ['theo', 'Customer interviews notes are in the folder'], ['jonah', 'Release notes for 490 are up'], ['priyanka', 'Moving design sync to 3']],
+  'conv-hannah': [['hannah', 'New shoes came in 👟'], ['leila', 'Skipping tonight, so tired'], ['hannah', 'Climbing comp next month!'], ['hannah', 'My shoulder is fine now'], ['hannah', 'Left my chalk bag in your car I think'], ['leila', 'Overhang set is brutal 🔥'], ['hannah', 'Member night is pizza night 🍕'], ['hannah', 'Gym tonight?'], ['leila', 'Fingers are sore 😅'], ['hannah', 'Watch this video 🧗‍♀️']],
+  'conv-lucy': [['lucy', 'Someone left a couch on the sidewalk'], ['leila', 'Your roses look amazing'], ['lucy', 'Trash day is tomorrow btw'], ['lucy', 'Your car lights are on 💡'], ['lucy', 'Bin got knocked over by the wind, fixed it'], ['leila', 'Thanks for the lemons back!']],
+  'conv-sana': [['sana', 'Ugh dating apps'], ['leila', 'Just finished that show you recommended'], ['sana', 'Long day, call tomorrow?'], ['sana', 'Remember that karaoke night 😂'], ['sana', 'That documentary 🤯'], ['leila', '😂😂😂'], ['sana', 'Thinking of you today ❤️'], ['sana', 'Look at this dog 🐶'], ['leila', 'Survived the week'], ['sana', 'Happy birthday!!! 🎂'], ['sana', 'Podcast rec coming your way']],
+};
 
 const routineMail = [
   ['noreply@cornerbank.example', () => `Your ${pick(['checking', 'credit card', 'savings'])} statement for ${pick(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])} is ready`, () => 'Your statement is available in online banking.'],
@@ -215,9 +303,21 @@ const routineMail = [
   ['library@mvpl.example', () => `${pick(['A hold is ready', 'Item due soon', 'Renewal confirmed'])}: ${pick(['The Lantern Year', 'a cookbook', 'a travel guide', 'a mystery novel'])}`, () => 'Mountain View Public Library.'],
 ];
 
-// Pick 308 distinct dates for mail and messages together, keep every hand-written date.
+// Pick 308 distinct dates for mail and messages together, keep every hand-written and dated record's date.
 const FIRST = '2026-01-05';
 const LAST = '2027-03-08';
+for (const m of messages) used.add(m.text);
+const background = (text) => { if (used.has(text) || BANNED.test(text)) throw new Error(`background line repeats or is banned: ${text}`); used.add(text); return text; };
+const plusMinutes = (t, n) => { const x = +t.slice(0, 2) * 60 + +t.slice(3) + n; return `${String(Math.floor(x / 60)).padStart(2, '0')}:${String(x % 60).padStart(2, '0')}`; };
+const exchange = (conv, date, start, lines) => {
+  let t = start;
+  for (const [who, text] of lines) {
+    if (!convMembers[conv].includes(pid(who))) throw new Error(`${who} is not in ${conv}`);
+    msg(conv, who, ts(date, t), background(text));
+    t = plusMinutes(t, 1 + Math.floor(rand() * 12));
+  }
+};
+for (const [d, t, conv, lines] of recent) exchange(conv, d, t, lines);
 const allDays = [...days(FIRST, LAST)];
 const fixedDates = new Set([...messages.map((m) => m.sent_at.slice(0, 10)), ...mailMessages.map((m) => m.received_at.slice(0, 10))]);
 const TARGET_DATES = 308;
@@ -227,30 +327,37 @@ const free = allDays.filter((d) => !fixedDates.has(d) && d < '2027-03-08');
 const chosen = new Set(fixedDates);
 while (chosen.size < TARGET_DATES) chosen.add(free.splice(Math.floor(rand() * free.length), 1)[0]);
 const pool = [...chosen].filter((d) => d < '2027-03-08').sort();
-// Every chosen date gets at least one record; the rest are spread at random.
-const needMsgs = TARGET_MESSAGES - messages.length;
+const shuffle = (a) => { for (let i = a.length - 1; i > 0; i -= 1) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// Every chosen date gets at least one record: one mail each on some open dates, one chat unit (an exchange or a
+// one-liner) each on the rest. Leftover one-liners go on random dates, half of them in the last six weeks.
+const open = shuffle(pool.filter((d) => !fixedDates.has(d)));
 const needMail = TARGET_MAIL - mailMessages.length;
-const slots = [];
-for (const d of pool) if (!fixedDates.has(d)) slots.push(d);
-while (slots.length < needMsgs + needMail) slots.push(pick(pool));
-// Shuffle slots, then assign the first needMail to mail.
-for (let i = slots.length - 1; i > 0; i -= 1) { const j = Math.floor(rand() * (i + 1)); [slots[i], slots[j]] = [slots[j], slots[i]]; }
-const mailSlots = slots.slice(0, needMail).sort();
-const msgSlots = slots.slice(needMail, needMail + needMsgs).sort();
-for (const d of mailSlots) {
+const needMsgs = TARGET_MESSAGES - messages.length;
+const mailDates = open.slice(0, needMail).sort();
+const chatDates = open.slice(needMail);
+const exUnits = shuffle(Object.entries(exchanges).flatMap(([conv, list]) => list.map((lines) => [conv, lines])));
+const oneUnits = shuffle(Object.entries(oneLiners).flatMap(([conv, list]) => list.map((line) => [conv, [line]])));
+const units = [];
+let total = 0;
+for (const u of exUnits) if (units.length < chatDates.length && total + u[1].length + (chatDates.length - units.length - 1) <= needMsgs) { units.push(u); total += u[1].length; }
+while (units.length < chatDates.length) { if (!oneUnits.length) throw new Error('one-liners exhausted'); units.push(oneUnits.shift()); total += 1; }
+const extra = [];
+while (total < needMsgs) { if (!oneUnits.length) throw new Error('one-liners exhausted'); extra.push(oneUnits.shift()); total += 1; }
+if (total !== needMsgs) throw new Error(`chat units give ${total} messages, need ${needMsgs}`);
+const recentPool = pool.filter((d) => d >= '2027-01-25');
+const placed = shuffle(units).map((u, i) => [chatDates[i], u]).concat(extra.map((u) => [rand() < 0.5 ? pick(recentPool) : pick(pool), u]));
+for (const d of mailDates) {
   let entry; let subject;
   for (let i = 0; i < 50 && !subject; i += 1) { entry = pick(routineMail); try { subject = unique([entry[1]]); } catch { subject = null; } }
   if (!subject) throw new Error('mail subjects exhausted');
   mail(entry[0], ts(d, hm(7, 21)), subject, entry[2]());
 }
-for (const d of msgSlots) {
-  let plan; let text;
-  for (let i = 0; i < 50 && !text; i += 1) { plan = pick(chatPlan); try { text = unique(bank[plan[1]]); } catch { text = null; } }
-  if (!text) throw new Error('chat lines exhausted');
-  msg(plan[0], pick(plan[2]), ts(d, hm(8, 22)), text);
-}
+for (const [d, [conv, lines]] of placed) exchange(conv, d, hm(8, 21), lines);
 messages.sort((a, b) => Date.parse(a.sent_at) - Date.parse(b.sent_at));
 mailMessages.sort((a, b) => Date.parse(a.received_at) - Date.parse(b.received_at));
+// Like a phone, the conversation list is ordered by latest activity.
+const lastAt = (id) => Math.max(...messages.filter((m) => m.conversation_id === id).map((m) => Date.parse(m.sent_at)));
+conversations.sort((a, b) => lastAt(b.id) - lastAt(a.id));
 // The routine Monday mail must not be unread except Ruiz Dental and very recent mail.
 for (const m of mailMessages) if (m.received_at.slice(0, 10) >= '2027-03-06' && m.from !== ME) m.read = m.id === KEY.dentist ? false : m.read && m.received_at.slice(0, 10) < '2027-03-07';
 

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-042",
+  "at": "2027-04-17T12:08:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-042",
+    "thread_id": "thr-mail-evt-042",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "sushi night deals: free delivery",
+    "body": "Craving sushi? Get free delivery from 8 places near you this Monday, orders over $20. Use code HUNGRY12 at checkout.\n\nQuickBite",
+    "received_at": "2027-04-17T12:08:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

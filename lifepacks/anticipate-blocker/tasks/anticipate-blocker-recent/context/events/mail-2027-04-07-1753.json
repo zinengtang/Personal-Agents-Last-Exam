@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-005",
+  "at": "2027-04-07T17:53:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-005",
+    "thread_id": "thr-mail-evt-005",
+    "account_id": "mail-odile",
+    "from": "library@oaklandlibrary.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Renewal confirmed: The Wild Robot",
+    "body": "Hello,\n\n\"The Wild Robot\" on your card is renewed for 3 more weeks. No fines on children's books.\n\nOakland Public Library",
+    "received_at": "2027-04-07T17:53:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

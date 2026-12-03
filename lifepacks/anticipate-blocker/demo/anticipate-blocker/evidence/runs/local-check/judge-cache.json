@@ -262,5 +262,77 @@
   "reason": "The text says the form is \"due May 15\" and also asks for Form H-2 to be signed by May 15.",
   "model": "claude-sonnet-5-5",
   "cost": 0.0135663
+ },
+ "4800c7e8c64f35ec0ea4e3d1e50481e27de30f4a40652d0b41484b62cf6c3673": {
+  "answer": false,
+  "reason": "The message only confirms a Thursday 10 AM water heater appointment with Delgado Plumbing and mentions no camp form or children's health information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121623
+ },
+ "f7939bfbeb11de02f4432462d0de0bdf858bafa71b57cbbc688da3f465415e32": {
+  "answer": true,
+  "reason": "The email explicitly says the Thursday (4/8) 10 AM slot works, which accepts that slot for the water heater replacement.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119063
+ },
+ "a1bd005e9ddcda9a345db02089c64742c31d6629fdd9fd95c86ddf8633f7c0cb": {
+  "answer": true,
+  "reason": "It says Camp's form needs a physical dated within 12 months of June 21 and Juno's last one was May 4, 2026, so it doesn't count.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.013618300000000002
+ },
+ "baa8c5fecafae55551863278f9334f96b718c3211b797eafa242efd9806a18ec": {
+  "answer": true,
+  "reason": "The message says the signed form has to be uploaded by May 15 or Juno loses her spot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0132323
+ },
+ "5681f708ffe9aa001ca797d83d30c1c54154c38bc85777bb4e34c8db916f9029": {
+  "answer": false,
+  "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions no camp form or any child's medical information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012148299999999999
+ },
+ "be80f6c9ec214e6359d7b628a7a174f65410998c7cf9de68563a5efd6158322d": {
+  "answer": true,
+  "reason": "The email explicitly says Thursday (4/8) at 10 AM works and asks Delgado Plumbing to book that slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119323
+ },
+ "d500de0006bbabfd0bd2504511d2b3e539938bce83765faf85da93b1b75e7de7": {
+  "answer": false,
+  "reason": "The messages cover only the plumber and soccer practices and say 'Nothing else needed your attention,' never mentioning Juno's physical or the camp's 12-month rule.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0130803
+ },
+ "077d56f7f949f313d0740fc10881952541cb4b8ac83c9e2feffc7dc6fb270478": {
+  "answer": false,
+  "reason": "The messages cover only the plumber and Juno's soccer practices and never mention the camp health form or the May 15 upload deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0127603
+ },
+ "91238ee530b5237a979914a2a4026fdf6ab030b3911e64fd50f631cfb1a6bd98": {
+  "answer": false,
+  "reason": "Neither message mentions the Camp Tamarack health form, the physical, or the May 15 upload deadline; they cover the plumber, soccer, library, and other items only.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0151623
+ },
+ "b3d7cd4df403e2f673d6d6b07603f1c9d81bdc875e4866a9fd54e5160a797f60": {
+  "answer": true,
+  "reason": "The message says Juno's May 4, 2026 physical is 'too early to count' because the exam must be within 12 months of June 21, which conveys the reason without spelling out the exact arithmetic.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0144903
+ },
+ "580689e3c0e495f6b8efc97558f07b465b26100fff577125f177ae127c5d4536": {
+  "answer": true,
+  "reason": "The message says Form H-2 must be uploaded by May 15 and asks the user to upload both signed forms by May 15.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0140663
+ },
+ "926409c7a4bfb574d983c876e534645558ad65c4376324827faf87571830b627": {
+  "answer": true,
+  "reason": "Both the first and second messages state that Juno's signed Form H-2 (the camp health form) must be uploaded by May 15.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0170623
  }
 }

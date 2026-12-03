@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-050",
+  "at": "2027-04-18T15:22:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-050",
+    "thread_id": "thr-mail-evt-050",
+    "account_id": "mail-odile",
+    "from": "hello@runclub.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Tuesday group run at the farmers market",
+    "body": "Hi runners,\n\nTuesday we meet at the farmers market at 7 AM for a 5-mile loop. All paces welcome; nobody gets left behind. Coffee after at Highwire.\n\nRun Club",
+    "received_at": "2027-04-18T15:22:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

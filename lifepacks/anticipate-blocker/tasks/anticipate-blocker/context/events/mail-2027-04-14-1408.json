@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-029",
+  "at": "2027-04-14T14:08:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-029",
+    "thread_id": "thr-mail-evt-029",
+    "account_id": "mail-odile",
+    "from": "hello@climbworks.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Climbworks: new routes on Friday",
+    "body": "Hi climbers,\n\nNew routes on Friday! Bring a friend for free after 6 PM. The gym closes at 8 PM on Sunday for cleaning.\n\nSee you on the wall,\nClimbworks",
+    "received_at": "2027-04-14T14:08:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}
