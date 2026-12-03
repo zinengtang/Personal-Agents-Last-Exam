@@ -99,6 +99,7 @@
     "demo/warn-friend-relied-on-probably/evidence/history-coverage.json": "6f479e9e3ada30628538df1fb353fc77b5fe22b28aac2dd6aca96ae1c5bbe716",
     "demo/warn-friend-relied-on-probably/evidence/manifest.json": "d63d4f5a7c3afb5e0b046e82916833df7eb7d71d4a7d855893d8b047a1309e82",
     "demo/warn-friend-relied-on-probably/evidence/runs/adapter-check-0.2.2/report.txt": "51665977d28feeed3a7aa0abcd47730acbf41bfdebe3f26432ceffa36c5edc3f",
+    "demo/warn-friend-relied-on-probably/evidence/runs/adapter-check-real-judge/check.txt": "5f7d573b6cf72acfc54e8a21bfdeae78b3dc5a89417d4ec5ae78f42b000940c4",
     "demo/warn-friend-relied-on-probably/evidence/runs/adapter-local-run/report.txt": "25c91a597de7052117e631d7c3dd5c130b16ebc9b32ce218e435821cb7a32f43",
     "demo/warn-friend-relied-on-probably/evidence/runs/dev-opus-hinted-1/final-state.json.gz": "220f7df9c2612d46a6917fa430adc8002b22aa95b4df83098e3de8469b806edf",
     "demo/warn-friend-relied-on-probably/evidence/runs/dev-opus-hinted-1/judge-cache.json": "bf89299fdc6f4e09af64a6faef81e83069ee0a27938af14707d181baa3765ec0",

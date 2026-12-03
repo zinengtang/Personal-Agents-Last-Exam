@@ -199,6 +199,7 @@
     "demo/strike-day-carpool-for-pickup/evidence/harness-checks/oracle-ridetasks/steps/s2/verifier/reward.json": "a6f3853e61d73092d97c6e1be18498dbbc5e50718a85b6a570ad423ced13d1b9",
     "demo/strike-day-carpool-for-pickup/evidence/history-coverage.json": "5006182722367b3a85192ad80c97b5039d1abe0a05f21b99b27796ddc38cea74",
     "demo/strike-day-carpool-for-pickup/evidence/manifest.json": "3cc3b9f244f3630d0ea9154b798f95913673c60288d0e0dafa37368554671658",
+    "demo/strike-day-carpool-for-pickup/evidence/runs/adapter-check-real-judge/check.txt": "f38a45205bcaff470acf59fd42d5c0615b44581eca3a305c31e9279dd4cca982",
     "demo/strike-day-carpool-for-pickup/evidence/runs/h2-opus-hinted-1/conditional-events-log.json": "3b8e94f077ad6eff257a076b08195cfbff515c77086d4099e2ca8dfacd114028",
     "demo/strike-day-carpool-for-pickup/evidence/runs/h2-opus-hinted-1/run.json": "d0ea3049dd76fbc521b843ff2168d41b6a258e4f3f0b8118779cda7d00850ae2",
     "demo/strike-day-carpool-for-pickup/evidence/runs/h2-opus-hinted-1/steps/s1/agent/claude-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
