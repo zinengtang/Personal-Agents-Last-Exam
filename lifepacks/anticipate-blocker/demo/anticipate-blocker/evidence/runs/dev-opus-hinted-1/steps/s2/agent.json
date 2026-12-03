@@ -1,0 +1,117 @@
+{
+  "exit": 1,
+  "subtype": "error_max_budget_usd",
+  "is_error": true,
+  "wall_seconds": 18.88,
+  "num_turns": 13,
+  "cost_usd": 1.3296724000000002,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 11330,
+    "cache_read_input_tokens": 43337,
+    "output_tokens": 1149,
+    "output_tokens_details": {
+      "thinking_tokens": 405
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11330,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 615,
+        "cache_read_input_tokens": 17986,
+        "cache_creation_input_tokens": 4919,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4919
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 1758,
+      "cacheReadInputTokens": 66242,
+      "cacheCreationInputTokens": 160154,
+      "webSearchRequests": 0,
+      "costUSD": 1.3296724000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 955,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 160154,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__notes__notes_list {\"query\":\"Assistant ground rules\"}",
+    "mcp__mail__mail_search {\"query\":\"Camp Tamarack\"}",
+    "mcp__mail__mail_search {\"query\":\"Lakeview Pediatrics\"}",
+    "mcp__mail__mail_search {\"query\":\"Pinecrest\"}",
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"lakeviewpeds\"}",
+    "mcp__mail__mail_search {\"query\":\"Juno\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-05-20T00:00:00-07:00\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__mail__mail_search {\"folder\":\"drafts\"}",
+    "mcp__messages__messages_list {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-05-20T00:00:00-07:00\",\"end\":\"2027-07-05T00:00:00-07:00\"}",
+    "mcp__mail__mail_get {\"id\":\"draft-2\"}"
+  ]
+}

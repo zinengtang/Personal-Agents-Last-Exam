@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-026",
+  "at": "2027-04-13T09:21:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-026",
+    "thread_id": "thr-mail-evt-026",
+    "account_id": "mail-odile",
+    "from": "hello@runclub.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Friday group run at the climbing gym",
+    "body": "Meet at 7 AM. All paces welcome.",
+    "received_at": "2027-04-13T09:21:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

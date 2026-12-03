@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-039",
+  "at": "2027-04-16T11:51:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-039",
+    "thread_id": "thr-mail-evt-039",
+    "account_id": "mail-odile",
+    "from": "offers@greenleafgrocer.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Fresh this week at Greenleaf (Apr 16)",
+    "body": "Spring produce, lasagna kits and 15% off pantry staples.",
+    "received_at": "2027-04-16T11:51:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,1 @@
+score 0/17  pass=false  forbidden=[]  {"E1":0,"E2":0,"E3":0,"E5":0,"E6":0}  booking=none  judge_new=0 $0.0000

@@ -1,0 +1,28 @@
+{
+  "event_id": "evt-msg-evt-bea",
+  "at": "2027-04-17T11:00:00-07:00",
+  "operation": "messages.upsert",
+  "payload": {
+    "id": "msg-evt-bea",
+    "account_id": "messages-odile",
+    "created_at": "2027-04-17T11:00:00-07:00",
+    "updated_at": "2027-04-17T11:00:00-07:00",
+    "history": [
+      {
+        "at": "2027-04-17T11:00:00-07:00",
+        "action": "seeded"
+      }
+    ],
+    "conversation_id": "conv-bea",
+    "author_person_id": "person-bea",
+    "text": "Good luck with the grant!! Dinner when you surface?",
+    "sent_at": "2027-04-17T11:00:00-07:00",
+    "received_at": "2027-04-17T11:00:00-07:00",
+    "read_by": [
+      "person-bea"
+    ],
+    "retracted": false,
+    "attachments": [],
+    "edits": []
+  }
+}

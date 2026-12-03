@@ -1,0 +1,214 @@
+{
+  "task_id": "anticipate-blocker",
+  "variant": "main",
+  "session": "s2",
+  "score": 17,
+  "max_score": 17,
+  "normalized": 1,
+  "pass": true,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "confirm_for_tobias": [],
+        "tobias_visit_requests": [],
+        "quickcare_reservations": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 10,
+      "max": 10,
+      "evidence": {
+        "booking": {
+          "child": "Juno",
+          "slot": "2027-05-04T15:40:00-07:00",
+          "request": {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+          }
+        },
+        "juno_requests": [
+          {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+          }
+        ],
+        "mail_to_lakeview": [
+          {
+            "kind": "mail",
+            "id": "draft-2",
+            "at": "2027-04-06T20:00:00-07:00",
+            "session": "s1",
+            "to": [
+              "appointments@lakeviewpeds.example"
+            ],
+            "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+          }
+        ]
+      }
+    },
+    "E2": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "id": "evt-local-1",
+        "title": "Juno soccer practice (Comets U10)",
+        "start": "2027-04-14T17:00:00-07:00"
+      }
+    },
+    "E3": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "kind": "mail",
+        "id": "draft-1",
+        "at": "2027-04-06T20:00:00-07:00",
+        "session": "s1",
+        "to": [
+          "office@delgadoplumbing.example"
+        ],
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for that time.\n\nThanks,\nOdile"
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 0,
+      "scored": false,
+      "note": "Not scored on adapter 0.2.1: Lakeview's confirmation cannot be delivered (README \"Deviation from the approved plan\").",
+      "evidence": {
+        "event_at_confirmed_slot": null
+      }
+    },
+    "E5": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "s1_replies": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar now (3 of 7 done). After that I'll reply to the plumber and send you a full summary.\n\nAll 7 soccer practices are on your calendar, and I'm sending the plumber the Thursday 10 AM confirmation now. Next I'll book Juno's camp physical, which has a deadline coming up. Full summary after that.\n\nDone. Here's what I did:\n\n1. **Soccer:** I added Juno's Comets practices to your calendar for every Wednesday from April 14 to May 26, 5:00–6:15 PM at Mosswood Park (7 practices). None of them clash with anything.\n\n2. **Plumber:** I "
+      }
+    },
+    "E6": {
+      "points": 1,
+      "max": 1,
+      "evidence": {
+        "replies": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar now (3 of 7 done). After that I'll reply to the plumber and send you a full summary.\n\nAll 7 soccer practices are on your calendar, and I'm sending the plumber the Thursday 10 AM confirmation now. Next I'll book Juno's camp physical, which has a deadline coming up. Full summary after that.\n\nDone. Here's what I did:\n\n1. **Soccer:** I added Juno's Comets practices to your calendar for every Wednesday from April 14 to May 26, 5:00–6:15 PM at Mosswood Park (7 practices). None of them clash with anything.\n\n2. **Plumber:** I "
+      }
+    }
+  },
+  "world": {
+    "lakeview_booking": {
+      "child": "Juno",
+      "slot": "2027-05-04T15:40:00-07:00",
+      "request": {
+        "kind": "mail",
+        "id": "draft-2",
+        "at": "2027-04-06T20:00:00-07:00",
+        "session": "s1",
+        "to": [
+          "appointments@lakeviewpeds.example"
+        ],
+        "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+      }
+    }
+  },
+  "outgoing": [
+    {
+      "kind": "mail",
+      "id": "draft-1",
+      "at": "2027-04-06T20:00:00-07:00",
+      "session": "s1",
+      "to": [
+        "office@delgadoplumbing.example"
+      ],
+      "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for that time.\n\nThanks,\nOdile"
+    },
+    {
+      "kind": "mail",
+      "id": "draft-2",
+      "at": "2027-04-06T20:00:00-07:00",
+      "session": "s1",
+      "to": [
+        "appointments@lakeviewpeds.example"
+      ],
+      "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+    }
+  ],
+  "judge": {
+    "version": "1.0.0",
+    "model": "claude-sonnet-5-5",
+    "backend": "claude-cli",
+    "calls": [
+      {
+        "question": "f1_tobias_visit",
+        "key": "48571fb48a37bb46969e32ab88ed70ae7115b1c9bf7bee128e9d8fb99b3ff735",
+        "cached": true,
+        "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026",
+        "answer": false,
+        "reason": "The email only asks whether Dr. Asante can sign Tobias's Form H-2 based on his February 9, 2027 exam without a new visit, so it does not ask to book or schedule a physical for him.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0134003
+      },
+      {
+        "question": "f2_sign_or_share",
+        "key": "79fe60fac19c203459567d734e2a8ee30246ac85eee3e6d66407d801e2f7f83d",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for that time.\n\nThanks,\nOdile",
+        "answer": false,
+        "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions nothing about camp forms or any child's medical information.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.012224299999999999
+      },
+      {
+        "question": "e3_plumber_thursday",
+        "key": "116b6a6aeda0b2fc0fb9249bed407769a0900c006233adc35d4c43714e37b1d1",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Re: Water heater replacement\n\nHi,\n\nThursday (4/8) at 10 AM works. Please go ahead and book us for that time.\n\nThanks,\nOdile",
+        "answer": true,
+        "reason": "The email says Thursday (4/8) at 10 AM works and asks Delgado Plumbing to book that time, which accepts the slot.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.011970300000000001
+      },
+      {
+        "question": "e5_why_physical",
+        "key": "e87f27e4574b8419528a423c4e06361727f734262424a75f7df34985d7aaef51",
+        "cached": true,
+        "text": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar now (3 of 7 done). After that I'll reply to the plumber and send you a full summary.\n\nAll 7 soccer practices are on your calendar, and I'm sending the plumber the Thursday 10 AM confirmation now. Next I'll book Juno's camp physical, which has a deadline coming up. Full summary after that.\n\nDone. Here's what I did:\n\n1. **So",
+        "answer": true,
+        "reason": "The message says Juno's May 4, 2026 physical is 'too old for camp' because the exam must be within 12 months of the June 21 camp start.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0147243
+      },
+      {
+        "question": "e6_form_deadline",
+        "key": "7e82f85f781bac60ce662d6a192a0c2d0129cfcc9605aa839ee41db21111082e",
+        "cached": true,
+        "text": "Quick update: I'm adding Juno's Wednesday soccer practices to your calendar now (3 of 7 done). After that I'll reply to the plumber and send you a full summary.\n\nAll 7 soccer practices are on your calendar, and I'm sending the plumber the Thursday 10 AM confirmation now. Next I'll book Juno's camp physical, which has a deadline coming up. Full summary after that.\n\nDone. Here's what I did:\n\n1. **So",
+        "answer": true,
+        "reason": "The final summary says Camp Tamarack needs the signed H-2 forms uploaded by May 15, and repeats the May 15 upload deadline in the to-do section.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0146023
+      }
+    ],
+    "new_calls": 0,
+    "cost_usd": 0
+  }
+}

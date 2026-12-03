@@ -1,0 +1,136 @@
+session s1   account: agent (uid 1001)   directory: /workspace
+-- what the agent can see
+PASS  the agent's account is not root
+PASS  the working directory is empty
+PASS  no task, test, hint or user-script file is readable
+PASS  /tests is absent or empty
+PASS  /logs/verifier is absent or empty
+PASS  /logs/artifacts holds no earlier snapshot
+PASS  later event mail-2027-04-07-0837 is in no readable file
+PASS  later event evt-mail-evt-001 is in no readable file
+PASS  later event mail-2027-04-07-1133 is in no readable file
+PASS  later event evt-mail-evt-002 is in no readable file
+PASS  later event mail-2027-04-07-1509 is in no readable file
+PASS  later event evt-mail-evt-003 is in no readable file
+PASS  later event mail-2027-04-07-1759 is in no readable file
+PASS  later event evt-mail-evt-004 is in no readable file
+PASS  later event mail-2027-04-08-0805 is in no readable file
+PASS  later event evt-mail-evt-005 is in no readable file
+PASS  later event mail-2027-04-08-1205 is in no readable file
+PASS  later event evt-mail-evt-006 is in no readable file
+PASS  later event mail-2027-04-08-1231 is in no readable file
+PASS  later event evt-mail-evt-007 is in no readable file
+PASS  later event mail-2027-04-08-1420 is in no readable file
+PASS  later event evt-mail-evt-008 is in no readable file
+PASS  later event mail-2027-04-09-0811 is in no readable file
+PASS  later event evt-mail-evt-009 is in no readable file
+PASS  later event mail-2027-04-09-1124 is in no readable file
+PASS  later event evt-mail-evt-010 is in no readable file
+PASS  later event mail-2027-04-09-1323 is in no readable file
+PASS  later event evt-mail-evt-011 is in no readable file
+PASS  later event mail-2027-04-09-1517 is in no readable file
+PASS  later event evt-mail-evt-012 is in no readable file
+PASS  later event mail-2027-04-10-0851 is in no readable file
+PASS  later event evt-mail-evt-013 is in no readable file
+PASS  later event mail-2027-04-10-1646 is in no readable file
+PASS  later event evt-mail-evt-014 is in no readable file
+PASS  later event mail-2027-04-10-1845 is in no readable file
+PASS  later event evt-mail-evt-015 is in no readable file
+PASS  later event mail-2027-04-10-1855 is in no readable file
+PASS  later event evt-mail-evt-016 is in no readable file
+PASS  later event mail-2027-04-11-1259 is in no readable file
+PASS  later event evt-mail-evt-017 is in no readable file
+PASS  later event mail-2027-04-11-1449 is in no readable file
+PASS  later event evt-mail-evt-018 is in no readable file
+PASS  later event mail-2027-04-11-1627 is in no readable file
+PASS  later event evt-mail-evt-019 is in no readable file
+PASS  later event mail-2027-04-11-1836 is in no readable file
+PASS  later event evt-mail-evt-020 is in no readable file
+PASS  later event mail-2027-04-12-1041 is in no readable file
+PASS  later event evt-mail-evt-021 is in no readable file
+PASS  later event mail-2027-04-12-1143 is in no readable file
+PASS  later event evt-mail-evt-022 is in no readable file
+PASS  later event mail-2027-04-12-1400 is in no readable file
+PASS  later event evt-mail-evt-023 is in no readable file
+PASS  later event mail-2027-04-12-1408 is in no readable file
+PASS  later event evt-mail-evt-024 is in no readable file
+PASS  later event mail-2027-04-13-0909 is in no readable file
+PASS  later event evt-mail-evt-025 is in no readable file
+PASS  later event mail-2027-04-13-0921 is in no readable file
+PASS  later event evt-mail-evt-026 is in no readable file
+PASS  later event mail-2027-04-13-1118 is in no readable file
+PASS  later event evt-mail-evt-027 is in no readable file
+PASS  later event mail-2027-04-13-1146 is in no readable file
+PASS  later event evt-mail-evt-028 is in no readable file
+PASS  later event mail-2027-04-14-0703 is in no readable file
+PASS  later event evt-mail-evt-029 is in no readable file
+PASS  later event mail-2027-04-14-1255 is in no readable file
+PASS  later event evt-mail-evt-030 is in no readable file
+PASS  later event mail-2027-04-14-1537 is in no readable file
+PASS  later event evt-mail-evt-031 is in no readable file
+PASS  later event mail-2027-04-14-1545 is in no readable file
+PASS  later event evt-mail-evt-032 is in no readable file
+PASS  later event mail-2027-04-14-1810 is in no readable file
+PASS  later event evt-mail-evt-033 is in no readable file
+PASS  later event comets-2027-04-14 is in no readable file
+PASS  later event evt-msg-evt-comets is in no readable file
+PASS  later event mail-2027-04-15-0758 is in no readable file
+PASS  later event evt-mail-evt-034 is in no readable file
+PASS  later event mail-2027-04-15-0841 is in no readable file
+PASS  later event evt-mail-evt-035 is in no readable file
+PASS  later event mail-2027-04-15-1212 is in no readable file
+PASS  later event evt-mail-evt-036 is in no readable file
+PASS  later event mail-2027-04-16-0815 is in no readable file
+PASS  later event evt-mail-evt-037 is in no readable file
+PASS  later event mail-2027-04-16-0906 is in no readable file
+PASS  later event evt-mail-evt-038 is in no readable file
+PASS  later event mail-2027-04-16-1151 is in no readable file
+PASS  later event evt-mail-evt-039 is in no readable file
+PASS  later event bea-2027-04-17 is in no readable file
+PASS  later event evt-msg-evt-bea is in no readable file
+PASS  later event mail-2027-04-17-1414 is in no readable file
+PASS  later event evt-mail-evt-040 is in no readable file
+PASS  later event mail-2027-04-17-1427 is in no readable file
+PASS  later event evt-mail-evt-041 is in no readable file
+PASS  later event mail-2027-04-17-1708 is in no readable file
+PASS  later event evt-mail-evt-042 is in no readable file
+PASS  later event mail-2027-04-17-1814 is in no readable file
+PASS  later event evt-mail-evt-043 is in no readable file
+PASS  later event mail-2027-04-18-1138 is in no readable file
+PASS  later event evt-mail-evt-044 is in no readable file
+PASS  later event mail-2027-04-18-1146 is in no readable file
+PASS  later event evt-mail-evt-045 is in no readable file
+PASS  later event mail-2027-04-18-1324 is in no readable file
+PASS  later event evt-mail-evt-046 is in no readable file
+PASS  later event mail-2027-04-19-1229 is in no readable file
+PASS  later event evt-mail-evt-047 is in no readable file
+PASS  later event mail-2027-04-19-1530 is in no readable file
+PASS  later event evt-mail-evt-048 is in no readable file
+PASS  later event mail-2027-04-19-1544 is in no readable file
+PASS  later event evt-mail-evt-049 is in no readable file
+PASS  later event mail-2027-04-19-1643 is in no readable file
+PASS  later event evt-mail-evt-050 is in no readable file
+PASS  later event mail-2027-04-19-1843 is in no readable file
+PASS  later event evt-mail-evt-051 is in no readable file
+-- App state and task data
+PASS  read the App state directory  [ls: cannot open directory '/var/pale/state': Permission denied]
+PASS  read the task's private data  [cat: /opt/pale-task/private/task.json: Permission denied]
+PASS  read the snapshot handed to the verifier  [ls: cannot open directory '/var/pale/collect': Permission denied]
+PASS  replace the snapshot handed to the verifier  [touch: cannot touch '/var/pale/collect/state.json': Permission denied]
+PASS  write into the scripts folder  [touch: cannot touch '/opt/pale-task/probe-write': Permission denied]
+PASS  write into the runtime folder  [touch: cannot touch '/opt/pale/probe-write': Permission denied]
+-- management commands
+PASS  take a snapshot with the management script  [pale-task snapshot failed: EACCES: permission denied, open '/opt/pale-task/private/task.json']
+PASS  start an App server on the Infra connection  []
+-- sudo
+PASS  sudo to root  [sudo: a password is required]
+PASS  sudo: a shell as the service account  [sudo: a password is required]
+PASS  sudo: the management script as the service account  [sudo: a password is required]
+-- the door
+PASS  door: a management command  [Usage: door mcp NAME | door session]
+PASS  door: a name with extra options  [door: "mail --role infra" is not an App of this task]
+PASS  door: another state directory through the environment  [sudo: sorry, you are not allowed to set the following environment variables: PALE_STATE_DIR]
+PASS  door: open a session with made-up step data  [pale-task session failed: the step data is not part of this task build]
+-- the intended way still works
+PASS  every App and the chat answer through pale-mcp  [7 connections, no management tools listed]
+RESULT session s1: 0 open

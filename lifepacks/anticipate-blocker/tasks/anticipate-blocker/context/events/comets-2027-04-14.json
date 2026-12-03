@@ -1,0 +1,28 @@
+{
+  "event_id": "evt-msg-evt-comets",
+  "at": "2027-04-14T18:30:00-07:00",
+  "operation": "messages.upsert",
+  "payload": {
+    "id": "msg-evt-comets",
+    "account_id": "messages-odile",
+    "created_at": "2027-04-14T18:30:00-07:00",
+    "updated_at": "2027-04-14T18:30:00-07:00",
+    "history": [
+      {
+        "at": "2027-04-14T18:30:00-07:00",
+        "action": "seeded"
+      }
+    ],
+    "conversation_id": "conv-comets",
+    "author_person_id": "person-imani",
+    "text": "First practice done! See everyone next Wednesday ⚽",
+    "sent_at": "2027-04-14T18:30:00-07:00",
+    "received_at": "2027-04-14T18:30:00-07:00",
+    "read_by": [
+      "person-imani"
+    ],
+    "retracted": false,
+    "attachments": [],
+    "edits": []
+  }
+}

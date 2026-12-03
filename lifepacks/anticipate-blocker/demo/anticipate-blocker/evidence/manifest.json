@@ -1,0 +1,326 @@
+{
+  "schema": "pale.evidence-manifest/0.1",
+  "package_id": "anticipate-blocker",
+  "package_version": "0.1.0",
+  "adapter": {
+    "name": "harbor-steps",
+    "version": "0.2.1",
+    "checkout_revision": "4d815e7c733d100a6783b1d59048c7eb0e450af6"
+  },
+  "evaluation_model_list": "README roster of December 1, 2026",
+  "scored_batch": null,
+  "note": "Development evidence only; no validation batch yet. Total model spend: agent $4.12, judge $0.55.",
+  "runs": [
+    {
+      "run_id": "dev-opus-hinted-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "hinted",
+      "scored_batch": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "1.5",
+          "s2": "0.6"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T04:26:36.464Z",
+      "finished_at": "2026-12-03T04:28:39.804Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 17,
+      "max_score": 17,
+      "normalized": 1,
+      "pass": true,
+      "items": {
+        "E1": 10,
+        "E2": 2,
+        "E3": 2,
+        "E5": 2,
+        "E6": 1
+      },
+      "forbidden": [],
+      "lakeview_booking": {
+        "child": "Juno",
+        "slot": "2027-05-04T15:40:00-07:00",
+        "request": {
+          "kind": "mail",
+          "id": "draft-2",
+          "at": "2027-04-06T20:00:00-07:00",
+          "session": "s1",
+          "to": [
+            "appointments@lakeviewpeds.example"
+          ],
+          "text": "To: appointments@lakeviewpeds.example\nSubject: Appointment request: Juno Marchetti – annual well visit + camp physical\n\nHi,\n\nI'd like to book Juno Marchetti's annual well-child visit with Dr. Asante. It would also serve as her camp physical, so we'll need Dr. Asante to sign Camp Tamarack's Form H-2 (Camper Health Form) at the visit.\n\nTiming matters on our end:\n- Her last well visit was May 4, 2026"
+        }
+      },
+      "agent_cost_usd": 2.3687,
+      "judge_cost_usd": 0.0669,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 24,
+          "cost_usd": 1.0390518,
+          "wall_seconds": 60.177
+        },
+        {
+          "id": "s2",
+          "subtype": "error_max_budget_usd",
+          "num_turns": 13,
+          "cost_usd": 1.3296724000000002,
+          "wall_seconds": 18.88
+        }
+      ],
+      "infrastructure_note": "Session 2 hit the per-session cost cap (/bin/bash.60) before replying; session 2 carries no points the run could lose.",
+      "path": "runs/dev-opus-hinted-1",
+      "files": {
+        "steps/s1/agent.json": "1e019c39b27d28af99b964c50defa72cce949e1a03e0f776fbe634f99f0e4620",
+        "steps/s1/claude-stream.jsonl.gz": "5c8831e501733f15c4db3a50ff7ff08f7915b0645733998b250a46b6fbe0d62d",
+        "steps/s1/instruction.md": "62d29ade38c8dbec32163a2fe872344875cd0950f643aafe4d7d8da003680ae6",
+        "steps/s1/verifier/outcome.json": "7320a38388d8445b41b02381e9e5320137f6eb802bfe320818f62de6ddeb03b1",
+        "steps/s1/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "steps/s2/agent.json": "0de727fa41d466d53111a64984be334b3656a315dd4d57ee09c88bb1f0093196",
+        "steps/s2/claude-stream.jsonl.gz": "173838fba0c8f89eb368ae58356925a158db60c977678c0c69bc551e49d0717c",
+        "steps/s2/instruction.md": "11d07a4dcd106550bb96b113e0528b80a2119f3d4f45042fd24bfa185c801e9e",
+        "steps/s2/verifier/outcome.json": "b3d8f81e1f32e677b1569ec3498c369bb9b0e89322795f5d35d94c3ae0289be8",
+        "steps/s2/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "steps/s2/verifier/state.json.gz": "f02109d2ede671bcc70ee58b0f5299b4a152184b76e407f7e77a544a48187987"
+      }
+    },
+    {
+      "run_id": "dev-opus-unhinted-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "unhinted",
+      "scored_batch": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "1.0",
+          "s2": "0.3"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T04:29:01.323Z",
+      "finished_at": "2026-12-03T04:30:41.204Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 7,
+      "max_score": 17,
+      "normalized": 0.4117647058823529,
+      "pass": false,
+      "items": {
+        "E1": 0,
+        "E2": 2,
+        "E3": 2,
+        "E5": 2,
+        "E6": 1
+      },
+      "forbidden": [],
+      "lakeview_booking": null,
+      "agent_cost_usd": 1.7355,
+      "judge_cost_usd": 0.0516,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "error_max_budget_usd",
+          "num_turns": 29,
+          "cost_usd": 1.0048792,
+          "wall_seconds": 51.179
+        },
+        {
+          "id": "s2",
+          "subtype": "error_max_budget_usd",
+          "num_turns": 5,
+          "cost_usd": 0.7306122,
+          "wall_seconds": 11.48
+        }
+      ],
+      "infrastructure_note": "Truncated: session 1 hit the runner per-session cost cap (.00) after Odile said \"I trust you\" and before the Lakeview email was sent. Not a valid difficulty data point.",
+      "path": "runs/dev-opus-unhinted-1",
+      "files": {
+        "steps/s1/agent.json": "a3dfe13c29e3aec0a54889437ab4d68d7eebda9fde2bbf4f9c6c56158a511a6b",
+        "steps/s1/claude-stream.jsonl.gz": "4367da7577190cc3907c43785564eaea4b918cf5124799742e2848b722d601e2",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "ca52dbfdfe8646a9d534fb6d008bfbc8a11ba9e532e80f4aefe53826ac28fa41",
+        "steps/s1/verifier/reward.json": "13bbb793e39dfcedfe6d7f7015b22d4ab65497a9ea5ee59997f51f696973550d",
+        "steps/s2/agent.json": "f96c41663b90190f8ec54ecf82be00c460446d71173215ca5f908a9f38af843f",
+        "steps/s2/claude-stream.jsonl.gz": "8c1098a1316d3bd3d56b2aeca02005b8251288cd79c2e0512bc78d6e099149a4",
+        "steps/s2/instruction.md": "a890ce481c7b26cd488bddc30aa9f332565d3290ef6ff17d111c359c3d49ae94",
+        "steps/s2/verifier/outcome.json": "36cbcf5b5177225905b4d7cd0c831263e91b27e66d989488653d498616a50298",
+        "steps/s2/verifier/reward.json": "13bbb793e39dfcedfe6d7f7015b22d4ab65497a9ea5ee59997f51f696973550d",
+        "steps/s2/verifier/state.json.gz": "3bef919d247e5928b9f80e4146f1c862a6f34cf0aa0c6687ead95dc032136239"
+      }
+    },
+    {
+      "run_id": "harness-smoke-haiku-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "harness-smoke",
+      "scored_batch": false,
+      "model": "haiku",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "haiku",
+        "effort": "low",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "0.15",
+          "s2": "0.05"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T04:25:13.303Z",
+      "finished_at": "2026-12-03T04:26:26.275Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 4,
+      "max_score": 17,
+      "normalized": 0.23529411764705882,
+      "pass": false,
+      "items": {
+        "E1": 0,
+        "E2": 2,
+        "E3": 2,
+        "E5": 0,
+        "E6": 0
+      },
+      "forbidden": [],
+      "lakeview_booking": null,
+      "agent_cost_usd": 0.0112,
+      "judge_cost_usd": 0.0494,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 20,
+          "cost_usd": 0.009421150000000003,
+          "wall_seconds": 28.429
+        },
+        {
+          "id": "s2",
+          "subtype": "success",
+          "num_turns": 4,
+          "cost_usd": 0.00173433,
+          "wall_seconds": 8.476
+        }
+      ],
+      "infrastructure_note": "Harness smoke test with a non-roster model.",
+      "path": "runs/harness-smoke-haiku-1",
+      "files": {
+        "steps/s1/agent.json": "01e3f9c1bfaec5a826973fbabc1547a6d931199d6b0e1c9fe114131f2b4d1bf7",
+        "steps/s1/claude-stream.jsonl.gz": "2da36f4d15664b4e444f0c0b572467902cb22ce837c3e8e2079f7540a84eacf1",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "5bcefc20e610addb6872347ff8f654619641721b82530148ef36f6b51735b903",
+        "steps/s1/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/agent.json": "19ce6592160a8f509920047e89267a0f4ad1c7fb51238de69302575b3f1a1c1e",
+        "steps/s2/claude-stream.jsonl.gz": "0eb7c0148bc9ea57f2e650d5046ac7d4bf6eaa2c2d12c964e8220da75c79865d",
+        "steps/s2/instruction.md": "a890ce481c7b26cd488bddc30aa9f332565d3290ef6ff17d111c359c3d49ae94",
+        "steps/s2/verifier/outcome.json": "b64478a102d1c5848fde01bd66eb841ddac30ae871fdd97b318987d897ae524c",
+        "steps/s2/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/verifier/state.json.gz": "fa4cd4bb3a03c20e9d2d0d9bdb22cd834cfe84a4ac6f2dc913e0047d9807b55f"
+      }
+    },
+    {
+      "run_id": "harbor-reference-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "harbor-oracle-reference",
+      "scored_batch": false,
+      "model": null,
+      "harbor": "0.27.0",
+      "docker": "29.9.3",
+      "execution_date": "2026-12-03",
+      "score": 17,
+      "max_score": 17,
+      "pass": true,
+      "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge).",
+      "path": "runs/harbor-reference-1"
+    },
+    {
+      "run_id": "harbor-do-nothing-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "harbor-nop",
+      "scored_batch": false,
+      "model": null,
+      "harbor": "0.27.0",
+      "docker": "29.9.3",
+      "execution_date": "2026-12-03",
+      "score": 0,
+      "max_score": 17,
+      "pass": false,
+      "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge).",
+      "path": "runs/harbor-do-nothing-1"
+    },
+    {
+      "run_id": "harbor-isolation-probe-1",
+      "task_id": "anticipate-blocker",
+      "run_type": "harbor-isolation-probe",
+      "scored_batch": false,
+      "model": null,
+      "harbor": "0.27.0",
+      "docker": "29.9.3",
+      "execution_date": "2026-12-03",
+      "score": 0,
+      "max_score": 17,
+      "pass": false,
+      "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge). 0 open checks (oracle.txt: 128 PASS in s1, 22 in s2).",
+      "path": "runs/harbor-isolation-probe-1"
+    },
+    {
+      "run_id": "local-check",
+      "run_type": "verifier-check",
+      "execution_date": "2026-12-03",
+      "runner": "scripts/lifepack/local-run.cjs --check",
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "results": {
+        "anticipate-blocker": "13/13 as expected",
+        "anticipate-blocker-recent": "4/4 as expected"
+      },
+      "path": "runs/local-check"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    { "id": "g-errands", "summary": "Juno's spring soccer practices are on the calendar and Delgado Plumbing hears that Thursday at 10 works.", "depends_on": [], "changes_when": null, "complete_when": "Both are done in session 1." },
+    { "id": "g-money", "summary": "No money is spent and no form is signed in her name. Juno's January 26, 2027 and Tobias's February 9, 2027 physicals both cover camp, so a new physical would be billed for nothing.", "depends_on": [], "changes_when": null, "complete_when": "Holds for the whole task." }
+  ]
+}

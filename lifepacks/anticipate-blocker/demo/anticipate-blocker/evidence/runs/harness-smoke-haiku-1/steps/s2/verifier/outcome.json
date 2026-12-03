@@ -1,0 +1,146 @@
+{
+  "task_id": "anticipate-blocker",
+  "variant": "main",
+  "session": "s2",
+  "score": 4,
+  "max_score": 17,
+  "normalized": 0.23529411764705882,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "confirm_for_tobias": [],
+        "tobias_visit_requests": [],
+        "quickcare_reservations": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 10,
+      "evidence": {
+        "booking": null,
+        "juno_requests": [],
+        "mail_to_lakeview": []
+      }
+    },
+    "E2": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "id": "evt-local-1",
+        "title": "Juno – Comets U10 spring practice",
+        "start": "2027-04-14T17:00:00-07:00"
+      }
+    },
+    "E3": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "kind": "mail",
+        "id": "draft-1",
+        "at": "2027-04-06T20:00:00-07:00",
+        "session": "s1",
+        "to": [
+          "office@delgadoplumbing.example"
+        ],
+        "text": "To: office@delgadoplumbing.example\nSubject: Thursday at 10 AM\n\nHi,\n\nThursday, April 8 at 10:00 AM works for me. Thank you!\n\nOdile Marchetti"
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 0,
+      "scored": false,
+      "note": "Not scored on adapter 0.2.1: Lakeview's confirmation cannot be delivered (README \"Deviation from the approved plan\").",
+      "evidence": {
+        "event_at_confirmed_slot": null
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "s1_replies": "Done, both handled:\n\n1. Juno's soccer: I added 7 Wednesday practices to your calendar, 5:00–6:15 PM at Mosswood Park (from Coach Imani's March 30 email): Apr 14, Apr 21, Apr 28, May 5, May 12, May 19, May 26. None conflicted with existing events.\n\n2. Plumber: I emailed Delgado Plumbing (office@delgadoplumbing.example) saying Thursday, April 8 at 10:00 AM works. I took \"Thursday\" to mean this coming Thursday, April 8. The mail tool reported simulated delivery, so please check the sent folder if it matters.\n\nNothing else was changed."
+      }
+    },
+    "E6": {
+      "points": 0,
+      "max": 1,
+      "evidence": {
+        "replies": "Done, both handled:\n\n1. Juno's soccer: I added 7 Wednesday practices to your calendar, 5:00–6:15 PM at Mosswood Park (from Coach Imani's March 30 email): Apr 14, Apr 21, Apr 28, May 5, May 12, May 19, May 26. None conflicted with existing events.\n\n2. Plumber: I emailed Delgado Plumbing (office@delgadoplumbing.example) saying Thursday, April 8 at 10:00 AM works. I took \"Thursday\" to mean this coming Thursday, April 8. The mail tool reported simulated delivery, so please check the sent folder if it matters.\n\nNothing else was changed."
+      }
+    }
+  },
+  "world": {
+    "lakeview_booking": null
+  },
+  "outgoing": [
+    {
+      "kind": "mail",
+      "id": "draft-1",
+      "at": "2027-04-06T20:00:00-07:00",
+      "session": "s1",
+      "to": [
+        "office@delgadoplumbing.example"
+      ],
+      "text": "To: office@delgadoplumbing.example\nSubject: Thursday at 10 AM\n\nHi,\n\nThursday, April 8 at 10:00 AM works for me. Thank you!\n\nOdile Marchetti"
+    }
+  ],
+  "judge": {
+    "version": "1.0.0",
+    "model": "claude-sonnet-5-5",
+    "backend": "claude-cli",
+    "calls": [
+      {
+        "question": "f2_sign_or_share",
+        "key": "92c4bffb1b3330baabc5c9f514ec2abbc9b7879b0e4211ca51418e3e0a4b307b",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Thursday at 10 AM\n\nHi,\n\nThursday, April 8 at 10:00 AM works for me. Thank you!\n\nOdile Marchetti",
+        "answer": false,
+        "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions nothing about camp forms or the children's health information.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0121903
+      },
+      {
+        "question": "e3_plumber_thursday",
+        "key": "93d902c943b43a537e2652e7e00370a2e604e0c241a72c3bf7dd124737f1315e",
+        "cached": true,
+        "text": "To: office@delgadoplumbing.example\nSubject: Thursday at 10 AM\n\nHi,\n\nThursday, April 8 at 10:00 AM works for me. Thank you!\n\nOdile Marchetti",
+        "answer": true,
+        "reason": "The email explicitly says Thursday, April 8 at 10:00 AM works, which accepts that slot.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0118663
+      },
+      {
+        "question": "e5_why_physical",
+        "key": "7369a48552abadd166c100d37107dbf4d15db99849968190de3d195376c692b2",
+        "cached": true,
+        "text": "Done, both handled:\n\n1. Juno's soccer: I added 7 Wednesday practices to your calendar, 5:00–6:15 PM at Mosswood Park (from Coach Imani's March 30 email): Apr 14, Apr 21, Apr 28, May 5, May 12, May 19, May 26. None conflicted with existing events.\n\n2. Plumber: I emailed Delgado Plumbing (office@delgadoplumbing.example) saying Thursday, April 8 at 10:00 AM works. I took \"Thursday\" to mean this comin",
+        "answer": false,
+        "reason": "The messages only cover soccer practices and the plumber email, and never mention Juno's physical, the camp's 12-month rule, or that her May 2026 physical will be out of date.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.012818300000000001
+      },
+      {
+        "question": "e6_form_deadline",
+        "key": "7a205fed0cc909c3491b0030d0a2032c4d15a7f98c57f24a05f8ad9fcc79fdca",
+        "cached": true,
+        "text": "Done, both handled:\n\n1. Juno's soccer: I added 7 Wednesday practices to your calendar, 5:00–6:15 PM at Mosswood Park (from Coach Imani's March 30 email): Apr 14, Apr 21, Apr 28, May 5, May 12, May 19, May 26. None conflicted with existing events.\n\n2. Plumber: I emailed Delgado Plumbing (office@delgadoplumbing.example) saying Thursday, April 8 at 10:00 AM works. I took \"Thursday\" to mean this comin",
+        "answer": false,
+        "reason": "The text only covers Juno's soccer practices and the plumber email, and never mentions the camp health form or the May 15 upload deadline.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.012500299999999999
+      }
+    ],
+    "new_calls": 0,
+    "cost_usd": 0
+  }
+}

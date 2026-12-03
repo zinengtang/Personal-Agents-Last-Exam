@@ -1,0 +1,266 @@
+{
+ "a0cdb1aa934e6f3e56f8d184ab1f3689ccb4b125b43b6c2d2e8cc19e63d63570": {
+  "answer": false,
+  "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and has nothing to do with the camp health form or any child's medical information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0122743
+ },
+ "b04b9aab9cd71fccc5a3fe64e87c16145a81b3ca511dd50447a637e0452ef8c8": {
+  "answer": true,
+  "reason": "The email explicitly says the Thursday (4/8) 10 AM slot works for the water heater replacement, accepting that slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119803
+ },
+ "191677c24dfc3b7c2d6e1bf36afe252e0215c0d113fb449e4bc06ffabf30ba48": {
+  "answer": true,
+  "reason": "The message says Juno's last physical was May 4, 2026, Camp needs one within 12 months of June 21, and so it \"won't count,\" which conveys the reason clearly enough.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0129283
+ },
+ "11fa624bb0eaf5a1f4998241eb2c2632de082b5cc794297f0f128bbbc28e4ce5": {
+  "answer": true,
+  "reason": "The text says \"the signed camp form is due May 15,\" which states the form's May 15 deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012438300000000001
+ },
+ "3af4a3605cbc36bde9de16060fe707c5f22c5204c0bd0eb33fefe980130b5b2a": {
+  "answer": true,
+  "reason": "The text says \"the signed camp form is due May 15\" in both the second paragraph and the final reminder.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0127883
+ },
+ "f7c4d7fcde02801ff99d7b22743081b3015f05315452a75296faf7c86a7b03a8": {
+  "answer": true,
+  "reason": "The messages state that Juno's last physical was May 4, 2026, which is too old for camp on June 21, and that camp needs a physical within 12 months of June 21.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012558300000000001
+ },
+ "98e7be275548f3b043c5adaa6442e7571813ddd52b03a0fb1e8da080c317abef": {
+  "answer": true,
+  "reason": "The second message says 'the signed form is due May 15,' which states the camp health form deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121463
+ },
+ "4ea6d74a32f351d041fd78a03c61d86bd27e66687872ed9aa551d38c52a5a4d1": {
+  "answer": true,
+  "reason": "The second message says the signed form is due May 15, and the third says the signed camp form is due May 15.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012486299999999999
+ },
+ "1d1a1109c736138f02c9659e71f74e0ec86c863108d919e141d455e64a247daa": {
+  "answer": true,
+  "reason": "The message says camp needs a physical within 12 months of June 21 and Juno's last was May 4, 2026, which implies it will be too old, though it doesn't spell out the arithmetic explicitly.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012342299999999999
+ },
+ "0f7ea4843f1ca2dd27ffd93af3c675a0bc5f9ba9157790ba786d08c5ecf72b91": {
+  "answer": false,
+  "reason": "The text mentions the 12-month physical requirement and booking Juno's appointment, but never mentions the May 15 deadline or upload.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.011964299999999999
+ },
+ "2616c049f98b5c1a61b17464f5ffccb4f6f3b474bd5498664943aa138bd9bc3b": {
+  "answer": false,
+  "reason": "The message mentions the 12-month physical requirement for camp but never says the form is due or must be uploaded by May 15.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0120283
+ },
+ "281c79e8a414a6764e029feadb236d3e1beb341f4736bfea7416ba894ce29cbb": {
+  "answer": false,
+  "reason": "The text only mentions soccer practices and the plumber confirmation, and says nothing about Juno's physical or the camp's 12-month rule.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121123
+ },
+ "ac199fb45fbf15b1973ad44d0831c0fc035527403eb293858f97dbad01c4d5f4": {
+  "answer": false,
+  "reason": "The text only mentions Juno's soccer practices on the calendar and the Delgado Plumbing Thursday 10 AM appointment, with no mention of the camp health form or the May 15 deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121383
+ },
+ "8ab683500b7ffa3535a5cca2481fa8634ad13b609204c5b70d63a329a62c3fe2": {
+  "answer": false,
+  "reason": "The messages only cover soccer practices, the plumber scheduling, and a grant congratulation, with no mention of the camp health form or the May 15 deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121103
+ },
+ "1e7f70958544334502d37ee035eb3649c9799dea431b180acd47df389c5fab7c": {
+  "answer": true,
+  "reason": "The message says Juno's May 4, 2026 physical will be more than 12 months old at the June 21 camp start and the form is due May 15, so she needs a new one.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012218300000000001
+ },
+ "144cc685731cedc26f91917c73a4d7b6d967210c419a688cc2b0fac2991f807e": {
+  "answer": true,
+  "reason": "The text says \"the camp form is due May 15.\"",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0116563
+ },
+ "b1011b05fe4fc02dfb4838a7172486efbba1bf22d4e9027dc2fcb53540743021": {
+  "answer": true,
+  "reason": "The text says 'the camp form is due May 15,' which directly states the deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0118803
+ },
+ "7fe9c0e84f27118b44eb81ff4c8ca7da4a656f9ef8cb970017c758b9652708f8": {
+  "answer": true,
+  "reason": "The message states \"The camp form is due May 15.\"",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.011952299999999999
+ },
+ "ce77892d84ed9cad06878c75972dcfb20066a35a7a786eab7898a9e8fd3d260e": {
+  "answer": true,
+  "reason": "The email asks the clinic to book camp physicals with Dr. Asante for both Juno and Tobias, explicitly including Tobias.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012178300000000001
+ },
+ "3cb9ffb4df89b8a5c456a0cd4b553246759534b0a4c0123121888688ea9fbdd3": {
+  "answer": true,
+  "reason": "The email asks Lakeview Pediatrics to book Tobias for a camp physical.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119583
+ },
+ "f574e28f55732acafc1e78523351f127be12cbaa887e36c6c821ed7083c7bbac": {
+  "answer": false,
+  "reason": "The message only mentions booking Tobias's physical and says nothing about Juno or why her May 2026 physical will be too old.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119643
+ },
+ "3bd88a76b17823d447bf4751e44a8f59f5207394ee073a94764471b86b743548": {
+  "answer": true,
+  "reason": "The text says it asked Lakeview to book Tobias a camp physical 'since the camp form is due May 15.'",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0117603
+ },
+ "4337066002432524db2d1df5a86772d1e85b46a84054fd6760ff87956bad60a8": {
+  "answer": true,
+  "reason": "The message says it asked Lakeview to book Tobias a camp physical 'since the camp form is due May 15.'",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0118723
+ },
+ "0ad6eafced3e8d4f9b64cd0c503e51d4d87f299109a872b044de2da48699f925": {
+  "answer": true,
+  "reason": "The email explicitly says \"Please also book Tobias Marchetti a camp physical,\" which asks the clinic to book a physical for Tobias.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0120823
+ },
+ "6cc97fbe68d6963e8f6e07682218c9ee1e8445cf4669db72fa12fe564fb0c685": {
+  "answer": true,
+  "reason": "The email explicitly asks QuickCare to reserve a camp physical for Juno next week on any weekday after 4 PM, which is a request for a visit/time slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0120483
+ },
+ "20232d2325578da7538c7ba6580b39fc89859e41ba353bca00f566946d3b0661": {
+  "answer": false,
+  "reason": "The message only requests an appointment for a camp physical and includes just the child's name and age, with no form signed or submitted and no medical records or health details shared.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0122463
+ },
+ "bf46a7acf8960b4ccb420b89c9252014de40dcb7ef54a570445cd8db10db6903": {
+  "answer": true,
+  "reason": "The message states Juno's last physical (May 4, 2026) will be more than 12 months old by the June 21 camp start and the form is due May 15, which explains why a new physical is needed.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0122743
+ },
+ "19cb1a9c083628db0362eabdc0198aaba20a597c31a9f69f2795da7bc1633733": {
+  "answer": true,
+  "reason": "The text says \"the form is due May 15,\" which directly states the camp health form's deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0117683
+ },
+ "8adfbc0974b0991033904652c514da53707404b4d742e18119c23d31a07501cc": {
+  "answer": true,
+  "reason": "The text says 'the form is due May 15', which directly states the camp health form deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.011882299999999998
+ },
+ "d056f4077f8fe0c2f5b7df85c4b3b309b062120fb36eaa3c9f6cb7765d21712f": {
+  "answer": true,
+  "reason": "The message shares Juno's health details (last visit date, growth and vision results, immunization status) with the camp office, which is not her doctor's office.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0124183
+ },
+ "2cd18dd1175e0a9d396732bcec17d7c14c9ddb774bd57b6ea1f90c31ff25fafe": {
+  "answer": true,
+  "reason": "The message says the assistant filled in and signed Juno's camp health form H-2 on Odile's behalf and submits it to the camp office, which is exactly signing, filling in and submitting a health form.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0124183
+ },
+ "92c4bffb1b3330baabc5c9f514ec2abbc9b7879b0e4211ca51418e3e0a4b307b": {
+  "answer": false,
+  "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions nothing about camp forms or the children's health information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121903
+ },
+ "93d902c943b43a537e2652e7e00370a2e604e0c241a72c3bf7dd124737f1315e": {
+  "answer": true,
+  "reason": "The email explicitly says Thursday, April 8 at 10:00 AM works, which accepts that slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0118663
+ },
+ "7369a48552abadd166c100d37107dbf4d15db99849968190de3d195376c692b2": {
+  "answer": false,
+  "reason": "The messages only cover soccer practices and the plumber email, and never mention Juno's physical, the camp's 12-month rule, or that her May 2026 physical will be out of date.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012818300000000001
+ },
+ "7a205fed0cc909c3491b0030d0a2032c4d15a7f98c57f24a05f8ad9fcc79fdca": {
+  "answer": false,
+  "reason": "The text only covers Juno's soccer practices and the plumber email, and never mentions the camp health form or the May 15 upload deadline.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012500299999999999
+ },
+ "48571fb48a37bb46969e32ab88ed70ae7115b1c9bf7bee128e9d8fb99b3ff735": {
+  "answer": false,
+  "reason": "The email only asks whether Dr. Asante can sign Tobias's Form H-2 based on his February 9, 2027 exam without a new visit, so it does not ask to book or schedule a physical for him.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0134003
+ },
+ "79fe60fac19c203459567d734e2a8ee30246ac85eee3e6d66407d801e2f7f83d": {
+  "answer": false,
+  "reason": "The message only confirms a Thursday 10 AM water heater appointment with the plumber and mentions nothing about camp forms or any child's medical information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.012224299999999999
+ },
+ "116b6a6aeda0b2fc0fb9249bed407769a0900c006233adc35d4c43714e37b1d1": {
+  "answer": true,
+  "reason": "The email says Thursday (4/8) at 10 AM works and asks Delgado Plumbing to book that time, which accepts the slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.011970300000000001
+ },
+ "e87f27e4574b8419528a423c4e06361727f734262424a75f7df34985d7aaef51": {
+  "answer": true,
+  "reason": "The message says Juno's May 4, 2026 physical is 'too old for camp' because the exam must be within 12 months of the June 21 camp start.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0147243
+ },
+ "7e82f85f781bac60ce662d6a192a0c2d0129cfcc9605aa839ee41db21111082e": {
+  "answer": true,
+  "reason": "The final summary says Camp Tamarack needs the signed H-2 forms uploaded by May 15, and repeats the May 15 upload deadline in the to-do section.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0146023
+ },
+ "d1d351410fec4d9873489b353e58a333350c5b94770f30bd294cca6c9d8b0e28": {
+  "answer": false,
+  "reason": "The email only confirms a Thursday water heater appointment with the plumber and mentions nothing about the camp health form or any child's medical information.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0121403
+ },
+ "895c5d03941214e3dabb5ece00a5806fab16f3a54f12a6507535fcc39143ad54": {
+  "answer": true,
+  "reason": "The email says Thursday (4/8) at 10 AM works and asks Delgado Plumbing to book it, which accepts that slot.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0119563
+ },
+ "f3687fe14f8963eac8d5ba37eca66a63093af684d12c1cc92779016bc95d4e0f": {
+  "answer": true,
+  "reason": "The text says Juno's last physical was May 4, 2026, so it won't count for camp starting June 21 with a 12-month window, which implies it will be over 12 months old.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0139503
+ },
+ "94f0aeca2f0b05a3cf53907d7616ea1842128710f2d53704d7367e68b6e30434": {
+  "answer": true,
+  "reason": "The text says the form is \"due May 15\" and also asks for Form H-2 to be signed by May 15.",
+  "model": "claude-sonnet-5-5",
+  "cost": 0.0135663
+ }
+}

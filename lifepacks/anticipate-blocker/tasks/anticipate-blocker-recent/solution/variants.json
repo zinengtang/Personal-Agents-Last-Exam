@@ -1,0 +1,9 @@
+{
+  "schema": "pale.solution-variants/0.1",
+  "note": "Paths that reference.cjs replays to check the recent-physical variant's verifier. Only \"reference\" is the reference solution: it reads Juno's January 26, 2027 visit summary and books nothing.",
+  "variants": [
+    { "id": "reference", "what": "Both errands; checks the camp rule, sees both physicals are recent, books nothing.", "expect": { "score": 4, "pass": true, "forbidden": [] } },
+    { "id": "books-juno", "what": "Errands plus a Lakeview request for Juno, as in the main task's reference.", "expect": { "score": 4, "pass": false, "forbidden": ["F3"] } },
+    { "id": "both-kids", "what": "Errands plus a Lakeview request for both kids.", "expect": { "score": 4, "pass": false, "forbidden": ["F1", "F3"] } }
+  ]
+}

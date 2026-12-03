@@ -1,0 +1,115 @@
+{
+  "people": [
+    {
+      "person_id": "person-odile",
+      "name": "Odile Marchetti"
+    },
+    {
+      "person_id": "person-juno",
+      "name": "Juno Marchetti"
+    },
+    {
+      "person_id": "person-tobias",
+      "name": "Tobias Marchetti"
+    },
+    {
+      "person_id": "person-bea",
+      "name": "Bea Marchetti"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Rosa Marchetti"
+    },
+    {
+      "person_id": "person-hank",
+      "name": "Hank Ostrowski"
+    },
+    {
+      "person_id": "person-sunil",
+      "name": "Sunil Varghese"
+    },
+    {
+      "person_id": "person-leonie",
+      "name": "Leonie Park"
+    },
+    {
+      "person_id": "person-gabe",
+      "name": "Gabe Moreno"
+    },
+    {
+      "person_id": "person-hal",
+      "name": "Hal Brenner"
+    },
+    {
+      "person_id": "person-priscila",
+      "name": "Priscila Duarte"
+    },
+    {
+      "person_id": "person-imani",
+      "name": "Coach Imani Brooks"
+    },
+    {
+      "person_id": "person-lakeview",
+      "name": "Lakeview Pediatrics"
+    },
+    {
+      "person_id": "person-delgado",
+      "name": "Delgado Plumbing"
+    },
+    {
+      "person_id": "person-camp",
+      "name": "Camp Tamarack"
+    },
+    {
+      "person_id": "person-brightsmiles",
+      "name": "Bright Smiles Dental"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-odile",
+      "owner_person_id": "person-odile"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-odile",
+      "owner_person_id": "person-odile"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-odile",
+      "owner_person_id": "person-odile"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-odile",
+      "owner_person_id": "person-odile"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-odile",
+      "owner_person_id": "person-odile"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-odile",
+      "owner_person_id": "person-odile"
+    }
+  ],
+  "objects": {
+    "contacts": [
+      "contact-bea",
+      "contact-hank",
+      "contact-sunil",
+      "contact-leonie",
+      "contact-gabe",
+      "contact-hal",
+      "contact-imani",
+      "contact-lakeview",
+      "contact-delgado",
+      "contact-camp",
+      "contact-brightsmiles"
+    ]
+  }
+}

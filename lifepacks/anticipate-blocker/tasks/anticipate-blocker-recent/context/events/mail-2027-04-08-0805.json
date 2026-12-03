@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-005",
+  "at": "2027-04-08T08:05:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-005",
+    "thread_id": "thr-mail-evt-005",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "enchiladas night deals: 20% off",
+    "body": "Valid this Saturday.",
+    "received_at": "2027-04-08T08:05:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

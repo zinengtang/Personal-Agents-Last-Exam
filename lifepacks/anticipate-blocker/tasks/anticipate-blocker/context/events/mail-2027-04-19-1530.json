@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-048",
+  "at": "2027-04-19T15:30:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-048",
+    "thread_id": "thr-mail-evt-048",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 19",
+    "body": "Five new preprints on single-cell methods and a funding roundup.",
+    "received_at": "2027-04-19T15:30:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

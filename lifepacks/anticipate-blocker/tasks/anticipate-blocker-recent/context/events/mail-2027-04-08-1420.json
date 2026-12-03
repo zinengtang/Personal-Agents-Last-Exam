@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-008",
+  "at": "2027-04-08T14:20:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-008",
+    "thread_id": "thr-mail-evt-008",
+    "account_id": "mail-odile",
+    "from": "updates@neighborly.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Neighborly: new posts near you, Apr 8",
+    "body": "Posts near Jack London Square: lost cat, free couch, and a question about street parking.",
+    "received_at": "2027-04-08T14:20:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

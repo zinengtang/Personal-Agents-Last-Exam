@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-051",
+  "at": "2027-04-19T18:43:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-051",
+    "thread_id": "thr-mail-evt-051",
+    "account_id": "mail-odile",
+    "from": "noreply@streamhut.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "New on Streamhut this week (Apr 19)",
+    "body": "Three shows picked for you.",
+    "received_at": "2027-04-19T18:43:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

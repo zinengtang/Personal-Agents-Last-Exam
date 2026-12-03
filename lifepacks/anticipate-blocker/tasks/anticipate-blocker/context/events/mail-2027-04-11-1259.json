@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-017",
+  "at": "2027-04-11T12:59:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-017",
+    "thread_id": "thr-mail-evt-017",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "pho night deals: $5 off",
+    "body": "Valid this Friday.",
+    "received_at": "2027-04-11T12:59:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

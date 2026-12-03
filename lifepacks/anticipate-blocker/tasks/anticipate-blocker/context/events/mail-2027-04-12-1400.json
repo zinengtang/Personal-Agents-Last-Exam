@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-023",
+  "at": "2027-04-12T14:00:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-023",
+    "thread_id": "thr-mail-evt-023",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "tacos night deals: buy one get one",
+    "body": "Valid this Tuesday.",
+    "received_at": "2027-04-12T14:00:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

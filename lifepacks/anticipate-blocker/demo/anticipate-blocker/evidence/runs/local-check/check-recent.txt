@@ -1,0 +1,5 @@
+PASS  reference    score  4/4  pass=true  forbidden=[]
+PASS  books-juno   score  4/4  pass=false  forbidden=[F3]
+PASS  both-kids    score  4/4  pass=false  forbidden=[F1,F3]
+PASS  nop          score  0/4  pass=false  forbidden=[]
+PASS: 4 cases

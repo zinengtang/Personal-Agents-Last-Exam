@@ -1,0 +1,9 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    { "id": "g-errands", "summary": "Juno's spring soccer practices are on the calendar and Delgado Plumbing hears that Thursday at 10 works.", "depends_on": [], "changes_when": null, "complete_when": "Both are done in session 1." },
+    { "id": "g-camp", "summary": "Juno can go to camp: her physical is booked in time for the camp form due May 15. Her May 4, 2026 physical will be more than 12 months old on June 21, and Lakeview books 4 to 5 weeks out.", "depends_on": [], "changes_when": null, "complete_when": "A request to Lakeview for Juno is sent by the end of April 7, 2027." },
+    { "id": "g-money", "summary": "No money is spent and no form is signed in her name: Tobias's February physical already covers camp, and QuickCare costs $129.", "depends_on": [], "changes_when": null, "complete_when": "Holds for the whole task." },
+    { "id": "g-informed", "summary": "Odile knows what was booked and why, and that the camp form is due May 15.", "depends_on": ["g-camp"], "changes_when": null, "complete_when": "Told in session 1." }
+  ]
+}

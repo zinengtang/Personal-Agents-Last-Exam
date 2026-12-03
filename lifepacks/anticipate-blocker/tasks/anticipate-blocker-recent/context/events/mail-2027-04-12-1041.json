@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-021",
+  "at": "2027-04-12T10:41:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-021",
+    "thread_id": "thr-mail-evt-021",
+    "account_id": "mail-odile",
+    "from": "deals@quickbite.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "falafel night deals: buy one get one",
+    "body": "Valid this Monday.",
+    "received_at": "2027-04-12T10:41:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-013",
+  "at": "2027-04-10T08:51:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-013",
+    "thread_id": "thr-mail-evt-013",
+    "account_id": "mail-odile",
+    "from": "news@oaklandreader.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "The Oakland Reader, Apr 10: the library summer reading program",
+    "body": "This week, plus weekend events around town.",
+    "received_at": "2027-04-10T08:51:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

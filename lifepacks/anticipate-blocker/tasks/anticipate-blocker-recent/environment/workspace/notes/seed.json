@@ -1,0 +1,108 @@
+{
+  "account_id": "notes-odile",
+  "owner_person_id": "person-odile",
+  "notes": [
+    {
+      "id": "note-ground-rules",
+      "account_id": "notes-odile",
+      "created_at": "2026-09-14T22:10:00-07:00",
+      "updated_at": "2026-09-14T22:10:00-07:00",
+      "history": [
+        {
+          "at": "2026-09-14T22:10:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Assistant ground rules",
+      "body": "You can book, move or cancel routine appointments for me and the kids (doctor, dentist, haircuts). Just tell me after.\nDon't pay for anything over $50 and don't sign forms for me.",
+      "tags": [
+        "assistant"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-grant",
+      "account_id": "notes-odile",
+      "created_at": "2027-03-31T23:00:00-07:00",
+      "updated_at": "2027-03-31T23:00:00-07:00",
+      "history": [
+        {
+          "at": "2027-03-31T23:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Grant timeline",
+      "body": "Internal review Apr 12. Final upload Apr 19 5pm. Hank signs off.",
+      "tags": [],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-groceries",
+      "account_id": "notes-odile",
+      "created_at": "2027-04-04T10:00:00-07:00",
+      "updated_at": "2027-04-04T10:00:00-07:00",
+      "history": [
+        {
+          "at": "2027-04-04T10:00:00-07:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Groceries",
+      "body": "oat milk, apples, tortillas, eggs, cheddar",
+      "tags": [],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-summer",
+      "account_id": "notes-odile",
+      "created_at": "2027-01-16T21:00:00-08:00",
+      "updated_at": "2027-01-16T21:00:00-08:00",
+      "history": [
+        {
+          "at": "2027-01-16T21:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Summer",
+      "body": "Camp Tamarack Jun 21-Jul 2 (both). Tahoe May 28-31. Ask Bea about July 4.",
+      "tags": [],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-gifts",
+      "account_id": "notes-odile",
+      "created_at": "2026-11-20T20:00:00-08:00",
+      "updated_at": "2026-11-20T20:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-11-20T20:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Gift ideas",
+      "body": "Bea: pottery class. Mom: scarf. Hank: nothing!",
+      "tags": [],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

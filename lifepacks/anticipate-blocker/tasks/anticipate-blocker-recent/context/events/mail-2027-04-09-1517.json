@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-012",
+  "at": "2027-04-09T15:17:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-012",
+    "thread_id": "thr-mail-evt-012",
+    "account_id": "mail-odile",
+    "from": "digest@labnotes.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "LabNotes daily digest, Apr 9",
+    "body": "Five new preprints on CRISPR screens and a funding roundup.",
+    "received_at": "2027-04-09T15:17:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

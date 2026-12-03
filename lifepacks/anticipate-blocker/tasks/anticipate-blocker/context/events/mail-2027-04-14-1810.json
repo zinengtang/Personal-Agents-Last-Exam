@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-033",
+  "at": "2027-04-14T18:10:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-033",
+    "thread_id": "thr-mail-evt-033",
+    "account_id": "mail-odile",
+    "from": "news@bayareaparent.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Bay Area families, week of Apr 14: the spring book fair",
+    "body": "Weekend picks near the library.",
+    "received_at": "2027-04-14T18:10:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

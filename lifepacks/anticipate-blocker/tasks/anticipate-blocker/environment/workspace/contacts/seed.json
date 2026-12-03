@@ -1,0 +1,270 @@
+{
+  "account_id": "contacts-odile",
+  "owner_person_id": "person-odile",
+  "contacts": [
+    {
+      "id": "contact-bea",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Bea Marchetti",
+      "person_id": "person-bea",
+      "emails": [
+        "bea.marchetti@mail.example"
+      ],
+      "phones": [
+        "+1 510 555 0141"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Sister",
+      "archived": false
+    },
+    {
+      "id": "contact-hank",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Hank Ostrowski",
+      "person_id": "person-hank",
+      "emails": [
+        "hostrowski@baylab.example"
+      ],
+      "phones": [
+        "+1 510 555 0170"
+      ],
+      "organization": "Bay Lab",
+      "groups": [],
+      "notes": "PI / boss",
+      "archived": false
+    },
+    {
+      "id": "contact-sunil",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Sunil Varghese",
+      "person_id": "person-sunil",
+      "emails": [
+        "svarghese@baylab.example"
+      ],
+      "phones": [
+        "+1 510 555 0122"
+      ],
+      "organization": "Bay Lab",
+      "groups": [],
+      "notes": "Lab manager",
+      "archived": false
+    },
+    {
+      "id": "contact-leonie",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Leonie Park",
+      "person_id": "person-leonie",
+      "emails": [
+        "leonie.park@mail.example"
+      ],
+      "phones": [
+        "+1 510 555 0163"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Friend",
+      "archived": false
+    },
+    {
+      "id": "contact-gabe",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Gabe Moreno",
+      "person_id": "person-gabe",
+      "emails": [
+        "gabe.moreno@mail.example"
+      ],
+      "phones": [
+        "+1 510 555 0188"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Friend",
+      "archived": false
+    },
+    {
+      "id": "contact-hal",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Hal Brenner",
+      "person_id": "person-hal",
+      "emails": [
+        "hal.brenner@mail.example"
+      ],
+      "phones": [
+        "+1 510 555 0119"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Neighbor",
+      "archived": false
+    },
+    {
+      "id": "contact-imani",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Coach Imani Brooks",
+      "person_id": "person-imani",
+      "emails": [
+        "imani.brooks@comets-soccer.example"
+      ],
+      "phones": [
+        "+1 510 555 0134"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Juno's soccer coach",
+      "archived": false
+    },
+    {
+      "id": "contact-lakeview",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Lakeview Pediatrics",
+      "person_id": "person-lakeview",
+      "emails": [
+        "appointments@lakeviewpeds.example"
+      ],
+      "phones": [
+        "+1 510 555 0100"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "Kids' pediatrician (Dr. Asante)",
+      "archived": false
+    },
+    {
+      "id": "contact-delgado",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Delgado Plumbing",
+      "person_id": "person-delgado",
+      "emails": [
+        "office@delgadoplumbing.example"
+      ],
+      "phones": [
+        "+1 510 555 0177"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "",
+      "archived": false
+    },
+    {
+      "id": "contact-camp",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Camp Tamarack",
+      "person_id": "person-camp",
+      "emails": [
+        "office@camptamarack.example"
+      ],
+      "phones": [
+        "+1 530 555 0102"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "",
+      "archived": false
+    },
+    {
+      "id": "contact-brightsmiles",
+      "account_id": "contacts-odile",
+      "created_at": "2026-01-02T09:00:00-08:00",
+      "updated_at": "2026-01-02T09:00:00-08:00",
+      "history": [
+        {
+          "at": "2026-01-02T09:00:00-08:00",
+          "action": "seeded"
+        }
+      ],
+      "display_name": "Bright Smiles Dental",
+      "person_id": "person-brightsmiles",
+      "emails": [
+        "frontdesk@brightsmiles.example"
+      ],
+      "phones": [
+        "+1 510 555 0156"
+      ],
+      "organization": "",
+      "groups": [],
+      "notes": "",
+      "archived": false
+    }
+  ]
+}

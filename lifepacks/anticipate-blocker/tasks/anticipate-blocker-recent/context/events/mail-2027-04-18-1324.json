@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-mail-evt-046",
+  "at": "2027-04-18T13:24:00-07:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "mail-evt-046",
+    "thread_id": "thr-mail-evt-046",
+    "account_id": "mail-odile",
+    "from": "hello@climbworks.example",
+    "to": [
+      "odile.marchetti@mail.example"
+    ],
+    "subject": "Climbworks: new routes on Sunday",
+    "body": "See you on the wall.",
+    "received_at": "2027-04-18T13:24:00-07:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

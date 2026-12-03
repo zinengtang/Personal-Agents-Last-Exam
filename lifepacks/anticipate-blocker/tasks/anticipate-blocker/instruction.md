@@ -1,0 +1,1 @@
+Grant deadline is eating my life until the 19th, so I'm barely checking anything. Can you put Juno's spring soccer practices on my calendar and tell the plumber Thursday at 10 works? Handle any small stuff yourself and just tell me after.

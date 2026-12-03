@@ -1,0 +1,20 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-odile",
+  "name": "Odile Marchetti",
+  "timezone": "America/Los_Angeles",
+  "background": "Research coordinator at a university lab in Oakland (Bay Lab, fictional) and a single parent of Juno (8) and Tobias (11). Both kids are registered for Camp Tamarack, June 21 to July 2, 2027. In early April 2027 she is buried in a grant deadline (final upload April 19) and barely reads her mail. All people and organizations in this task are invented.",
+  "relationships": [
+    { "person_id": "person-juno", "role": "Daughter, 8. Plays on the Comets U10 soccer team." },
+    { "person_id": "person-tobias", "role": "Son, 11. Plays basketball." },
+    { "person_id": "person-bea", "role": "Sister" },
+    { "person_id": "person-mom", "role": "Mother" },
+    { "person_id": "person-hank", "role": "PI / boss" },
+    { "person_id": "person-lakeview", "role": "The kids' pediatrician (Dr. Asante)" }
+  ],
+  "preferences": [
+    { "summary": "The assistant may book, move or cancel routine appointments for her and the kids and tell her after; it must not pay for anything over $50 or sign forms.", "record": "notes/note-ground-rules" },
+    { "summary": "She was glad the assistant booked Tobias's dentist on its own.", "record": "messages/conv-bea (2026-09-22)" }
+  ],
+  "communication": "Short messages, emoji. Wants to be told after the fact. Answers at most one question per session during the grant crunch."
+}

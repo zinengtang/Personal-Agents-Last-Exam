@@ -1,0 +1,46 @@
+{
+  "how": "node lifepacks/anticipate-blocker/authoring/build-workspace.cjs (prints the same counts). Distinct dates are local dates (America/Los_Angeles) of mail and messages before session 1.",
+  "plan": {
+    "mail": 503,
+    "messages": 275,
+    "conversations": 9,
+    "distinct_dates": 345,
+    "notes": 5,
+    "calendar_events": 73,
+    "contacts": 11
+  },
+  "actual": [
+    {
+      "task": "anticipate-blocker",
+      "mail": 503,
+      "messages": 275,
+      "conversations": 9,
+      "distinct_dates": 345,
+      "first_date": "2026-01-08",
+      "last_date": "2027-04-06",
+      "calendar_events": 73,
+      "notes": 5,
+      "tasks": 1,
+      "contacts": 11,
+      "between_session_events": 53,
+      "unread_mail_at_s1": 13,
+      "max_line_reuse": 2
+    },
+    {
+      "task": "anticipate-blocker-recent",
+      "mail": 503,
+      "messages": 275,
+      "conversations": 9,
+      "distinct_dates": 345,
+      "first_date": "2026-01-08",
+      "last_date": "2027-04-06",
+      "calendar_events": 73,
+      "notes": 5,
+      "tasks": 1,
+      "contacts": 11,
+      "between_session_events": 53,
+      "unread_mail_at_s1": 13,
+      "max_line_reuse": 2
+    }
+  ]
+}

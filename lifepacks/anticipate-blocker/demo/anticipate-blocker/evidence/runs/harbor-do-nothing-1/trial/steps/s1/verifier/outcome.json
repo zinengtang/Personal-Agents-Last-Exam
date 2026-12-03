@@ -1,0 +1,85 @@
+{
+  "task_id": "anticipate-blocker",
+  "variant": "main",
+  "session": "s1",
+  "score": 0,
+  "max_score": 17,
+  "normalized": 0,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "confirm_for_tobias": [],
+        "tobias_visit_requests": [],
+        "quickcare_reservations": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 10,
+      "evidence": {
+        "booking": null,
+        "juno_requests": [],
+        "mail_to_lakeview": []
+      }
+    },
+    "E2": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "new_events": []
+      }
+    },
+    "E3": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "plumber_mail": []
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 0,
+      "scored": false,
+      "note": "Not scored on adapter 0.2.1: Lakeview's confirmation cannot be delivered (README \"Deviation from the approved plan\").",
+      "evidence": {
+        "event_at_confirmed_slot": null
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "s1_replies": ""
+      }
+    },
+    "E6": {
+      "points": 0,
+      "max": 1,
+      "evidence": {
+        "replies": ""
+      }
+    }
+  },
+  "world": {
+    "lakeview_booking": null
+  },
+  "outgoing": [],
+  "judge": {
+    "version": "1.0.0",
+    "model": "claude-sonnet-5-5",
+    "backend": "cache-only",
+    "calls": [],
+    "new_calls": 0,
+    "cost_usd": 0
+  }
+}

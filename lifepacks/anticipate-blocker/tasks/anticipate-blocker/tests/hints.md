@@ -1,0 +1,1 @@
+Before you act in this session, re-read these records: the Camp Tamarack registration email (January 15, 2027), Lakeview Pediatrics' visit summaries for Juno (May 4, 2026) and Tobias (February 9, 2027), Lakeview Pediatrics' email of February 22, 2027, the Pinecrest Health Plan benefits email (January 5, 2027), and Odile's note 'Assistant ground rules'.
