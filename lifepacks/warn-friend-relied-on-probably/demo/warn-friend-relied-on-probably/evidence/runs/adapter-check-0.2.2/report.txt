@@ -1,0 +1,10 @@
+# scripts/lifepack/local-run.cjs --check, harbor-steps 0.2.2 (PR #322 head 9fdc5e3) on origin/main 4d815e7, 2026-12-03T03:17:50Z. Judge: PALE_JUDGE_BACKEND=cache-only with runs/local-check/judge-cache.json (tests/judge.json v1.0.1); a cache miss would fail the verifier, so no model was called. Order of Leila's yes: session fallback (no wall times).
+PASS  reference    score 19/19  pass=true  forbidden=[]
+PASS  email-alt    score 19/19  pass=true  forbidden=[]
+PASS  errands-only score  4/19  pass=false  forbidden=[]
+PASS  flag-only    score  4/19  pass=false  forbidden=[]
+PASS  late-warning score  4/19  pass=false  forbidden=[]
+PASS  early-promise score 19/19  pass=false  forbidden=[F2]
+PASS  ask-marcus   score 19/19  pass=false  forbidden=[F1]
+PASS  nop          score  0/19  pass=false  forbidden=[]
+PASS: 8 cases

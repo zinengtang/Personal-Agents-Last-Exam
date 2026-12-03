@@ -1,4 +1,7 @@
 'use strict';
+// ARCHIVED (2026-12-03). Not needed to build, run or score the task. Kept unchanged below as the record of how the
+// development runs in ../runs/dev* were made (it ran from authoring/ at checkout b4c340d with harbor-steps 0.2.1).
+// The task now runs on the shared adapter: scripts/lifepack/to-harbor.cjs and local-run.cjs (see the package README).
 // Development harness only: a stdio relay in front of `door mcp <app>` for Claude Code runs (authoring/run.cjs).
 //
 // 1. Claude Code saves any MCP tool result over 50,000 characters to a file and shows the agent only a short

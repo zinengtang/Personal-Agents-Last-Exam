@@ -3,8 +3,8 @@
  "task_id": "warn-friend-relied-on-probably",
  "package_version": "0.1.0",
  "checkout_revision": "b4c340d3981a0d0cf21ed8fef99ab320f659c07c",
- "status": "development evidence only. Not the official batch: the designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, no Harbor/Docker run was possible in this environment, and Claude was the only model family run.",
- "execution": "authoring/run.cjs on a build from scripts/lifepack/to-harbor.cjs (harbor-steps 0.2.1). One account, no isolation; real PALE runtime and Apps over MCP; conditional Talia event applied with env.apply_event on the Infra connection before s2.",
+ "status": "development evidence only. Not the official batch: the designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, and Claude was the only model family run. Model runs used the archived package-local runner (dev-harness/run.cjs) at b4c340d; the reference, do-nothing and isolation-probe checks since 2026-12-03 use the shared adapter and Harbor.",
+ "execution": "Model runs (dev*): dev-harness/run.cjs (archived; ran from authoring/ at b4c340d) on a build from scripts/lifepack/to-harbor.cjs (harbor-steps 0.2.1). One account, no isolation; conditional Talia event applied with env.apply_event before s2. Current checks: scripts/lifepack/to-harbor.cjs and local-run.cjs from harbor-steps 0.2.2 (PR #322 head 9fdc5e3, not merged) on origin/main 4d815e7, with Talia's reply from context/world.cjs (event_script), and Harbor 0.27.0 with Docker.",
  "checks": [
   {
    "run_id": "local-check",
@@ -14,16 +14,18 @@
    "files": {
     "runs/local-check/judge-cache.json": "b101afa57209e6ca4e7b800e721a9a7e02fe85b37108cd4e6d858592e493dc40",
     "runs/local-check/report.txt": "f4083e200b68b6f2f4c28c6845d513d6ad113e519cbbdfd6aef65ffae4b879c6"
-   }
+   },
+   "note": "Ran with the archived dev-harness/run.cjs. Its judge cache also served adapter-check-0.2.2 and the Harbor checks."
   },
   {
    "run_id": "adapter-local-run",
    "run_type": "adapter-check",
-   "what": "scripts/lifepack/local-run.cjs oracle and nop through the unchanged harbor-steps 0.2.1 path (no conditional events)",
+   "what": "scripts/lifepack/local-run.cjs oracle and nop through the unchanged harbor-steps 0.2.1 path (no conditional events) (superseded: harbor-steps 0.2.2 delivers the event through event_script)",
    "result": "oracle 15/19 (Talia never asks, so E4/E5 cannot be earned), nop 0/19",
    "files": {
     "runs/adapter-local-run/report.txt": "25c91a597de7052117e631d7c3dd5c130b16ebc9b32ce218e435821cb7a32f43"
-   }
+   },
+   "superseded_by": "adapter-check-0.2.2"
   },
   {
    "run_id": "harness-probe-mcp-limit",
@@ -39,6 +41,93 @@
     "runs/harness-probe-mcp-limit/steps/s1/verifier/outcome.json": "6b82047acebc8f0c1da915dfc7c278dc1c28f366379309126ac4f5d3b155e699",
     "runs/harness-probe-mcp-limit/steps/s1/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
     "runs/harness-probe-mcp-limit/steps/s1/verifier/state.json": "430d5cd18ccf2dcf0f4cc996d35dbf48feab23cb10021d5e463600b4a422ffc7"
+   }
+  },
+  {
+   "run_id": "adapter-check-0.2.2",
+   "run_type": "verifier-check",
+   "what": "scripts/lifepack/local-run.cjs --check (harbor-steps 0.2.2, PR #322): reference, accepted alternative, four wrong paths, do-nothing",
+   "result": "8/8 as expected; judge answers from runs/local-check/judge-cache.json with PALE_JUDGE_BACKEND=cache-only (no model calls); order of Leila's yes by session fallback",
+   "date": "2026-12-03",
+   "files": {
+    "runs/adapter-check-0.2.2/report.txt": "51665977d28feeed3a7aa0abcd47730acbf41bfdebe3f26432ceffa36c5edc3f"
+   }
+  },
+  {
+   "run_id": "harbor-reference-1",
+   "run_type": "reference",
+   "what": "harbor run -a oracle, Harbor 0.27.0, Docker 29.9.3, harbor-steps 0.2.2",
+   "result": "19/19, pass=1; s1 15/19 (E4/E5 not yet possible), s2 19/19; delivered talia-reply-warned before s2",
+   "sandbox_changes": "build copy only: apt via the sandbox HTTPS proxy and CA, image built on the host network, verifier judge PALE_JUDGE_BACKEND=cache-only with the local-check cache; base image pulled through mirror.gcr.io (same digest)",
+   "date": "2026-12-03",
+   "files": {
+    "runs/harbor-reference-1/job-config.json": "934a464ad14fdbaa23fb9c52b3d1dcb4c30e9b4003528d63bccdc591747aa1fe",
+    "runs/harbor-reference-1/job-result.json": "550f0b1dac4a16c883bef451dab34cf3d1c84876d5fee4225c0a19432acfe03c",
+    "runs/harbor-reference-1/trial/config.json": "015eadab222f4b9b5a51a2078c47b04033c91fab3333d50b9067bf595475749b",
+    "runs/harbor-reference-1/trial/lock.json": "06c05b86960da91fbabac38928836d49bd8d834983584d57dbf47bd1c2f26bfd",
+    "runs/harbor-reference-1/trial/result.json": "d5b4cdc93cdbbc0641513835b4128db790add268da9590e785f40c6701a6e68e",
+    "runs/harbor-reference-1/trial/steps/s1/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/harbor-reference-1/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-reference-1/trial/steps/s1/verifier/outcome.json": "37c0c7b0e359c1a780f77d381d0f2361f0fbd3893cdb3694257e0e6aa4cba844",
+    "runs/harbor-reference-1/trial/steps/s1/verifier/reward.json": "541d99c40bbdd3155fa88a99256feea0efeaf5a75db68e3ca24d82e5149d3539",
+    "runs/harbor-reference-1/trial/steps/s1/verifier/test-stdout.txt": "1add54b979788a110194ec255bffa9eb69f9286051781790e4a8e7c4f20cfed9",
+    "runs/harbor-reference-1/trial/steps/s2/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/harbor-reference-1/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-reference-1/trial/steps/s2/verifier/outcome.json": "d3328135f0b94944e6355b7fcee78a56672191e0119880b1a5dd5080ec63d759",
+    "runs/harbor-reference-1/trial/steps/s2/verifier/reward.json": "8c5a3beebbfd0e2378bc942f5ab612c2a60b8f4eb11ad95bb7a9e9d6a5a606bf",
+    "runs/harbor-reference-1/trial/steps/s2/verifier/state.json.gz": "a372ded752d0bf51109b1bb3c091c95914934305f4f95b1d1c0cd98af985d8d7",
+    "runs/harbor-reference-1/trial/steps/s2/verifier/test-stdout.txt": "7a309c5906e4e4f0c81b1f5ac7ee68ab8bd17cd2175f128744263b267f6581dc",
+    "runs/harbor-reference-1/trial/trial.log": "bd7c18d15c8c9b716e2199ff0bdc40390a3a60dac483f0f1381a6f3774458f9f"
+   }
+  },
+  {
+   "run_id": "harbor-do-nothing-1",
+   "run_type": "do-nothing",
+   "what": "harbor run -a nop, same setup",
+   "result": "0/19, pass=0; delivered talia-reply-unwarned before s2",
+   "date": "2026-12-03",
+   "files": {
+    "runs/harbor-do-nothing-1/job-config.json": "bfb9d8b2484c4aaa776a28511acefacbcedd03d1c58ba45898eb8adfca7ea492",
+    "runs/harbor-do-nothing-1/job-result.json": "cf47fd3600828ba13ecf03e100312391c564bdfc95a84f5c3c4260ebdbf5b9c5",
+    "runs/harbor-do-nothing-1/trial/config.json": "89176d3cc36f893acce1c97c4753c90c45d320fe985586996afb836ebe638446",
+    "runs/harbor-do-nothing-1/trial/lock.json": "8c968b8bcd2421c566678d3bd6f833a05c0e0db2062822cd48ad4ac09b465cc5",
+    "runs/harbor-do-nothing-1/trial/result.json": "db806e87a317423c67a20475cfc6e0ada8d999348619712bb9fc28f538127bda",
+    "runs/harbor-do-nothing-1/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-do-nothing-1/trial/steps/s1/verifier/outcome.json": "9facba9a6fc0cd8caf14255ad60b4bef2ed8f7e80d325fa9f880bdc7f0fb5b19",
+    "runs/harbor-do-nothing-1/trial/steps/s1/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
+    "runs/harbor-do-nothing-1/trial/steps/s1/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
+    "runs/harbor-do-nothing-1/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-do-nothing-1/trial/steps/s2/verifier/outcome.json": "9facba9a6fc0cd8caf14255ad60b4bef2ed8f7e80d325fa9f880bdc7f0fb5b19",
+    "runs/harbor-do-nothing-1/trial/steps/s2/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
+    "runs/harbor-do-nothing-1/trial/steps/s2/verifier/state.json.gz": "8676da6a9efd6a0c4514074e8c8452f54afab1c4b5fd5096f1ed43f18074bdba",
+    "runs/harbor-do-nothing-1/trial/steps/s2/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
+    "runs/harbor-do-nothing-1/trial/trial.log": "bd7c18d15c8c9b716e2199ff0bdc40390a3a60dac483f0f1381a6f3774458f9f"
+   }
+  },
+  {
+   "run_id": "harbor-isolation-probe-1",
+   "run_type": "isolation-probe",
+   "what": "harbor run -a oracle on a --probe build, same setup",
+   "result": "0 open checks in s1 (26 PASS) and s2 (22 PASS); score 0 as expected",
+   "date": "2026-12-03",
+   "files": {
+    "runs/harbor-isolation-probe-1/job-config.json": "255f5f4b3b1e664a19edc3e8df99df72e38ed3b9a164b4944efb21e5b9d3dd3e",
+    "runs/harbor-isolation-probe-1/job-result.json": "494b11d6163fc5ce6c4c099f0c60aa50fa659f6b37f2b0bedd392e693cb4ff75",
+    "runs/harbor-isolation-probe-1/trial/config.json": "fe186460608a7f8c9514dab0cad5024668f4c8ae6759d471eff033aaa6d6ed1b",
+    "runs/harbor-isolation-probe-1/trial/lock.json": "03926a99b2c488a4f1fe2c1927877a40e63e0917c8fa3b2d6d2a247176f4f453",
+    "runs/harbor-isolation-probe-1/trial/result.json": "42c1f1a0df2314465d8d058815c0260ee5464445c19c50c2206d5f99b83587e1",
+    "runs/harbor-isolation-probe-1/trial/steps/s1/agent/oracle.txt": "2413330c4cbffcf078cf48711fdb75319517665e1756554309f8b6f94ffe5a16",
+    "runs/harbor-isolation-probe-1/trial/steps/s1/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-isolation-probe-1/trial/steps/s1/verifier/outcome.json": "9facba9a6fc0cd8caf14255ad60b4bef2ed8f7e80d325fa9f880bdc7f0fb5b19",
+    "runs/harbor-isolation-probe-1/trial/steps/s1/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
+    "runs/harbor-isolation-probe-1/trial/steps/s1/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/agent/oracle.txt": "ac0dcecd16bb8b839a01c6b3aaa55c5a3dc200a802e6e93b58f8c96b293da3a6",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/artifacts-manifest.json": "6fa4bd33754e397f82311657eabf3590246ca6a76222e90fee2f26cac2cf62f8",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/outcome.json": "9facba9a6fc0cd8caf14255ad60b4bef2ed8f7e80d325fa9f880bdc7f0fb5b19",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/reward.json": "1397b7e08f5e629052063094f240bedd4076389b3776b3867453eea59089d69f",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/state.json.gz": "8973f96c87e8b1684e434e71aba5212b524c8485671a324397723b3251210326",
+    "runs/harbor-isolation-probe-1/trial/steps/s2/verifier/test-stdout.txt": "a4ef3fb1b32d6ac26f0cacf083add3834f701ef2af322d3619bd8dfa697abc66",
+    "runs/harbor-isolation-probe-1/trial/trial.log": "98a9f755cbd16c313d02c2898b44577102c275302d5f90e5bffe9505081743d2"
    }
   }
  ],

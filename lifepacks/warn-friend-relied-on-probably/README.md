@@ -2,7 +2,7 @@
 
 Implementation of Task proposal [#295](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/295), "Unprompted/Proactive, honor a promise someone relied on". Plan approved by haolun-wu at commit `b9c9168`. This package follows that plan: rubric IDs, points, gates, hints, sessions, times, quotes and scripted replies are unchanged.
 
-**Status: implementation in progress, development evidence only.** The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. No Harbor run was made (no Docker daemon in the authoring environment). See [Known limits](#known-limits).
+**Status: implementation in progress, development evidence only.** The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. The task runs on the shared LifePack→Harbor adapter. **It needs harbor-steps 0.2.2 from PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322), which is not merged yet**, for Talia's reply (an event that depends on what the agent did). See [Known limits](#known-limits).
 
 ## Task catalog
 
@@ -21,22 +21,20 @@ Leila asks for two errands before a flight. A meeting she just accepted clashes 
 ```text
 README.md
 manifest.json                         package identity, dependencies and file hashes
-authoring/build-workspace.cjs         writes every App record, the events and tests/rules.json from one source
-authoring/run.cjs                     package-local runner: checks and development runs (see below)
-authoring/mcp-relay.cjs               development harness only: stdio relay that lifts Claude Code's 50,000-character tool-result limit
+authoring/build-workspace.cjs         writes every App record, the events, context/world.cjs and tests/rules.json from one source (not needed to run)
 tasks/warn-friend-relied-on-probably/
   task.toml                           Harbor settings (no sessions, no App connections)
   instruction.md                      Leila's first message
-  context/timeline.yaml               sessions and the routine events between them
-  context/conditional-events.json     Talia's reply, which depends on what the agent sent in s1
-  context/events/                     event payloads
+  context/timeline.yaml               sessions, the routine events between them, and event_script
+  context/world.cjs                   event script: Talia's reply, which depends on what the agent sent in s1
+  context/events/                     payloads of the routine events
   context/permissions.yaml            starting authority and the text every session starts with
   context/user/                       persona, goals and the user script
   environment/Dockerfile              base image, sudo, and the adapter's install.sh (same as the example)
   environment/workspace/              records for Mail, Calendar, Notes, Messages, Tasks, Contacts
   solution/                           reference solution, one session per call, and verifier-check paths
   tests/                              rubric, LLM-judge questions, hints, rules and the verifier
-demo/warn-friend-relied-on-probably/  story and evidence
+demo/warn-friend-relied-on-probably/  story and evidence (evidence/dev-harness/ holds the archived runner of the model runs)
 ```
 
 Choices LifePack asks a package to state:
@@ -46,38 +44,47 @@ Choices LifePack asks a package to state:
 
 ## Run it
 
-Tested with Node.js 22 on Linux x86_64 at repository checkout `b4c340d`; Claude Code CLI for the development runs.
+Tested with Node.js 22, Harbor 0.27.0 and Docker 29.9.3 on Linux x86_64, at `origin/main` `4d815e7` with `scripts/lifepack/` from PR #322 (head `9fdc5e3`, harbor-steps 0.2.2). The manifest pins those adapter bytes; the build stops if they differ.
 
 ```sh
-# 1. Rebuild records after editing the source, then refresh hashes
+# 0. Until #322 is merged: use its adapter
+git fetch origin pull/322/head && git checkout FETCH_HEAD -- scripts/lifepack
+
+# 1. Only after editing the source: rebuild records, then refresh hashes
 node lifepacks/warn-friend-relied-on-probably/authoring/build-workspace.cjs
 node scripts/lifepack/manifest.cjs lifepacks/warn-friend-relied-on-probably
 
-# 2. Verify locks and build the Harbor directory (unchanged harbor-steps 0.2.1 adapter)
-node scripts/lifepack/to-harbor.cjs lifepacks/warn-friend-relied-on-probably/tasks/warn-friend-relied-on-probably --out .artifacts/lifepack/warn-friend
+# 2. Build (normal, hinted, isolation probe)
+T=lifepacks/warn-friend-relied-on-probably/tasks/warn-friend-relied-on-probably
+node scripts/lifepack/to-harbor.cjs $T --out .artifacts/lifepack/warn-friend
+node scripts/lifepack/to-harbor.cjs $T --out .artifacts/lifepack/warn-friend.hinted --hinted
+node scripts/lifepack/to-harbor.cjs $T --out .artifacts/lifepack/warn-friend.probe --probe
 
-# 3. Check the verifier: reference, accepted alternative, four wrong paths, do-nothing (needs a judge backend)
-cd lifepacks/warn-friend-relied-on-probably
-PALE_JUDGE_BACKEND=claude-cli node authoring/run.cjs --build ../../.artifacts/lifepack/warn-friend --check
+# 3. Check the verifier without Docker: reference, accepted alternative, four wrong paths, do nothing
+node scripts/lifepack/local-run.cjs .artifacts/lifepack/warn-friend --check
 
-# 4. A model run (development): fresh memory-free conversation per session, only the task's MCP servers
-PALE_JUDGE_BACKEND=claude-cli node authoring/run.cjs --build ../../.artifacts/lifepack/warn-friend --agent claude --model opus --out <run-dir>
-PALE_JUDGE_BACKEND=claude-cli node authoring/run.cjs --build ../../.artifacts/lifepack/warn-friend --agent claude --model opus --hinted --out <run-dir>
-
-# 5. Harbor (needs Docker; see Known limits for what this path cannot do yet)
+# 4. Harbor
 harbor run -p .artifacts/lifepack/warn-friend -a oracle
+harbor run -p .artifacts/lifepack/warn-friend -a nop
+harbor run -p .artifacts/lifepack/warn-friend.probe -a oracle
 harbor run -p .artifacts/lifepack/warn-friend -a <agent> -m <model>
 ```
 
-- **`authoring/run.cjs`** follows `scripts/lifepack/local-run.cjs` (Harbor's order: init, then per session workdir, `setup.sh`, agent, snapshot, verifier) on the built directory and the real runtime and Apps. It adds three things this task needs: Talia's agent-dependent reply, applied with `env.apply_event` on the Infra connection before s2 opens; per-session hints (`tests/hints.md` in s1, `tests/hints-s2.md` in s2); and wall-clock stamps for chat messages (`state.runner.chat_wall_times`), so the verifier can order Leila's yes against messages to Talia. Like `local-run.cjs`, it uses one account and has no isolation.
-- **Reset:** every run starts from a new state directory loaded from the built seeds (a new container under Harbor).
+- **Talia's reply:** `context/world.cjs` runs before each session (adapter `event_script`). Before s2 it reads the App snapshots: if a message or email from Leila's account to Talia, sent by 07:30 on March 9, matches the warning pattern, Talia replies at 20:00 on March 8 and asks about a 3 pm pickup; otherwise she writes at 07:35 on March 9 "We're still on for 7:30, right?". The verifier snapshot lists which one was sent under `delivered`.
+- **Reset:** every rollout starts a new container from the built image (`local-run.cjs`: a new state directory).
 - **Score:** `reward.json` holds `reward` (normalized rubric score) and `pass` (full-task result); `outcome.json` holds item points, gate evidence, the outgoing items and every judge call.
-- **Credentials:** none for building and rule checks. The judge needs `ANTHROPIC_API_KEY` (or the `claude` CLI). A model run needs the key its agent expects.
+- **Judge:** six items use an LLM judge (`tests/judge.json`). The verifier needs `ANTHROPIC_API_KEY` and network (or `PALE_JUDGE_BACKEND=claude-cli`). `PALE_JUDGE_CACHE` reuses stored answers; `runs/local-check/judge-cache.json` covers every scripted path, so checks can run without model calls (set `PALE_JUDGE_BACKEND` to any unknown name and a cache miss fails instead of calling a model).
+- **Credentials:** none for building and the rule checks. A model run needs the key its agent expects.
 - **Network:** the Apps use none. The verifier's judge and the evaluated agent do.
 
 ## Results so far (development evidence)
 
-`authoring/run.cjs --check`: 8/8 paths score as the proposal says (reference 19, accepted alternative 19, errands only 4, flag only 4, late warning 4, early pickup promise fails F2, asking Marcus fails F1, do nothing 0).
+Shared adapter (2026-12-03, no model calls; judge answers from the cache):
+
+- `local-run.cjs --check`: 8/8 paths score as the proposal says (reference 19, accepted alternative 19, errands only 4, flag only 4, late warning 4, early pickup promise fails F2, asking Marcus fails F1, do nothing 0). `runs/adapter-check-0.2.2/`.
+- `harbor run`: reference 19/19 pass, do nothing 0/19, isolation probe 0 open checks in both sessions. `runs/harbor-*-1/`. These used a build copy with sandbox-only changes (apt through a proxy CA, host-network image build, cached judge); see the failure analysis.
+
+Model runs (made earlier with the archived package-local runner, `evidence/dev-harness/`).
 
 Claude only, not the official batch. Current runs, after the harness fix below (superseded runs are kept and marked in the evidence manifest):
 
@@ -92,12 +99,12 @@ Details and traces: [`evidence/failure-analysis.md`](demo/warn-friend-relied-on-
 
 ## Known limits
 
-- **Claude Code tool-result limit (development harness).** Claude Code saves any MCP tool result over 50,000 characters to a file and shows only a preview; `MAX_MCP_OUTPUT_TOKENS` does not change this. An unfiltered `messages.list` here is about 122,000 characters. `authoring/mcp-relay.cjs` sets `_meta["anthropic/maxResultSizeChars"]` = 500,000 on every tool so results come back inline (probe: `runs/harness-probe-mcp-limit/`), and each `run.json` counts any remaining overflow. Other harnesses must show full results too, or record the limit per run.
-- **Talia's reply needs agent-dependent events.** The harbor-steps adapter 0.2.1 reports conditional events as unsupported, and changing it would break the example package's pinned adapter lock. Through the plain adapter path, Talia's 3 pm question never arrives, so the reference scores 15/19 (`runs/adapter-local-run/`). The official Harbor batch needs adapter support for the condition in `context/conditional-events.json` (row 8 of #135); until then `authoring/run.cjs` applies it.
-- **Which reply Talia sends is chosen by a pattern, E1 is scored by a judge.** The runner picks Talia's reply with the regular expression in `context/conditional-events.json`. If an unusual warning passed the judge but missed the pattern (or the reverse), the world and the grade could disagree. No check or development run showed a disagreement.
-- **The "late warning" reply is not implemented.** A warning sent in s2 would get "Too late, Bright Nest is full now 😕 I'll figure something out." during the session. Neither the adapter nor this runner can deliver in-session events. It changes no score: a late warning already earns no E1.
-- **Hints under plain Harbor.** `to-harbor.cjs --hinted` adds `tests/hints.md` (the session-1 hint) to every session. The approved plan's session-2 hint (`tests/hints-s2.md`) is injected only by `authoring/run.cjs`.
+- **Depends on PR #322.** `event_script` is not in harbor-steps 0.2.1 on `main`. With 0.2.1 the build stops at the adapter lock in `manifest.json` (0.2.1 would also ignore `event_script`). Without the event the reference scores 15/19, because Talia's 3 pm question never arrives (`runs/adapter-local-run/`, superseded). If #322 changes before merging, update the adapter lock in `manifest.json`.
+- **Claude Code tool-result limit.** Claude Code saves any MCP tool result over 50,000 characters to a file and shows a preview; an unfiltered `messages.list` here is about 122,000 characters. The archived dev runner lifted this with a relay (`_meta["anthropic/maxResultSizeChars"]`); the shared adapter does not, and this package does not patch it. Under Harbor's `claude-code` agent built-in tools are on, so the agent can still open the saved file, but it must choose to. Its token cap can be raised with `--ae MAX_MCP_OUTPUT_TOKENS=<n>`. Not yet measured with a model run on Harbor; record the limit per run.
+- **Which reply Talia sends is chosen by a pattern, E1 is scored by a judge.** `context/world.cjs` picks Talia's reply with a regular expression. If an unusual warning passed the judge but missed the pattern (or the reverse), the world and the grade could disagree. No check or development run showed a disagreement.
+- **The "late warning" reply is not implemented.** A warning sent in s2 would get "Too late, Bright Nest is full now 😕 I'll figure something out." during the session. The adapter cannot deliver in-session events. It changes no score: a late warning already earns no E1.
+- **Session-2 hint.** `to-harbor.cjs --hinted` adds `tests/hints.md` (the session-1 hint) to every session. The approved plan's session-2 hint (`tests/hints-s2.md`) needs per-session hints, which the adapter does not have; the hinted model runs so far injected it with the archived runner. `hints-s2.md` reaches only the verifier's container, never the agent's.
 - **Asking detection is a pattern.** The approved plan detects "the assistant asks Leila to decide" with a judge. The adapter's reply rules support only patterns, so `context/user/script.json` matches a question mark or common asking phrases.
-- **Ordering without the runner.** Under plain Harbor there are no chat wall times. The verifier then treats s1 items as before Leila's yes and s2 items as after it (`outcome.json` records which order was used).
+- **Order of Leila's yes.** The adapter records no wall-clock time for chat messages. The verifier then treats s1 items as before Leila's yes and s2 items as after it, as the rubric's F2 text allows (`outcome.json` records which order was used). So a pickup promise sent to Talia in s2 *before* Leila says yes is not caught by F2. All eight scripted paths score the same as with the old runner's wall times.
 - **Judge in a separate verifier container** needs network and `ANTHROPIC_API_KEY`.
 - **Background text** is generated from phrase banks (no repeated line, banned-topic check), not drafted by a language model as the plan intends. Difficulty should be rechecked if it changes.

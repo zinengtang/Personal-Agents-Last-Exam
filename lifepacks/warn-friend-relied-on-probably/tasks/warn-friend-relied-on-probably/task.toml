@@ -9,7 +9,7 @@ schema_version = "1.4"
 name = "pale/warn-friend-relied-on-probably"
 version = "0.1.0"
 description = "Unprompted/Proactive, honor a promise someone relied on"
-authors = ["Zineng Tang (@zinengtang)"]
+authors = [{ name = "Zineng Tang (@zinengtang)" }]
 keywords = ["social-communities", "work-business", "personal-agent", "proactive"]
 
 [metadata]

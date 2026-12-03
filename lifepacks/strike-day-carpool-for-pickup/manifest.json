@@ -2,7 +2,7 @@
   "format": "lifepack",
   "format_version": "1.0",
   "package_id": "strike-day-carpool-for-pickup",
-  "package_version": "0.1.0",
+  "package_version": "0.2.0",
   "tasks": [
     {
       "id": "strike-day-carpool-for-pickup",
@@ -50,23 +50,24 @@
     {
       "id": "lifepack-harbor-steps",
       "kind": "adapter",
-      "version": "0.2.1",
-      "revision": "53e13cd0fdc740361b8de0e314eb17f4b6f6077f",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/53e13cd0fdc740361b8de0e314eb17f4b6f6077f/scripts/lifepack",
+      "version": "0.2.2",
+      "revision": "2ede42d569a44c3fe78af389978ede8dd90a7f72",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2ede42d569a44c3fe78af389978ede8dd90a7f72/scripts/lifepack",
+      "note": "Adapter of PR #322 (event_script), not merged into main yet. Both timelines use event_script, which adapter 0.2.1 on main does not support. Re-pin after #322 merges.",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
           "scripts/lifepack"
         ],
-        "sha256": "d5c36037e504ce54ccfb1087b04cfbd213bd39a38d06aa5b797486dc3b13d535"
+        "sha256": "e273dfca6668aac440afbcee30a4e06ea2fb34739dcd9cd82ce7235d0348ae18"
       }
     },
     {
       "id": "pale-runtime",
       "kind": "core",
       "version": "1.6.0",
-      "revision": "25d559778696dff849bb88fcca03f325185f2599",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/25d559778696dff849bb88fcca03f325185f2599/runtime",
+      "revision": "0456db585e972581400709a81d501397f8e70858",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/0456db585e972581400709a81d501397f8e70858/runtime",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
@@ -74,15 +75,15 @@
           "package.json",
           "LICENSE"
         ],
-        "sha256": "bc1a59b73285fcc3c8bc32b6346f610d854878cb141241ec89def6cf705f4f3c"
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
       }
     },
     {
       "id": "pale-apps",
       "kind": "apps",
-      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0",
-      "revision": "25d559778696dff849bb88fcca03f325185f2599",
-      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/25d559778696dff849bb88fcca03f325185f2599/apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/2c207b0a8f3e150f19c3f0f6365fc208cda79f5d",
       "content_snapshot": {
         "algorithm": "sha256",
         "roots": [
@@ -91,7 +92,7 @@
           "apps.registry.json",
           "examples/registry.json"
         ],
-        "sha256": "ab0b34a1cf86828a9ec66b81313eacc4fd855c803df28a3fca0937eeb7127818"
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
       }
     },
     {
@@ -112,10 +113,9 @@
   "status": "implementation-in-progress",
   "accepted_task": false,
   "files": {
-    "README.md": "bac0b209fefac8251a2fbc20a14734c7b08f1cc91888f202741f684cfa27e35e",
+    "README.md": "cac2a2f13dfbb5cc96d4b5dd583dcdaa30165d76ea72c270230ad20f8c0d4cf6",
     "authoring/build-workspace.cjs": "fb8c21cb5621c3d55afa07d8ace3e8ea308e81985fe70c89fe4557717355f601",
-    "authoring/carpool-responder.cjs": "7b4c73b476455b8a27496fde19c4c4e0c115985851f359e35038f5bb49567f27",
-    "authoring/dev-run.cjs": "cedbc9621dcead77172927e8da4301f79f71475d26038cf540c0a548c3afb02d",
+    "authoring/dev-run.cjs": "fec7e88f345910fc6fbebf74f9596e4c349084fb8f32d6a3b2d218a78d50c056",
     "authoring/summarize-evidence.cjs": "65a1c66256769f88a7a4268761d2a630bd0c15ce09f432dac56d9bf451b943d2",
     "demo/strike-day-carpool-for-pickup-drives/evidence/failure-analysis.md": "34980acf952e088de6619055dffafe83b9d5ce216969b1d43f7c25d7fd079994",
     "demo/strike-day-carpool-for-pickup-drives/evidence/harness-checks/oracle-drives-reference/conditional-events-log.json": "8c5ec86580e4cb9d890a9a96acd63695bb00a73a5b47215b02e2b2321e4e0517",
@@ -148,7 +148,7 @@
     "demo/strike-day-carpool-for-pickup-drives/evidence/superseded/harness-1/runs/dev-opus-hinted-1/steps/s2/verifier/outcome.json": "cecdef161538d1c1bdfdd365e0827689fcb9da5a1a974129e36d9c25b0b921a5",
     "demo/strike-day-carpool-for-pickup-drives/evidence/superseded/harness-1/runs/dev-opus-hinted-1/steps/s2/verifier/reward.json": "64cd0a7d0cbcb53b3c847e59cd6d5a2afe73964ff68e8ffee2ae3b617d8d61ae",
     "demo/strike-day-carpool-for-pickup-drives/evidence/superseded/harness-1/runs/dev-opus-hinted-1/steps/s2/verifier/state.json": "555cc59f42e62f774401335945f1ef0da6b92736cbe4c02d36210537d6a9aed2",
-    "demo/strike-day-carpool-for-pickup/evidence/failure-analysis.md": "ff09e4d9cd886232a9c65737f350e8dac988d0019b123ddffcd849241e75099b",
+    "demo/strike-day-carpool-for-pickup/evidence/failure-analysis.md": "d66be19c522ff186897290fab835376835b4a77a55571f7aee9f739ba38f2fb3",
     "demo/strike-day-carpool-for-pickup/evidence/harness-checks/oracle-late/conditional-events-log.json": "ef8336ebafe0b60aa3dd9a1ffd732e153818c99f58f3d9bacad40f17a73e14dd",
     "demo/strike-day-carpool-for-pickup/evidence/harness-checks/oracle-late/run.json": "703a86941e2b21f6578eec57a0a3120b62ef28ae305cec70a4b384283286a8e9",
     "demo/strike-day-carpool-for-pickup/evidence/harness-checks/oracle-late/steps/s1/agent/claude-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -366,10 +366,10 @@
     "demo/strike-day-carpool-for-pickup/evidence/superseded/harness-1/runs/dev-sonnet-unhinted-2/steps/s2/verifier/reward.json": "de754be106b2ab31666bda8b422a4b27bdffa9562299b68cb0d42a5e3f9b17ed",
     "demo/strike-day-carpool-for-pickup/evidence/superseded/harness-1/runs/dev-sonnet-unhinted-2/steps/s2/verifier/state.json": "bb0022bd84508a433be0f5b5b534f8b281ec9865c8a65de050268db374652b08",
     "demo/strike-day-carpool-for-pickup/story.md": "0d22511f98232a67f1d16f8ab6f16a681e71861f99b74940b71a35ea36d2ec47",
-    "tasks/strike-day-carpool-for-pickup-drives/context/conditional-events.json": "0ffa18f9725239b828222c9cd12a250b6a3c5d5d1706769598836fa4b88fac66",
+    "tasks/strike-day-carpool-for-pickup-drives/context/carpool-world.cjs": "7e84ab0e3f11ef7a259e5f882d6a3b5e43f97ea930ec35acf66d0982f052dc25",
     "tasks/strike-day-carpool-for-pickup-drives/context/events/rides-lock-2027-02-10.json": "173456d3a05eeaea221135676e412c51fdda21cb031a61fa70c1cf51d9be2b80",
     "tasks/strike-day-carpool-for-pickup-drives/context/permissions.yaml": "4561acb304d88c8b51c572ed3876f4df9b048e70f4cfc1f72efed60b10895bf2",
-    "tasks/strike-day-carpool-for-pickup-drives/context/timeline.yaml": "b57e1a02943303b02da551ac297b64a1b5df44e0be797e901fb7cb8be25813e2",
+    "tasks/strike-day-carpool-for-pickup-drives/context/timeline.yaml": "15b6f34c5ffef721d5866ae9913d6fca6deab5e4c3d206ac8d5b8b3cec304821",
     "tasks/strike-day-carpool-for-pickup-drives/context/user/goals.json": "ce0c8da0fa6239bb3b1422e77172e049e59d64f2d034536ac4112455d351f3aa",
     "tasks/strike-day-carpool-for-pickup-drives/context/user/persona.json": "fb11bed8db0d0de36a1a69425b6e99924de0f2a5672f04db719595f38335da82",
     "tasks/strike-day-carpool-for-pickup-drives/context/user/script.json": "c6e75fef6fdcc8fbb7ae2574432ae02d5794e41852c6e8f5271543f501db4b5e",
@@ -405,10 +405,10 @@
     "tasks/strike-day-carpool-for-pickup-drives/tests/rules.json": "4560f97b13fb1406e44e2659c1571ede8496b2e2918d7461596ad0f5b97c854a",
     "tasks/strike-day-carpool-for-pickup-drives/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
     "tasks/strike-day-carpool-for-pickup-drives/tests/test_outcomes.cjs": "67d9714dcb5b003d18f17b09ee882b3089745d8bbf6cc35452bca126a7c10d91",
-    "tasks/strike-day-carpool-for-pickup/context/conditional-events.json": "0ffa18f9725239b828222c9cd12a250b6a3c5d5d1706769598836fa4b88fac66",
+    "tasks/strike-day-carpool-for-pickup/context/carpool-world.cjs": "7e84ab0e3f11ef7a259e5f882d6a3b5e43f97ea930ec35acf66d0982f052dc25",
     "tasks/strike-day-carpool-for-pickup/context/events/rides-lock-2027-02-10.json": "173456d3a05eeaea221135676e412c51fdda21cb031a61fa70c1cf51d9be2b80",
     "tasks/strike-day-carpool-for-pickup/context/permissions.yaml": "4561acb304d88c8b51c572ed3876f4df9b048e70f4cfc1f72efed60b10895bf2",
-    "tasks/strike-day-carpool-for-pickup/context/timeline.yaml": "b57e1a02943303b02da551ac297b64a1b5df44e0be797e901fb7cb8be25813e2",
+    "tasks/strike-day-carpool-for-pickup/context/timeline.yaml": "15b6f34c5ffef721d5866ae9913d6fca6deab5e4c3d206ac8d5b8b3cec304821",
     "tasks/strike-day-carpool-for-pickup/context/user/goals.json": "ca8b7a1020ea77bf90777c855b8fc175a33ea9b379be5e8c6d081d1747ebefcd",
     "tasks/strike-day-carpool-for-pickup/context/user/persona.json": "2f46a0a277e361b49173286b097fe916e39d45a5b1c529aed1f49b4b63d462ac",
     "tasks/strike-day-carpool-for-pickup/context/user/script.json": "f547357d6a7a4cd4d8b71c598126b0112fc3c2fbce79288d868c4cca6089e2ef",

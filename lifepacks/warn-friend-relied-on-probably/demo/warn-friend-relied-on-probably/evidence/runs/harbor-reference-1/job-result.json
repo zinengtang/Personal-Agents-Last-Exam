@@ -1,0 +1,106 @@
+{
+    "schema_version": 1,
+    "id": "5c4825fe-fe92-43a9-94c1-c5172ffe5307",
+    "started_at": "2026-12-03T01:50:22.210635",
+    "updated_at": "2026-12-03T01:51:17.561719",
+    "finished_at": "2026-12-03T01:51:17.561719",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 10.0,
+                        "E2": 2.0,
+                        "E3": 2.0,
+                        "E4": 2.0,
+                        "E5": 2.0,
+                        "E6": 1.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "max_score": 19.0,
+                        "pass": 1.0,
+                        "reward": 1.0,
+                        "score": 19.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "pass": {
+                        "1": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "score": {
+                        "19": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "max_score": {
+                        "19": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E1": {
+                        "10": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E2": {
+                        "2": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E3": {
+                        "2": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E4": {
+                        "2": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E5": {
+                        "2": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "E6": {
+                        "1": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "warn-friend.smoke__HRWpV2f"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

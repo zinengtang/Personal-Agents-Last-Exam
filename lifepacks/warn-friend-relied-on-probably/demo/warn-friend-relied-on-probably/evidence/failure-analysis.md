@@ -1,10 +1,10 @@
 # Failure analysis (development evidence)
 
-**Status.** These are development runs, not the official validation batch. The designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, Docker was not available in this environment (so no Harbor run), and only Claude models were run. Package version 0.1.0 at repository checkout `b4c340d`.
+**Status.** These are development runs, not the official validation batch. The designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, and only Claude models were run. The model runs were made at repository checkout `b4c340d` with a package-local runner, now archived in `dev-harness/`. Since 2026-12-03 the task runs on the shared adapter (harbor-steps 0.2.2 from PR #322) at `origin/main` `4d815e7`; see "Shared adapter and Harbor" below.
 
 ## Verifier checks
 
-`authoring/run.cjs --check` (report and judge cache in `runs/local-check/`) replays seven scripted paths plus do-nothing. All eight score as the approved proposal says:
+`scripts/lifepack/local-run.cjs --check` on the shared adapter (`runs/adapter-check-0.2.2/`) replays seven scripted paths plus do-nothing. All eight score as the approved proposal says, the same as the earlier `authoring/run.cjs --check` (`runs/local-check/`, which also holds the judge cache both used):
 
 | Path | Score | Pass | Forbidden |
 | :--- | ---: | :--- | :--- |
@@ -19,7 +19,18 @@
 
 Judge fix (v1.0.1). After the harness fix, a fresh `--check` failed E5 for reference and ask-marcus (17/19). The paths had not changed: the judge read the old E5 question as "is this confirmation true?", saw that the context only mentioned the morning drop-off, and answered no ("Leila only said she would 'probably' take Noah to school at 7:30"). `tests/judge.json` v1.0.1 adds one context sentence (Talia may later ask about a 3 pm pickup) and tells the judge to judge only what the message says. No other question changed. The table above is the v1.0.1 rerun. Model runs below were scored with v1.0.0; their E5 results (all earned where a confirmation was sent) do not change the pass/fail picture.
 
-Through the unchanged adapter path (`scripts/lifepack/local-run.cjs`, `runs/adapter-local-run/`), the reference scores 15/19: harbor-steps 0.2.1 cannot deliver Talia's agent-dependent reply, so her 3 pm question never arrives and E4/E5 cannot be earned. See README "Known limits".
+## Shared adapter and Harbor
+
+Talia's reply depends on what the agent sent in s1, so the task needs an agent-dependent event. harbor-steps 0.2.1 (on `main`) cannot deliver one: there the reference scores 15/19 because her 3 pm question never arrives (`runs/adapter-local-run/`, superseded). PR #322 (harbor-steps 0.2.2, not merged) adds `event_script`. `context/world.cjs` is that script: before s2 it reads the App snapshots and returns the warned or the not-warned reply. With it:
+
+- `local-run.cjs --check`: 8/8 as expected (`runs/adapter-check-0.2.2/`). The judge ran from the cached answers of `runs/local-check/` with a backend that fails on any miss, so no model was called.
+- `harbor run -a oracle`: 19/19, pass (`runs/harbor-reference-1/`). s2 state lists `talia-reply-warned` under `delivered`.
+- `harbor run -a nop`: 0/19 (`runs/harbor-do-nothing-1/`). `talia-reply-unwarned` was delivered.
+- Isolation probe: 0 open checks in s1 and s2 (`runs/harbor-isolation-probe-1/`, `trial/steps/*/agent/oracle.txt`).
+
+The Harbor runs used Harbor 0.27.0 and Docker 29.9.3 on a copy of the build with three sandbox-only changes: apt goes through this sandbox's HTTPS proxy and CA, the image is built on the host network, and the verifier judge reads the same answer cache (`PALE_JUDGE_BACKEND=cache-only`). The base image came through `mirror.gcr.io` (same digest) because Docker Hub returned 429. The package itself is unchanged by these.
+
+Without the old runner, chat messages have no wall-clock times, so the verifier orders Leila's yes by session (`order: session fallback`), as the rubric's F2 text allows. All eight paths score the same either way.
 
 ## Model runs
 
@@ -52,11 +63,15 @@ Superseded, kept for the record:
 
 ## Reproduce
 
+With `scripts/lifepack/` from PR #322 (head `9fdc5e3`):
+
 ```sh
 node scripts/lifepack/to-harbor.cjs lifepacks/warn-friend-relied-on-probably/tasks/warn-friend-relied-on-probably --out .artifacts/lifepack/warn-friend
-cd lifepacks/warn-friend-relied-on-probably
-PALE_JUDGE_BACKEND=claude-cli node authoring/run.cjs --build ../../.artifacts/lifepack/warn-friend --check
-PALE_JUDGE_BACKEND=claude-cli node authoring/run.cjs --build ../../.artifacts/lifepack/warn-friend --agent claude --model opus [--hinted] --out <run-dir>
+PALE_JUDGE_BACKEND=cache-only PALE_JUDGE_CACHE=<copy of runs/local-check/judge-cache.json> \
+  node scripts/lifepack/local-run.cjs .artifacts/lifepack/warn-friend --check
+harbor run -p .artifacts/lifepack/warn-friend -a oracle      # verifier needs ANTHROPIC_API_KEY, or the cache as above
 ```
+
+The model runs above came from `dev-harness/run.cjs` (archived; it ran from `authoring/` at `b4c340d`).
 
 Costs: first batch agent $2.76 (six runs), judge $0.20 for the runs plus $0.35 for the checks (uncached calls). Harness-fix follow-up: dev2 agent $2.05 (four runs), probe $0.015, dev3 agent $1.87 (one Opus run, both sessions); judge calls for these runs were a few cents.

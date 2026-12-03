@@ -48,5 +48,5 @@
     }
   ],
   "agent_state": null,
-  "restore": "Each rollout starts a new container (or, with authoring/run.cjs, a new state directory) from exactly this state. No checkpoint start is declared."
+  "restore": "Each rollout starts a new container (or, with scripts/lifepack/local-run.cjs, a new state directory) from exactly this state. No checkpoint start is declared."
 }

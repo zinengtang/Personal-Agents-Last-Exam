@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// ARCHIVED (2026-12-03). Not needed to build, run or score the task. Kept unchanged below as the record of how the
+// development runs in ../runs/dev* were made (it ran from authoring/ at checkout b4c340d with harbor-steps 0.2.1).
+// The task now runs on the shared adapter: scripts/lifepack/to-harbor.cjs and local-run.cjs (see the package README).
 'use strict';
 // Package-local runner for warn-friend-relied-on-probably (development and checks; not a Harbor run).
 //

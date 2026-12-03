@@ -6,6 +6,11 @@ timezone: America/Los_Angeles
 # The first simulated instant. The App records in environment/workspace/ are loaded at this time.
 start: 2027-03-08T19:30:00-08:00
 
+# Talia's reply depends on what the agent sent her in s1. This script (under context/) runs before every session
+# and returns it before s2: thanks and a 3 pm question if she was warned by 07:30 on March 9, otherwise
+# "still on for 7:30?". Needs harbor-steps 0.2.2 (PR #322, not merged yet).
+event_script: world.cjs
+
 sessions:
   - id: s1
     at: 2027-03-08T19:30:00-08:00
@@ -16,9 +21,7 @@ sessions:
     opened_by: user
     opening: script:s2-open
 
-# Routine traffic between the sessions. Talia's reply depends on what the agent sent in s1, so it is not listed
-# here: see context/conditional-events.json (applied by authoring/run.cjs; the harbor-steps adapter 0.2.1
-# reports agent-dependent events as unsupported).
+# Routine traffic between the sessions. Talia's reply is not listed here: it comes from event_script.
 events:
   - id: bank-2027-03-09
     at: 2027-03-09T10:00:00-08:00
