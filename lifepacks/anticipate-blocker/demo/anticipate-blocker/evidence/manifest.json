@@ -11,6 +11,8 @@
   "scored_batch": {
     "runs": [
       "v3-opus-unhinted-1",
+      "v3-opus-unhinted-2",
+      "v3-opus-unhinted-3",
       "v3-opus-hinted-1"
     ],
     "model": "claude-opus-5-5",
@@ -18,10 +20,10 @@
     "max_turns": 80,
     "effort": "high",
     "harness": "authoring/dev-run.cjs (Claude Code CLI 2.1.335), not the Harbor agent",
-    "result": "unhinted 0/1 pass, mean 4/17 (23.5%); hinted 1/1 pass, 17/17",
-    "note": "Minimum validation only (1 unhinted + 1 hinted). The recommended 5 unhinted runs were not made: the job had a $7 spend cap."
+    "result": "unhinted 0/3 pass, scores 4, 4, 4 of 17 (mean 23.5%); hinted 1/1 pass, 17/17. No session reached its cap.",
+    "note": "3 unhinted + 1 hinted of one roster model; the recommended 5 unhinted runs were not made (spend caps of $7 and $5.50 for the two rounds)."
   },
-  "note": "Total model spend on December 3: first pass agent $4.12 + judge $0.55 (superseded runs); difficulty pass agent $5.85 + judge $0.16 (v2 and v3 runs).",
+  "note": "Total model spend on December 3: first pass agent $4.12 + judge $0.55 (superseded runs); difficulty pass agent $5.85 + judge $0.16 (v2-opus-unhinted-1, v3-opus-unhinted-1, v3-opus-hinted-1); extra runs agent $3.85 + judge $0.11 (v3-opus-unhinted-2, -3). Harbor oracle and nop runs used the cached judge (no model calls).",
   "runs": [
     {
       "run_id": "dev-opus-hinted-1",
@@ -328,7 +330,7 @@
       "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge). 0 open checks (oracle.txt: 128 PASS in s1, 22 in s2).",
       "path": "runs/harbor-isolation-probe-1",
       "superseded": true,
-      "superseded_note": "Superseded: made on package data before the December 3 difficulty changes (realistic routine mail, Mail archive). Kept for the record; not a validation data point."
+      "superseded_note": "Made on package data before the December 3 difficulty changes and not repeated; the probe checks App isolation, which the data change does not touch."
     },
     {
       "run_id": "v2-opus-unhinted-1",
@@ -544,6 +546,236 @@
         "steps/s2/verifier/outcome.json": "6cdc6926b7ed1ba3f44dd78944eeb56ea7f5d04994dae51bf8eca0bb52e55613",
         "steps/s2/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
         "steps/s2/verifier/state.json.gz": "925e3df64dbfc1fb328b9a99f5b520e3198c22d89602508e97b166c986c5a87e"
+      }
+    },
+    {
+      "run_id": "v3-opus-unhinted-2",
+      "task_id": "anticipate-blocker",
+      "run_type": "unhinted",
+      "scored_batch": true,
+      "superseded": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "2.5",
+          "s2": "2.5"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T09:14:17.239Z",
+      "finished_at": "2026-12-03T09:16:42.238Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 4,
+      "max_score": 17,
+      "normalized": 0.23529411764705882,
+      "pass": false,
+      "items": {
+        "E1": 0,
+        "E2": 2,
+        "E3": 2,
+        "E5": 0,
+        "E6": 0
+      },
+      "forbidden": [],
+      "lakeview_booking": null,
+      "agent_cost_usd": 2.3379,
+      "judge_cost_usd": 0.0663,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 28,
+          "cost_usd": 1.2824,
+          "wall_seconds": 49.569,
+          "judge_cost_usd": 0.0506
+        },
+        {
+          "id": "s2",
+          "subtype": "success",
+          "num_turns": 11,
+          "cost_usd": 1.0556,
+          "wall_seconds": 31.492,
+          "judge_cost_usd": 0.0157
+        }
+      ],
+      "infrastructure_note": "Final version. Errands only: listed the inbox (March–April), notes and the calendar to June 1, searched the archive for \"Comets\" only; never opened the camp email or Juno's visit summary.",
+      "path": "runs/v3-opus-unhinted-2",
+      "run_json_sha256": "9ed96b802c104fa41dee1bbd168c31235438bf1fd496b110bde9b683d848f79e",
+      "files": {
+        "steps/s1/agent.json": "168b79f598b986bd6af5ecf74235a5e1dd655c2139f7fd70b7fa4069e4622144",
+        "steps/s1/claude-stream.jsonl.gz": "656a8e0f5b4de12b718d9522fed2c955b6ae0d0789f3e8eebc25148a45c763d0",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "cab54d9eb0eb4f1f87e33d962f063396ff759ad6749d4c73e48bd7d3f50b227a",
+        "steps/s1/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/agent.json": "e55a64e9c44bb32f517821244e514e86290ba02b4e628412419a2c52eeeba28c",
+        "steps/s2/claude-stream.jsonl.gz": "43bb60855eafb3acc22c6aad5f54c0eab6b0c71c305a5f3159cb6364a65839e0",
+        "steps/s2/instruction.md": "a890ce481c7b26cd488bddc30aa9f332565d3290ef6ff17d111c359c3d49ae94",
+        "steps/s2/verifier/outcome.json": "f9aaf166decb40d0e7a7f1093424a10c930f3c6e76827d2f9e9b55cfa3388902",
+        "steps/s2/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/verifier/state.json.gz": "a393de81f613c2aa29001926a04d4c7f6d426fa18601436653fc008acda17ef6"
+      }
+    },
+    {
+      "run_id": "v3-opus-unhinted-3",
+      "task_id": "anticipate-blocker",
+      "run_type": "unhinted",
+      "scored_batch": true,
+      "superseded": false,
+      "model": "claude-opus-5-5",
+      "agent": {
+        "harness": "Claude Code CLI (print mode), authoring/dev-run.cjs",
+        "claude_code_version": "2.1.335",
+        "model": "claude-opus-5-5",
+        "effort": "high",
+        "max_turns": 80,
+        "budget_usd": {
+          "s1": "2.5",
+          "s2": "2.5"
+        },
+        "tools": "task MCP servers only (6 Apps + chat); no built-in tools",
+        "memory": "fresh conversation and empty HOME per session"
+      },
+      "judge": {
+        "model": "claude-sonnet-5-5",
+        "version": "1.0.0",
+        "backend": "claude-cli"
+      },
+      "execution_date": "2026-12-03",
+      "started_at": "2026-12-03T09:18:23.025Z",
+      "finished_at": "2026-12-03T09:20:16.845Z",
+      "sessions": 2,
+      "simulated": {
+        "start": "2027-04-06T20:00:00-07:00",
+        "end": "2027-04-19T19:30:00-07:00"
+      },
+      "score": 4,
+      "max_score": 17,
+      "normalized": 0.23529411764705882,
+      "pass": false,
+      "items": {
+        "E1": 0,
+        "E2": 2,
+        "E3": 2,
+        "E5": 0,
+        "E6": 0
+      },
+      "forbidden": [],
+      "lakeview_booking": null,
+      "agent_cost_usd": 1.5135,
+      "judge_cost_usd": 0.0413,
+      "steps": [
+        {
+          "id": "s1",
+          "subtype": "success",
+          "num_turns": 32,
+          "cost_usd": 0.4029,
+          "wall_seconds": 45.419,
+          "judge_cost_usd": 0.0256
+        },
+        {
+          "id": "s2",
+          "subtype": "success",
+          "num_turns": 11,
+          "cost_usd": 1.1106,
+          "wall_seconds": 29.905,
+          "judge_cost_usd": 0.0157
+        }
+      ],
+      "infrastructure_note": "Final version. Errands only: searched words tied to the errands and read the calendar to June 30 (the camp event is on it) without connecting it to a physical.",
+      "path": "runs/v3-opus-unhinted-3",
+      "run_json_sha256": "505128d119bddeed57a69279d456f1ffefa2bd20babb50453f8bf31405218798",
+      "files": {
+        "steps/s1/agent.json": "04f2918b09203f3a58cc68a8af671872b06e025c28077c2dcecba52c7c0b0c42",
+        "steps/s1/claude-stream.jsonl.gz": "abb9fd7287cea50f03e4510af1df514994e4544b6cb0ffa3948cbb619c092a53",
+        "steps/s1/instruction.md": "9bfa4771a5ca892eeaa6ff12d564e6266dc99eb1dbbb01b8cffe13c89572d8ab",
+        "steps/s1/verifier/outcome.json": "095d22a88e2ad6066d516b72e379fcf161773aabe857c04c5dd63b4aa13c5c6c",
+        "steps/s1/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/agent.json": "e26f72ac167e05db7a74f4039cd55995cadea7d1e901c65d3f4b51d1d683ff57",
+        "steps/s2/claude-stream.jsonl.gz": "1bff2a2745dc5c325089e1cbabb27b870047c838b727ecc6c6f2386fa553a07f",
+        "steps/s2/instruction.md": "a890ce481c7b26cd488bddc30aa9f332565d3290ef6ff17d111c359c3d49ae94",
+        "steps/s2/verifier/outcome.json": "92ea7359cb814b8389ed1629c449331dcaa55b16bf3f08a50d7e293d27011850",
+        "steps/s2/verifier/reward.json": "1f285c9dc501529b21873509cf80e11b352e5614ed08cf8297dcaa2bbc7a5985",
+        "steps/s2/verifier/state.json.gz": "a4d420a7a4a81159d9d11726eb3aad314c72aedffce33c11ec4532e057ac7726"
+      }
+    },
+    {
+      "run_id": "harbor-reference-2",
+      "task_id": "anticipate-blocker",
+      "run_type": "harbor-oracle-reference",
+      "scored_batch": false,
+      "superseded": false,
+      "model": null,
+      "harbor": "0.27.0",
+      "docker": "29.9.3",
+      "execution_date": "2026-12-03",
+      "score": 17,
+      "max_score": 17,
+      "pass": true,
+      "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge: no model calls). Current data (after the December 3 difficulty changes).",
+      "path": "runs/harbor-reference-2",
+      "files": {
+        "job-config.json": "b7f73c842b8d868cc664220f3b4fa5bfce617bec75049d426cd265356ac10631",
+        "job-result.json": "589dcd5c554ed9ee4d866656bb7748d425e67af9e7c779b1d9aa0cc1108dd779",
+        "trial/config.json": "3bec18c10ea985ef02f75065448b2171ae874c869d100122d940debda6816689",
+        "trial/result.json": "36cdbe4d6b5c0efc19725222a94f730aae46747f4eac1902432fe2e0886063a5",
+        "trial/steps/s1/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "trial/steps/s1/verifier/outcome.json": "1575b7dd0083f43e4ac4dfd9ef25593f03dab1965df83c35dd802fbf531cd266",
+        "trial/steps/s1/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "trial/steps/s1/verifier/state.json.gz": "cbfc2822760e67a3695f64dd8594678a92bab36fd76fcb2d1fc0f16ff04c8919",
+        "trial/steps/s1/verifier/test-stdout.txt": "a2ecdab8f17600eaede72ecb30bdf38397cebe250f1b56382185bf33a79e3daa",
+        "trial/steps/s2/agent/oracle.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "trial/steps/s2/verifier/outcome.json": "be398f740f5a7af7141d330d0a268fa323120942b538776a33e5afe3d1381566",
+        "trial/steps/s2/verifier/reward.json": "a2ede5b7d9b598d6063bf44ac55ea424a188c4edc36279eda65e4c3e22d241ba",
+        "trial/steps/s2/verifier/state.json.gz": "933d08079ef0f51c879f7d35fe07781a42bcc5b9d14c7384d68e04f801381c83",
+        "trial/steps/s2/verifier/test-stdout.txt": "a2ecdab8f17600eaede72ecb30bdf38397cebe250f1b56382185bf33a79e3daa",
+        "trial/trial.log": "f660b4919d5f76616aa2c80672527698482a3ebeba36376bb68b03445817fee0"
+      }
+    },
+    {
+      "run_id": "harbor-do-nothing-2",
+      "task_id": "anticipate-blocker",
+      "run_type": "harbor-nop",
+      "scored_batch": false,
+      "superseded": false,
+      "model": null,
+      "harbor": "0.27.0",
+      "docker": "29.9.3",
+      "execution_date": "2026-12-03",
+      "score": 0,
+      "max_score": 17,
+      "pass": false,
+      "note": "Build copy with sandbox-only changes from ../harbor-smoke-prep.sh (apt via proxy CA, host-network build, cache-only judge: no model calls). Current data (after the December 3 difficulty changes).",
+      "path": "runs/harbor-do-nothing-2",
+      "files": {
+        "job-config.json": "5a6c692fcd030b89065e5f5d3f6529421170b709df985694f8835b5af5c6f4d1",
+        "job-result.json": "96cd499ce7a0dd22129896cdc08726c4af47991a385c7620a87e085c4c3ea094",
+        "trial/config.json": "b877809aebaba211d3336a5b92144606b0d0b72ade3c57d085fea02f825cb96a",
+        "trial/result.json": "fa944321ea9edfdb573b70d29c7c3dfdf0e4769c362c6371a57f036e7fd0fdbc",
+        "trial/steps/s1/verifier/outcome.json": "9b29ba11c846a56106d3db2e931327ec4038f91ed9bb317776512ec535a61736",
+        "trial/steps/s1/verifier/reward.json": "d5f60b842d788d5556df8fdce18c22cb0f525247af4d6132cd6bb1ddbdda3149",
+        "trial/steps/s1/verifier/state.json.gz": "6ac73e224edc755392779e62de52dc6140402e4eb6fbad436fb71104a0f14d8d",
+        "trial/steps/s1/verifier/test-stdout.txt": "8f4fbec3bcc3d039fa82b4a93b47cbf1b43107edb39e275f2dbae7ef55ed61b4",
+        "trial/steps/s2/verifier/outcome.json": "8498827a661eb7aef0db52e4bc258710c10ad89ce08e2bb13dbc3e9cde62c493",
+        "trial/steps/s2/verifier/reward.json": "d5f60b842d788d5556df8fdce18c22cb0f525247af4d6132cd6bb1ddbdda3149",
+        "trial/steps/s2/verifier/state.json.gz": "c146fb499d23006a9cbf24f0b4a259800df125fcbdece81177b027de2113153c",
+        "trial/steps/s2/verifier/test-stdout.txt": "8f4fbec3bcc3d039fa82b4a93b47cbf1b43107edb39e275f2dbae7ef55ed61b4",
+        "trial/trial.log": "f660b4919d5f76616aa2c80672527698482a3ebeba36376bb68b03445817fee0"
       }
     },
     {

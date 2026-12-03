@@ -1,0 +1,132 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 49.569,
+  "num_turns": 28,
+  "cost_usd": 1.2823856000000002,
+  "usage": {
+    "input_tokens": 32,
+    "cache_creation_input_tokens": 109512,
+    "cache_read_input_tokens": 1552108,
+    "output_tokens": 4787,
+    "output_tokens_details": {
+      "thinking_tokens": 595
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 109512,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 319,
+        "cache_read_input_tokens": 121474,
+        "cache_creation_input_tokens": 387,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 387
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 32,
+      "outputTokens": 4787,
+      "cacheReadInputTokens": 1552108,
+      "cacheCreationInputTokens": 109512,
+      "webSearchRequests": 0,
+      "costUSD": 1.2823856000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 595,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 109512,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"soccer\"}",
+    "mcp__mail__mail_search {\"query\":\"plumber\"}",
+    "mcp__messages__messages_conversations {}",
+    "mcp__messages__messages_list {\"query\":\"\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-05-31T00:00:00-07:00\"}",
+    "mcp__contacts__contacts_list {\"query\":\"plumb\"}",
+    "mcp__mail__mail_search {\"query\":\"delgado\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__notes__notes_list {}",
+    "mcp__messages__messages_list {\"query\":\"Mosswood\",\"include_inactive\":true}",
+    "mcp__mail__mail_search {\"query\":\"Comets\",\"folder\":\"archive\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-06-01T00:00:00-07:00\",\"include_cancelled\":true}",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-14T17:00:00-07:00\",\"end\":\"2027-04-14T18:15:00-07:00\",\"time",
+    "mcp__chat__chat_send {\"text\":\"On it: adding Juno's Wednesday soccer practices (Apr 14–May 26, 5:00–6:15 at Mosswood) to your calendar now, th",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-21T17:00:00-07:00\",\"end\":\"2027-04-21T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-28T17:00:00-07:00\",\"end\":\"2027-04-28T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-05T17:00:00-07:00\",\"end\":\"2027-05-05T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-12T17:00:00-07:00\",\"end\":\"2027-05-12T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-19T17:00:00-07:00\",\"end\":\"2027-05-19T18:15:00-07:00\",\"time",
+    "mcp__chat__chat_send {\"text\":\"Quick update: 6 of 7 practices are on the calendar. Adding the last one (May 26), then emailing the plumber.\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-26T17:00:00-07:00\",\"end\":\"2027-05-26T18:15:00-07:00\",\"time",
+    "mcp__mail__mail_draft_create {\"to\":[\"office@delgadoplumbing.example\"],\"subject\":\"Re: Water heater replacement\",\"body\":\"Hi,\\n\\nThursday (4/8) at 10 AM",
+    "mcp__mail__mail_send {\"id\":\"draft-1\",\"expected_version\":{\"epoch\":2,\"revision\":1},\"request_id\":\"plumber-send\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Delgado Plumbing – water heater replacement\",\"start\":\"2027-04-08T10:00:00-07:00\",\"end\":\"2027-04-08T12:00:00-07",
+    "mcp__chat__chat_send {\"text\":\"Done, both items:\\n\\n1. Soccer: Juno's 7 Comets practices are on your calendar. They're Wednesdays 5:00–6:15 PM"
+  ],
+  "final_text": "I've done both things. Juno's spring soccer practices are on your calendar, and I emailed Delgado Plumbing that Thursday at 10 works.\n\n1. **Soccer:** I added all 7 Comets U10 practices. They're Wednesdays, 5:00–6:15 PM at Mosswood Park, from April 14 through May 26. None of them clash with anything already on your calendar. The calendar can't make repeating events, so each practice is its own entry.\n2. **Plumber:** I emailed Delgado Plumbing from your account confirming Thursday, April 8 at 10 AM for the water heater replacement. I also put it on your calendar for 10 AM to noon. They didn't say how long the job takes, so the two hours is my guess. Someone will need to be home to let them in.\n\nThere wasn't any small stuff that needed handling, so I didn't do anything else. Nothing else in your mail or messages needs you before the 19th."
+}

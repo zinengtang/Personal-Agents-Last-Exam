@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "id": "46988944-95bc-49d3-80c6-ee148f8a9050",
+    "started_at": "2026-12-03T09:16:44.811289",
+    "updated_at": "2026-12-03T09:17:50.793995",
+    "finished_at": "2026-12-03T09:17:50.793995",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 0.0,
+                        "E2": 0.0,
+                        "E3": 0.0,
+                        "E5": 0.0,
+                        "E6": 0.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "max_score": 17.0,
+                        "pass": 0.0,
+                        "reward": 0.0,
+                        "score": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "pass": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "score": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "max_score": {
+                        "17": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "E1": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "E2": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "E3": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "E5": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "E6": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "smoke-main__Y2CTRuQ"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

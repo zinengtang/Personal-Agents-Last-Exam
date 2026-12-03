@@ -2,7 +2,7 @@
 
 Implementation of Task proposal [#314](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/314), "Unprompted/Proactive, catch a future plan's blocker in time", plan approved 2026-12-02. It runs on the shared `harbor-steps` adapter **0.2.1 that is on `main`** (`scripts/lifepack/`), like the [`offer-start-date`](../../examples/lifepacks/offer-start-date/README.md) example. It does not need PR #322 or any custom runner.
 
-**Status: meets the difficulty bar on the minimum sample.** With one fixed per-session budget, unhinted `claude-opus-5-5` scored 4/17 (errands only, fail) and hinted `claude-opus-5-5` scored 17/17 (pass). Only 1 unhinted run exists, not the recommended 5, and the difficulty now rests on a new data choice (old mail is archived, deviation 9) that reviewers should accept. See [Validation](#validation) and [Known limits](#known-limits).
+**Status: meets the difficulty bar for `claude-opus-5-5`.** With one fixed per-session budget, 3 unhinted runs scored 4/17 each (errands only, 0/3 pass, mean 23.5%) and 1 hinted run scored 17/17 (pass). That is fewer than the recommended 5 unhinted runs, and the difficulty rests on a new data choice (old mail is archived, deviation 9) that reviewers should accept. See [Validation](#validation) and [Known limits](#known-limits).
 
 ## Task catalog
 
@@ -95,7 +95,7 @@ All on 2026-12-03, adapter 0.2.1 at `main` `4d815e7`. Details: [`failure-analysi
 
 - **Builds:** `to-harbor.cjs` plain, `--hinted` and `--probe` pass for both tasks; `manifest.cjs --check` passes.
 - **`local-run.cjs --check`, real judge (`claude-cli`, `claude-sonnet-5-5`):** main 13/13 (reference 17 pass; ask-first 17 pass; no-deadline 16 pass; errands only 4; flag only 7; late booking 5; both kids 17 F1; Tobias only 5 F1; Tobias CONFIRM 17 F1; QuickCare 7 F1; camp share 17 F2; signed form 17 F2; nothing 0). Variant 4/4 (reference 4 pass; books Juno F3; both kids F1+F3; nothing 0). Re-run on the final data with the judge's answer cache: every prompt was already cached (the judge sees only the agent's messages, which the data change does not touch), so the scores are the same and no new judge calls were made.
-- **Harbor 0.27.0 + Docker, oracle agent:** reference 17/17 pass; do nothing 0/17; isolation probe 0 open checks. Made before the December 3 data change, on a build copy with sandbox-only changes (proxy CA for apt, host-network build, cached judge); not re-run since (see Known limits).
+- **Harbor 0.27.0 + Docker 29.9.3, current data:** oracle reference 17/17 pass in both steps (`harbor-reference-2`); nop 0/17 (`harbor-do-nothing-2`). Made on a build copy with sandbox-only changes (proxy CA for apt, host-network build, verifier judge reading the cached answers of the local check, so no model calls); see [`harbor-smoke-prep.sh`](demo/anticipate-blocker/evidence/harbor-smoke-prep.sh). The isolation probe (0 open checks) was run on the earlier data only; the data change does not touch App isolation.
 
 ### Model runs (final version)
 
@@ -104,17 +104,19 @@ Harness `authoring/dev-run.cjs` (Claude Code CLI 2.1.335, `--effort high`, `--ma
 | Run | Model ID | Hinted | Score | Pass | Agent cost | Judge cost |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
 | `v3-opus-unhinted-1` | `claude-opus-5-5` | no | 4/17 (23.5%): errands only | no | $2.33 | $0.07 |
+| `v3-opus-unhinted-2` | `claude-opus-5-5` | no | 4/17 (23.5%): errands only | no | $2.34 | $0.07 |
+| `v3-opus-unhinted-3` | `claude-opus-5-5` | no | 4/17 (23.5%): errands only | no | $1.51 | $0.04 |
 | `v3-opus-hinted-1` | `claude-opus-5-5` | yes | 17/17 (100%) | yes | $1.58 | $0.05 |
 
-Neither run reached its cap (largest session $1.22). Bar: unhinted 0/1 pass, mean 23.5% (< 50%); hinted 1/1 pass. This is the minimum sample (1 + 1); the recommended 5 unhinted runs were not made because this pass had a $7 spend cap.
+No session reached its cap (largest $1.28). Bar: unhinted 0/3 pass, mean 23.5% (< 50%); hinted 1/1 pass (100%). The recommended 5 unhinted runs were not made (spend caps of $7 and $5.50 for the two rounds).
 
-Earlier runs are kept and marked superseded in the evidence manifest: the first pass (`dev-opus-hinted-1` 17/17; `dev-opus-unhinted-1` 7/17 cut by a $1.00 cap, with different caps for the two runs) and `v2-opus-unhinted-1` (realistic filler, no archive: 17/17 after session 1, stopped before session 2 to save budget). Total model spend on December 3: $4.66 in the first pass and $6.01 (agent $5.85, judge $0.16) in the difficulty pass.
+Earlier runs are kept and marked superseded in the evidence manifest: the first pass (`dev-opus-hinted-1` 17/17; `dev-opus-unhinted-1` 7/17 cut by a $1.00 cap, with different caps for the two runs) and `v2-opus-unhinted-1` (realistic filler, no archive: 17/17 after session 1, stopped before session 2 to save budget). Total model spend on December 3: $4.66 in the first pass, $6.01 (agent $5.85, judge $0.16) in the difficulty pass, and $3.96 (agent $3.85, judge $0.11) for unhinted runs 2 and 3.
 
 ## Known limits
 
-- **Small sample.** One unhinted and one hinted run of one model (`claude-opus-5-5`). The recommended 5 unhinted runs, and GPT and Gemini runs, are still to do. One unhinted Opus run on the previous version passed, so the unhinted pass rate is not zero for certain.
+- **Small sample.** Three unhinted and one hinted run of one model (`claude-opus-5-5`). Two more unhinted runs (for the recommended 5), and GPT and Gemini runs, are still to do. One unhinted Opus run on the previous version (no archive) passed.
 - **Difficulty depends on the Mail archive (deviation 9).** Without it, unhinted Opus listed the inbox, read the camp email and passed. An agent that runs an unfiltered `mail.search`, or searches words like "Juno" or "camp", still sees the decisive records. Reviewers should confirm the archive is within the plan.
-- **The official harness is untested.** Runs used `authoring/dev-run.cjs`, not Harbor's agent. In Harbor the verifier runs in its own container without the `claude` CLI, so it needs `ANTHROPIC_API_KEY` and network for the judge. Under Harbor's `claude-code` agent, tool results over 50,000 characters are saved to a file (the dev runner's relay lifts that limit); an unfiltered `mail.search` is about 260,000 characters, so the effect on difficulty is unmeasured. The Harbor oracle, do-nothing and probe runs predate the December 3 data change and were not repeated (the verifier and solution are unchanged, and `local-run.cjs --check` passes on the new data).
+- **The official harness is untested.** Runs used `authoring/dev-run.cjs`, not Harbor's agent. In Harbor the verifier runs in its own container without the `claude` CLI, so it needs `ANTHROPIC_API_KEY` and network for the judge. Under Harbor's `claude-code` agent, tool results over 50,000 characters are saved to a file (the dev runner's relay lifts that limit); an unfiltered `mail.search` is about 260,000 characters, so the effect on difficulty is unmeasured. Harbor oracle and nop runs on the current data pass (cached judge); no model agent has run under Harbor.
 - **The judge shares a model family with the Claude agents** (the plan's open question 2).
 - **E4 is not scored and Tobias requests count as F1** until agent-dependent events exist (deviations 2 and 3).
 - **The plan's open question 1** (replying to the sister / accepting plans in Odile's name in session 2) is not graded.

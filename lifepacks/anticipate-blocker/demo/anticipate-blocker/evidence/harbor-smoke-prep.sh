@@ -22,8 +22,8 @@ services:
     build:
       network: host
       args:
-        HTTPS_PROXY: http://127.0.0.1:34357
-        https_proxy: http://127.0.0.1:34357
+        HTTPS_PROXY: http://127.0.0.1:34357  # this sandbox's proxy port at the time (later runs: 40145)
+        https_proxy: http://127.0.0.1:34357  # this sandbox's proxy port at the time (later runs: 40145)
 """)
 t=open('task.toml').read(); a='[verifier]\nenvironment_mode = "separate"\n'; assert a in t
 t=t.replace(a, a+'# LOCAL SMOKE TEST ONLY: judge answers come from the cached development check; a cache miss fails the verifier.\nenv = { PALE_JUDGE_BACKEND = "cache-only", PALE_JUDGE_CACHE = "/tests/judge-cache.json" }\n',1)

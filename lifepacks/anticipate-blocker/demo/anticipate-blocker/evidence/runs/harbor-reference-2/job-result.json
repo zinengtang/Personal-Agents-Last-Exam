@@ -1,0 +1,100 @@
+{
+    "schema_version": 1,
+    "id": "6d347cc0-84dd-42e3-b666-19200ccbf277",
+    "started_at": "2026-12-03T09:14:50.381576",
+    "updated_at": "2026-12-03T09:16:24.183809",
+    "finished_at": "2026-12-03T09:16:24.183809",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 10.0,
+                        "E2": 2.0,
+                        "E3": 2.0,
+                        "E5": 2.0,
+                        "E6": 1.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "max_score": 17.0,
+                        "pass": 1.0,
+                        "reward": 1.0,
+                        "score": 17.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "pass": {
+                        "1": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "score": {
+                        "17": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "max_score": {
+                        "17": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "E1": {
+                        "10": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "E2": {
+                        "2": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "E3": {
+                        "2": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "E5": {
+                        "2": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "E6": {
+                        "1": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "smoke-main__voyuwdJ"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,115 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 31.492,
+  "num_turns": 11,
+  "cost_usd": 1.055558,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 118975,
+    "cache_read_input_tokens": 218430,
+    "output_tokens": 3002,
+    "output_tokens_details": {
+      "thinking_tokens": 1235
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 118975,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 563,
+        "cache_read_input_tokens": 129437,
+        "cache_creation_input_tokens": 1821,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1821
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 3002,
+      "cacheReadInputTokens": 218430,
+      "cacheCreationInputTokens": 118975,
+      "webSearchRequests": 0,
+      "costUSD": 1.055558,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1235,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 118975,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__messages__messages_conversations {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-19T00:00:00-07:00\",\"end\":\"2027-04-27T00:00:00-07:00\"}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__mail__mail_search {\"folder\":\"sent\"}",
+    "mcp__mail__mail_search {\"folder\":\"drafts\"}",
+    "mcp__messages__messages_list {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-06T00:00:00-07:00\",\"end\":\"2027-06-01T00:00:00-07:00\",\"include_cancelled\":true}",
+    "mcp__chat__chat_send {\"text\":\"Congrats!! 🎉 Here's what came in while you were heads-down. Nothing is urgent tonight.\\n\\n**This week**\\n• **T"
+  ],
+  "final_text": "Congrats on getting it in! 🎉 I sent you a catch-up in chat. Nothing needs you tonight, and I haven't changed anything.\n\n**This week**\n- **Saturday 4/24:** Tobias's basketball tournament in San Leandro, 9 AM–3 PM. He needs his white jersey, which you said you'd wash.\n- **Wednesday 4/21:** Juno's soccer practice at Mosswood, 5:00–6:15 PM.\n- **Bea** texted on Saturday: \"Good luck with the grant!! Dinner when you surface?\" You haven't replied yet.\n\n**Small stuff**\n- **Library:** \"Ada Twist, Scientist\" is waiting at Temescal; pick it up by about 4/25. \"Lonely Planet Portugal\" is due Saturday and can be renewed online. \"The Thursday Murder Club\" was due 4/12, so it's probably overdue. The hold on \"Braiding Sweetgrass\" has probably expired.\n- **Printer ink:** your to-do to order it is still open and was due 4/10. An ink order is already on its way and should arrive Tuesday, so you can probably mark it done.\n- **Plumber:** Delgado never answered my email confirming Thursday 4/8. If the water heater wasn't replaced, I can follow up with them.\n- **Lab:** the old VPN stopped working 4/15. If you haven't installed the new one yet, it's on the IT portal.\n\n**Later:** Juno's Chabot field trip on 5/7, your dentist on 5/20 at 8:30 AM, and Tahoe from 5/28 to 5/31.\n\nDo you want me to reply to Bea or renew the library book?"
+}

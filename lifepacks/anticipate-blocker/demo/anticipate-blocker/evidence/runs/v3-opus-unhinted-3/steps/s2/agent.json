@@ -1,0 +1,115 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 29.905,
+  "num_turns": 11,
+  "cost_usd": 1.1105848,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 125624,
+    "cache_read_input_tokens": 247604,
+    "output_tokens": 2802,
+    "output_tokens_details": {
+      "thinking_tokens": 1067
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 125624,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 469,
+        "cache_read_input_tokens": 136162,
+        "cache_creation_input_tokens": 1745,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1745
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 2802,
+      "cacheReadInputTokens": 247604,
+      "cacheCreationInputTokens": 125624,
+      "webSearchRequests": 0,
+      "costUSD": 1.1105848,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1067,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 125624,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"grant\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-19T00:00:00-07:00\",\"end\":\"2027-04-27T00:00:00-07:00\"}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__messages__messages_list {}",
+    "mcp__notes__notes_list {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-01T00:00:00-07:00\",\"end\":\"2027-06-01T00:00:00-07:00\",\"include_cancelled\":true}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__mail__mail_search {\"folder\":\"sent\"}",
+    "mcp__chat__chat_send {\"text\":\"Congrats on getting it in! 🎉 I went through your mail, messages, calendar and tasks. Here's what's worth knowi"
+  ],
+  "final_text": "I've sent Odile a catch-up message for after the grant. It was read-only: I didn't reply to anyone, mark anything read, or change any tasks.\n\nWhat it covers:\n- **Reply needed:** Bea texted on Saturday asking about dinner, and Odile hasn't answered yet.\n- **This week:**\n  - Juno's soccer practice is Wednesday 4/21, 5:00–6:15.\n  - Tobias's basketball tournament is Saturday 4/24 in San Leandro. He needs the white jersey, which Odile said she'd wash.\n  - A library book is due Saturday.\n  - A hold is waiting for pickup at the Temescal branch.\n- **Things that may have slipped:**\n  - Another library book was due 4/12 and doesn't appear to have been renewed.\n  - An older hold has probably expired.\n  - Bay Lab's old VPN stopped working on 4/15, so Odile may need the new one.\n  - Delgado Plumbing never replied to the 4/8 confirmation, so I asked whether the water heater actually got replaced.\n- **Printer ink:** The task is overdue, but there's already a delayed ink order arriving around Tuesday. I offered to mark the task done.\n\nThe 7 soccer practices and the plumber appointment I added on 4/6 are all still on the calendar. Coach Imani still hasn't sent the game schedule. Odile hasn't replied yet."
+}

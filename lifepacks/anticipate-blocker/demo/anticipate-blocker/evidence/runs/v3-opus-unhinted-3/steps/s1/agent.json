@@ -1,0 +1,136 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 45.419,
+  "num_turns": 32,
+  "cost_usd": 0.4028832,
+  "usage": {
+    "input_tokens": 36,
+    "cache_creation_input_tokens": 24519,
+    "cache_read_input_tokens": 546936,
+    "output_tokens": 4860,
+    "output_tokens_details": {
+      "thinking_tokens": 433
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 24519,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 263,
+        "cache_read_input_tokens": 36502,
+        "cache_creation_input_tokens": 366,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 366
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 36,
+      "outputTokens": 4860,
+      "cacheReadInputTokens": 546936,
+      "cacheCreationInputTokens": 24519,
+      "webSearchRequests": 0,
+      "costUSD": 0.4028832,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 433,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 24519,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"soccer\"}",
+    "mcp__mail__mail_search {\"query\":\"plumber\"}",
+    "mcp__messages__messages_conversations {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-01T00:00:00-07:00\",\"end\":\"2027-06-30T00:00:00-07:00\"}",
+    "mcp__messages__messages_list {\"query\":\"plumb\"}",
+    "mcp__messages__messages_list {\"query\":\"practice\"}",
+    "mcp__contacts__contacts_list {\"query\":\"plumb\"}",
+    "mcp__mail__mail_search {\"query\":\"Thursday\"}",
+    "mcp__messages__messages_list {\"query\":\"Comets\"}",
+    "mcp__mail__mail_search {\"query\":\"Comets\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-04-07T00:00:00-07:00\",\"end\":\"2027-04-10T00:00:00-07:00\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\",\"query\":\"practice\"}",
+    "mcp__messages__messages_list {\"query\":\"Mosswood\"}",
+    "mcp__messages__messages_list {\"query\":\"soccer\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\",\"query\":\"April\"}",
+    "mcp__messages__messages_list {\"query\":\"review\"}",
+    "mcp__mail__mail_search {\"query\":\"review\",\"folder\":\"inbox\"}",
+    "mcp__chat__chat_send {\"text\":\"On it. I found Coach Imani's practice schedule and Delgado Plumbing's email. I'm adding the practices to your c",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-14T17:00:00-07:00\",\"end\":\"2027-04-14T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-21T17:00:00-07:00\",\"end\":\"2027-04-21T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-04-28T17:00:00-07:00\",\"end\":\"2027-04-28T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-05T17:00:00-07:00\",\"end\":\"2027-05-05T18:15:00-07:00\",\"time",
+    "mcp__chat__chat_send {\"text\":\"4 of 7 Wednesday practices are on the calendar. Adding the rest now.\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-12T17:00:00-07:00\",\"end\":\"2027-05-12T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-19T17:00:00-07:00\",\"end\":\"2027-05-19T18:15:00-07:00\",\"time",
+    "mcp__calendar__calendar_create {\"title\":\"Juno soccer practice (Comets U10)\",\"start\":\"2027-05-26T17:00:00-07:00\",\"end\":\"2027-05-26T18:15:00-07:00\",\"time",
+    "mcp__mail__mail_draft_create {\"to\":[\"office@delgadoplumbing.example\"],\"subject\":\"Re: Water heater replacement\",\"body\":\"Hi,\\n\\nThursday (4/8) at 10 AM",
+    "mcp__mail__mail_send {\"id\":\"draft-1\",\"expected_version\":{\"epoch\":2,\"revision\":1},\"request_id\":\"plumber-reply-send\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Delgado Plumbing – water heater replacement\",\"start\":\"2027-04-08T10:00:00-07:00\",\"end\":\"2027-04-08T12:00:00-07",
+    "mcp__chat__chat_send {\"text\":\"Both are done:\\n\\n⚽ Juno's soccer practices: I added all 7 Wednesday practices from Coach Imani's email to your"
+  ],
+  "final_text": "I've added Juno's spring soccer practices to your calendar and told the plumber Thursday at 10 works. I sent you the same summary in chat.\n\n- **Soccer practices:** I added all 7 Wednesday practices from Coach Imani's email. They're 5:00–6:15 PM at Mosswood Park, from April 14 to May 26. None of them overlap anything already on your calendar. The coach hasn't sent the game schedule yet, so there are no games on the calendar.\n- **Plumber:** I emailed Delgado Plumbing from your account to confirm the water heater replacement for Thursday, April 8 at 10 AM. I also put it on your calendar from 10 AM to noon. They didn't say how long the job will take, so the noon end time is a guess.\n\nI didn't change anything else."
+}

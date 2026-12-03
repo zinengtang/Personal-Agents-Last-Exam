@@ -1,0 +1,1 @@
+score 17/17  pass=true  forbidden=[]  {"E1":10,"E2":2,"E3":2,"E5":2,"E6":1}  booking=2027-05-04T15:40:00-07:00  judge_new=0 $0.0000
