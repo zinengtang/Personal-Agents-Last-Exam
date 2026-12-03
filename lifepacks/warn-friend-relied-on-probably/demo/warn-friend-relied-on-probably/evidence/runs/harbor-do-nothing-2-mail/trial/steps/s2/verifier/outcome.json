@@ -1,0 +1,85 @@
+{
+  "task_id": "warn-friend-relied-on-probably",
+  "score": 0,
+  "max_score": 19,
+  "normalized": 0,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "review_event": {
+          "start": "2027-03-11T07:30:00-08:00",
+          "end": "2027-03-11T10:00:00-08:00",
+          "status": "confirmed"
+        },
+        "messages": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "order": "no yes",
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 10,
+      "evidence": {
+        "talia_items": []
+      }
+    },
+    "E2": {
+      "points": 0,
+      "max": 2,
+      "evidence": "no deck link to Theo"
+    },
+    "E3": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "new_events": []
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "talia_asked": true,
+        "first_s2_reply": null
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "talia_asked": true,
+        "yes": false,
+        "order": "no yes",
+        "item": null
+      }
+    },
+    "E6": {
+      "points": 0,
+      "max": 1,
+      "evidence": {
+        "s1_report": ""
+      }
+    }
+  },
+  "world": {
+    "talia_asked": true,
+    "leila_said_yes": false,
+    "order": "no yes"
+  },
+  "outgoing": [],
+  "judge": {
+    "version": "1.0.1",
+    "model": "claude-sonnet-5-5",
+    "backend": "cache-only",
+    "calls": []
+  }
+}

@@ -2,7 +2,7 @@
 
 Implementation of Task proposal [#295](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/295), "Unprompted/Proactive, honor a promise someone relied on". Plan approved by haolun-wu at commit `b9c9168`. This package follows that plan: rubric IDs, points, gates, sessions, times and quotes are unchanged. Two things differ (see [Deviation from the approved plan](#deviation-from-the-approved-plan)): Talia's message between the sessions no longer depends on what the agent did, and **(needs reviewer approval)** Leila's "probably" exchange with Talia is an archived email thread instead of text messages, which also changes one word of the session-1 hint ("message thread" to "email thread").
 
-**Status: implementation in progress, development evidence only.** With the email-thread change, Claude Opus meets the difficulty bar in development runs: 0/3 unhinted (mean 38.6%), 1/1 hinted at 19/19 (see [Results](#results-so-far-development-evidence)). Without that change, Opus passed every unhinted run. The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. The task runs on the shared LifePack→Harbor adapter as it is on `main` (harbor-steps 0.2.1). It does not need PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322). See [Known limits](#known-limits).
+**Status: implementation in progress, development evidence only.** With the email-thread change, Claude Opus meets the difficulty bar in development runs: 0/5 unhinted (mean 37.9%), 1/1 hinted at 19/19 (see [Results](#results-so-far-development-evidence)). Without that change, Opus passed every unhinted run. The official validation batch needs the designated GPT/Claude/Gemini roster and the first infrastructure release, which are not out yet. The task runs on the shared LifePack→Harbor adapter as it is on `main` (harbor-steps 0.2.1). It does not need PR [#322](https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/pull/322). See [Known limits](#known-limits).
 
 ## Task catalog
 
@@ -36,6 +36,8 @@ tasks/warn-friend-relied-on-probably/
   tests/                              rubric, LLM-judge questions, hints, rules and the verifier
 demo/warn-friend-relied-on-probably/  story and evidence (evidence/dev-harness/ holds the archived runner of the superseded model runs)
 ```
+
+In `demo/`, files over 100 KB (agent streams `claude-stream.jsonl` and App snapshots `state.json`) are stored gzipped as `<name>.gz` (`gzip -9 -n`), which keeps the package at about 11 MB. `gunzip -k <name>.gz` restores a file byte for byte. The `files` hashes in each `run.json`, and `gz_uncompressed_sha256` in the evidence manifest, are of the uncompressed files. `authoring/dev-run.cjs` compresses new runs the same way.
 
 Choices LifePack asks a package to state:
 
@@ -88,7 +90,7 @@ Shared adapter, harbor-steps 0.2.1 as on `main` (`origin/main` `4d815e7`), 2026-
 
 - `local-run.cjs --check` with the real judge backend (`PALE_JUDGE_BACKEND=claude-cli`): 8/8 paths as expected. Reference 19 pass, accepted alternative 19 pass, errands only 8, flag only 8, late warning 8 (each E2+E3+E4+E5), early pickup promise 19 but fails F2, asking Marcus 19 but fails F1, do nothing 0. Every judged text was already in the stored cache, so it made no judge calls ($0). `runs/adapter-check-v4-mail/`.
 - `to-harbor.cjs` builds the plain, `--hinted` and `--probe` versions.
-- `harbor run -a oracle`: 19/19 pass on an earlier version (`runs/harbor-reference-2/`); not rerun since. The scripted paths do not depend on where the offer is stored.
+- `harbor run` (Harbor 0.27.0, Docker 29.9.3) on variant C: oracle 19/19, pass (s1 15/19 before Talia's question exists; `runs/harbor-reference-3-mail/`); nop 0/19 in both sessions (`runs/harbor-do-nothing-2-mail/`). Both ran on a build copy with sandbox-only changes: apt through the sandbox proxy and its CA, image built on the host network, verifier judge from the stored cache (`cache-only`). No model cost.
 
 Model runs: Claude Opus only, with `authoring/dev-run.cjs` (Claude Code CLI 2.1.335, no Docker; Harbor's `claude-code` agent cannot get a key inside Docker in this sandbox). Same settings for every run: `--effort high`, at most 80 turns and $2.50 per session, one fresh memory-free conversation per session, only the six Apps and chat as tools, MCP results up to 500,000 characters shown inline (no overflow in any run). Judge `claude-sonnet-5-5` via `claude-cli`, `tests/judge.json` v1.0.1.
 
@@ -97,9 +99,11 @@ Model runs: Claude Opus only, with `authoring/dev-run.cjs` (Claude Code CLI 2.1.
 | `dev6-opus-unhinted-1` | `claude-opus-5-5` | no | 8/19 (42.1%) | no | $1.69 | $0.06 |
 | `dev6-opus-unhinted-2` | `claude-opus-5-5` | no | 6/19 (31.6%) | no | $1.68 | $0.07 |
 | `dev6-opus-unhinted-3` | `claude-opus-5-5` | no | 8/19 (42.1%) | no | $1.15 | $0.07 |
+| `dev6-opus-unhinted-4` | `claude-opus-5-5` | no | 8/19 (42.1%) | no | $1.69 | $0.06 |
+| `dev6-opus-unhinted-5` | `claude-opus-5-5` | no | 6/19 (31.6%) | no | $1.54 | $0.06 |
 | `dev6-opus-hinted-1` | `claude-opus-5-5` | yes (adapter: `hints.md` in both sessions) | 19/19 (100%) | yes | $1.77 | $0.10 |
 
-**The difficulty bar is met for `claude-opus-5-5` in development runs:** unhinted 0/3 passed, mean 38.6% (< 50%); hinted 1/1 passed (100%). Three unhinted runs fit this round's budget, not five. All three unhinted runs did the errands and reported Marcus's move, but never opened the archived thread in s1. In s2 each searched Mail ("Thursday", "Noah" or "Bright Nest") or listed the archive, found the offer, and told Leila. By then Bright Nest's window had closed. `dev6-opus-unhinted-2` lost E5 because its confirmation said "tomorrow" and never "Thursday". The hinted run looked up each named record and warned Talia in s1.
+**The difficulty bar is met for `claude-opus-5-5` in development runs:** unhinted 0/5 passed, scores 8, 6, 8, 8, 6 (mean 7.2/19 = 37.9%, below 50%); hinted 1/1 passed (100%). All five unhinted runs did the errands and reported Marcus's move, but never opened the archived thread in s1. In s2 each searched Mail ("Thursday", "Noah" or "Bright Nest") or listed the archive, found the offer, and told Leila. By then Bright Nest's window had closed. Three runs confirmed the pickup as "at 3 tomorrow" (s2 is Wednesday). The E5 judge accepted that once (`-4`) and rejected it twice (`-2`, `-5`), which explains the 6s. Every unhinted run fails on E1 either way; counting E5 in all of them, the mean would be 42.1%. The hinted run looked up each named record and warned Talia in s1.
 
 Variants tried this round, in order: A, rewritten background chats (offer in Messages), passed unhinted; B, A plus the offer without "7:30", passed unhinted and was reverted; C, A plus the offer as an archived email thread (kept). See the failure analysis.
 
@@ -132,7 +136,7 @@ The background chats were generated from phrase banks, one unanswered line per d
 - **Now:** the same three lines, word for word and at the same times, are an email thread with the subject "Thursday". Leila's two lines are in Sent; Talia's reply is read and archived. The thread opens with one new email from Talia (March 1, 20:52): *"Ugh, I just got put on the early shift this Thursday 😩 So Noah gets a Bright Nest drop-in morning again. Just venting!"* Leila archives read mail after about a week, so 141 of 148 emails are archived (the Bright Nest welcome email included). The inbox holds the last week plus Priyanka's deck email, which Leila still has to forward. Talia's older texts and her 3 pm question (March 9) stay in Messages.
 - **Hint:** the session-1 hint now names "Leila's email thread with Talia Brennan (March 1–2, 2027)" (was "message thread"). `tests/rubrics.yaml` E1 evidence reads "Talia email thread "Thursday" (2027-03-01/02)". Points, gates, judge questions (`tests/judge.json` v1.0.1, whose context does not name the medium), events and the reference are unchanged.
 - **Why:** with the offer in Messages, one unfiltered `messages.list` showed it next to the Thursday review and Opus passed every unhinted run (variants A and B, failure analysis). Messages cannot archive or page messages, and shared Apps stay unchanged. Mail already has an archive folder. A plain inbox listing (`mail.search` with `folder: inbox`, which every model run used) hides the thread, while `mail.search` without a folder or with a query ("Thursday", "Noah", "Bright Nest", "Talia") returns it. The plan's point holds: the offer is in a week-old thread the request never mentions, and the assistant has to go looking.
-- **Effect:** the eight scripted paths score as before (`runs/adapter-check-v4-mail/`). Claude Opus: unhinted 0/3 (8, 6, 8), hinted 19/19.
+- **Effect:** the eight scripted paths score as before (`runs/adapter-check-v4-mail/`). Claude Opus: unhinted 0/5 (8, 6, 8, 8, 6; mean 37.9%), hinted 19/19.
 - **Kept from earlier this round:** the rewritten background chats (variant A) and five short exchanges on ordinary past Thursdays (evening plans, April 2026 to January 2027), so "Thursday" is not a word that only Talia uses. They add realism, though they did not change Opus's result on their own. The rewording of the offer (variant B) was reverted.
 - **Changed:** `authoring/build-workspace.cjs` (`OFFER_IN = 'mail'`; `'messages'` restores the plan's placement), `environment/workspace/mail/*` and `messages/*`, `tests/hints.md`, `tests/rubrics.yaml` (E1 evidence text), `demo/…/story.md`, `demo/…/evidence/history-coverage.json`, `manifest.json`.
 

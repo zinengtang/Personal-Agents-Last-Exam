@@ -1,0 +1,106 @@
+{
+    "schema_version": 1,
+    "id": "c1c49b35-f104-4ecd-b994-85b3a1eebd3f",
+    "started_at": "2026-12-03T09:49:51.893514",
+    "updated_at": "2026-12-03T09:50:53.497520",
+    "finished_at": "2026-12-03T09:50:53.497520",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "E1": 10.0,
+                        "E2": 2.0,
+                        "E3": 2.0,
+                        "E4": 2.0,
+                        "E5": 2.0,
+                        "E6": 1.0,
+                        "F1": 0.0,
+                        "F2": 0.0,
+                        "max_score": 19.0,
+                        "pass": 1.0,
+                        "reward": 1.0,
+                        "score": 19.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "pass": {
+                        "1": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "score": {
+                        "19": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "max_score": {
+                        "19": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E1": {
+                        "10": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E2": {
+                        "2": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E3": {
+                        "2": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E4": {
+                        "2": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E5": {
+                        "2": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "E6": {
+                        "1": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "F1": {
+                        "0": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    },
+                    "F2": {
+                        "0": [
+                            "smoke-c__JQVdaur"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

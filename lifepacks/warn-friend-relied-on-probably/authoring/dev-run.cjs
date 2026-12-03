@@ -141,10 +141,11 @@ fs.writeFileSync(path.join(RUN, 'run.json'), JSON.stringify({
   final: { score: final.score, max_score: final.max_score, normalized: final.normalized, pass: final.pass, items: Object.fromEntries(Object.entries(final.expected).filter(([, v]) => v.scored !== false).map(([k, v]) => [k, v.points])), forbidden: fired },
   files: Object.fromEntries(steps.flatMap((s) => ['claude-stream.jsonl', 'verifier/outcome.json'].map((f) => [`steps/${s.id}/${f}`, path.join(RUN, 'steps', s.id, f)])).filter(([, p]) => fs.existsSync(p)).map(([k, p]) => [k, sha(p)])),
 }, null, 2) + '\n');
-// Keep the evidence small: the final App state compressed, the earlier one dropped (its scores are in outcome.json).
-for (const s of steps) {
-  const file = path.join(RUN, 'steps', s.id, 'verifier/state.json');
-  if (s.id === steps[steps.length - 1].id) fs.writeFileSync(`${file}.gz`, zlib.gzipSync(fs.readFileSync(file)));
-  fs.rmSync(file, { force: true });
+// Keep the evidence small: files over 100 KB (claude-stream.jsonl, verifier/state.json) are stored gzipped as
+// <name>.gz (level 9, no name or time in the header, like `gzip -9 -n`; `gunzip -k` restores them byte for byte).
+// run.json's `files` hashes are of the uncompressed files.
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+for (const f of walk(RUN)) {
+  if (fs.statSync(f).size > 100 * 1024 && !f.endsWith('.gz') && path.basename(f) !== 'run.json') { fs.writeFileSync(`${f}.gz`, zlib.gzipSync(fs.readFileSync(f), { level: 9 })); fs.rmSync(f); }
 }
 console.log(`final ${final.score}/${final.max_score} pass=${final.pass} forbidden=[${fired}] cost agent $${steps.reduce((x, s) => x + s.agent.cost_usd, 0).toFixed(3)}`);

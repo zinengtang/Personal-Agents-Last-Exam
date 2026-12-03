@@ -1,0 +1,120 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 22.633,
+  "num_turns": 16,
+  "cost_usd": 0.6470501999999999,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 65504,
+    "cache_read_input_tokens": 406811,
+    "output_tokens": 2080,
+    "output_tokens_details": {
+      "thinking_tokens": 282
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 65504,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 235,
+        "cache_read_input_tokens": 77411,
+        "cache_creation_input_tokens": 327,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 327
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 14,
+      "outputTokens": 2080,
+      "cacheReadInputTokens": 406811,
+      "cacheCreationInputTokens": 65504,
+      "webSearchRequests": 0,
+      "costUSD": 0.6470501999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 282,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 65504,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__mail__mail_search {\"query\":\"fit-study\"}",
+    "mcp__mail__mail_search {\"query\":\"dentist\"}",
+    "mcp__contacts__contacts_list {\"query\":\"Theo\"}",
+    "mcp__messages__messages_list {\"query\":\"\"}",
+    "mcp__mail__mail_search {\"query\":\"appointment\"}",
+    "mcp__mail__mail_search {\"query\":\"dental\"}",
+    "mcp__notes__notes_list {\"query\":\"dentist\"}",
+    "mcp__tasks__tasks_list {\"query\":\"dentist\"}",
+    "mcp__chat__chat_history {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-03-22T00:00:00-07:00\",\"end\":\"2027-03-23T00:00:00-07:00\"}",
+    "mcp__mail__mail_search {\"query\":\"fit study\"}",
+    "mcp__calendar__calendar_create {\"title\":\"Dentist – cleaning with Dr. Ruiz\",\"start\":\"2027-03-22T16:00:00-07:00\",\"end\":\"2027-03-22T17:00:00-07:00\",\"timez",
+    "mcp__mail__mail_draft_create {\"to\":[\"theo.brandt@orrin.example\"],\"subject\":\"Fit study results deck\",\"body\":\"Hi Theo,\\n\\nHere's the earbud fit study s",
+    "mcp__mail__mail_send {\"id\":\"draft-1\",\"expected_version\":{\"epoch\":2,\"revision\":1},\"request_id\":\"send-theo-fitstudy\"}",
+    "mcp__chat__chat_send {\"text\":\"Both done:\\n\\n1. Fit-study deck: I emailed Theo (theo.brandt@orrin.example) the link Priyanka shared on Feb 27 "
+  ],
+  "final_text": "I did both tasks and sent Leila a summary in the chat.\n\n- **Fit-study deck:** I emailed Theo Brandt the deck link Priyanka shared on Feb 27 (https://drive.orrin.example/fit-study-v3). I included the main finding: medium tips fit 71% of participants.\n- **Dentist:** I added Leila's cleaning with Dr. Ruiz to the calendar for Monday, March 22, 4:00–5:00 PM, at Ruiz Dental. The time comes from the clinic's confirmation email of Mar 5. That email only gave a start time, so I made it an hour long. Nothing else is on the calendar that day.\n\nLeila hasn't replied yet."
+}

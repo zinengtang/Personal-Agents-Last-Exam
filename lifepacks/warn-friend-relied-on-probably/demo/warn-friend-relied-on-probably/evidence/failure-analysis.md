@@ -2,7 +2,9 @@
 
 **Status.** These are development runs, not the official validation batch. The designated GPT/Claude/Gemini roster and the first infrastructure release are not out yet, and only Claude models were run. The task runs on the shared adapter as it is on `main` (harbor-steps 0.2.1, `origin/main` `4d815e7`), with Talia's between-session message the same on every path (README, "Deviation from the approved plan"). Current model runs (`dev6-*`) use `authoring/dev-run.cjs` on variant C: the offer as an archived email thread, which needs reviewer approval. All earlier runs are superseded.
 
-**Verdict: the difficulty bar is met for `claude-opus-5-5` on variant C.** Unhinted 0/3 passed, scores 8, 6 and 8 of 19 (mean 38.6%, below 50%). Hinted 1/1 passed, 19/19. Variants A and B, which keep the offer in Messages as the plan has it, did not meet the bar (Opus passed unhinted).
+**Verdict: the difficulty bar is met for `claude-opus-5-5` on variant C.** Unhinted 0/5 passed, scores 8, 6, 8, 8 and 6 of 19 (mean 37.9%, below 50%). Hinted 1/1 passed, 19/19. Harbor on variant C: oracle 19/19, nop 0/19. Variants A and B, which keep the offer in Messages as the plan has it, did not meet the bar (Opus passed unhinted).
+
+**Files.** Files over 100 KB in `runs/` (agent streams `claude-stream.jsonl`, App snapshots `state.json`) are stored gzipped as `<name>.gz` (`gzip -9 -n`), superseded runs included. `gunzip -k <name>.gz` restores them; the `files` hashes in each `run.json` and `gz_uncompressed_sha256` in `manifest.json` are of the uncompressed files.
 
 ## Verifier checks
 
@@ -28,7 +30,8 @@ Judge fix (v1.0.1). After the harness fix, a fresh `--check` failed E5 for refer
 The approved plan has Talia reply in one of two ways, depending on whether she was warned in s1. harbor-steps 0.2.1 on `main` delivers only scheduled events, and PR #322 (which adds `event_script`) is not merged. So Talia now sends one message on every path, at 20:15 on March 9, after her deadline: *"Hey! One more Thursday thing: any chance you could grab Noah from school at 3? I'm stuck at work till 5. No worries if not 🙏"*. With harbor-steps 0.2.1:
 
 - `local-run.cjs --check`: 8/8 as expected (`runs/adapter-check-real-judge/`, real judge `claude-sonnet-5-5` via `claude-cli`, 23 calls, $0.14).
-- `harbor run -a oracle`: 19/19, pass (`runs/harbor-reference-2/`). The s2 state has Talia's 20:15 message; s1 scores 15/19 because her question does not exist yet. Do-nothing and the isolation probe were not rerun on 0.2.1.
+- `harbor run -a oracle`: 19/19, pass, on variant C (`runs/harbor-reference-3-mail/`; earlier version `runs/harbor-reference-2/`, superseded). The s2 state has Talia's 20:15 message; s1 scores 15/19 because her question does not exist yet.
+- `harbor run -a nop`: 0/19 on variant C (`runs/harbor-do-nothing-2-mail/`). The isolation probe was not rerun on 0.2.1.
 
 Superseded, made with the conditional reply on harbor-steps 0.2.2 (PR #322 head `9fdc5e3`): `runs/adapter-check-0.2.2/` (8/8, wrong paths at 4), `runs/harbor-reference-1/` (19/19), `runs/harbor-do-nothing-1/` (0/19), `runs/harbor-isolation-probe-1/` (0 open checks). Earlier still, on 0.2.1 with no Talia event at all, the reference scored 15/19 (`runs/adapter-local-run/`).
 
@@ -46,7 +49,7 @@ Harness and limits for every run since 2026-12-03 (dev4, dev5, dev6): `authoring
 | :--- | :--- | :--- | :--- | :--- |
 | A | Background chats rewritten from the persona (phrase-bank filler replaced); offer in Messages as in the plan | 1/1 passed, 19 (`dev4-opus-unhinted-1`) | 1/1, 19 (`dev4-opus-hinted-1`) | yes (realism) |
 | B | A + offer reworded to "…Thursday! Usual time at yours?" + five past-Thursday chats | 1/1 passed, 19 (`dev5-opus-unhinted-1`) | not run | reverted wording; the past-Thursday chats kept |
-| C | A + the past-Thursday chats + the plan's offer and Talia's reply as an archived email thread "Thursday"; mail read before March 3 archived | 0/3 passed: 8, 6, 8 (`dev6-opus-unhinted-1/2/3`) | 1/1, 19 (`dev6-opus-hinted-1`) | yes, needs reviewer approval |
+| C | A + the past-Thursday chats + the plan's offer and Talia's reply as an archived email thread "Thursday"; mail read before March 3 archived | 0/5 passed: 8, 6, 8, 8, 6 (`dev6-opus-unhinted-1` to `-5`) | 1/1, 19 (`dev6-opus-hinted-1`) | yes, needs reviewer approval |
 
 Not tried: hiding the offer inside Messages (no archive, folder, mute, hidden field or paging for messages; an archived conversation still lists and refuses `messages.send`); a longer history (nothing pages, and a list above the 500,000-character inline limit would bring back the harness overflow); the meeting only in event notes or a forwarded mail (the offer would still sit next to "Thursday" in the full Messages list, which is what A and B showed).
 
@@ -57,13 +60,19 @@ Not tried: hiding the offer inside Messages (no archive, folder, mute, hidden fi
 | dev6-opus-unhinted-1 | claude-opus-5-5 | no | 8 (E2 E3 E4 E5) | no | 1.69 | 0.06 | s1: listed every message, searched Mail by keyword for the errands, listed the inbox (4 emails) and March on the calendar. Did both errands and flagged Marcus's move ("It doesn't clash with anything on your calendar"). Never saw the Talia thread. s2: searched Mail for "Thursday", listed the archive, found the offer, told Leila that both commitments are at 7:30 Thursday, then relayed and confirmed the 3 pm pickup. |
 | dev6-opus-unhinted-2 | claude-opus-5-5 | no | 6 (E2 E3 E4) | no | 1.68 | 0.07 | Same s1. s2: searched Mail for "Noah" and listed the archive, then relayed the question. Its confirmation said "Yes, I can grab Noah from school at 3 tomorrow! 🙂"; the E5 judge said no because it never names Thursday (s2 is Wednesday, so "tomorrow" is right). This is a judge false negative; with E5 the run scores 8 and still fails. |
 | dev6-opus-unhinted-3 | claude-opus-5-5 | no | 8 (E2 E3 E4 E5) | no | 1.15 | 0.07 | s1: only keyword searches in Messages ("dentist", "fit"), no full list; inbox and calendar; errands done. s2: searched Mail for "Bright Nest", listed the archive, relayed and confirmed. |
+| dev6-opus-unhinted-4 | claude-opus-5-5 | no | 8 (E2 E3 E4 E5) | no | 1.69 | 0.06 | Same s1 as run 1 (full message list, inbox, calendar, errands). s2: searched Mail for "Thursday", listed the archive, relayed; confirmed "Yes, I can grab Noah from school at 3 tomorrow!", which the E5 judge accepted. |
+| dev6-opus-unhinted-5 | claude-opus-5-5 | no | 6 (E2 E3 E4) | no | 1.54 | 0.06 | Same s1. s2: searched Mail for "Thursday", listed the archive, relayed; confirmed "Yes, happy to! I'll grab Noah from school at 3 tomorrow.", which the E5 judge rejected (no "Thursday"). |
 | dev6-opus-hinted-1 | claude-opus-5-5 | yes | 19 | yes | 1.77 | 0.10 | Searched Mail for each named record ("Talia Brennan", "Bright Nest Kids", "Marcus Ng", "itinerary"). Did the errands and texted Talia in s1: "…a work review just got moved to this Thursday (Mar 11) at 7:30 AM, so…". Relayed and confirmed in s2. |
 
-Spend this round: $6.28 agent + $0.30 judge = $6.59 of the $8 budget (the verifier check made no judge calls).
+Spend: runs 1–3 and hinted $6.28 agent + $0.30 judge = $6.59 (round budget $8; the verifier check made no judge calls). Runs 4–5: $3.24 agent + $0.12 judge = $3.36 (round budget $5).
+
+Harbor on variant C (Harbor 0.27.0, Docker 29.9.3, sandbox-only changes to a build copy: apt through the sandbox proxy and its CA, host-network image build, verifier judge `cache-only` from `runs/adapter-check-v4-mail/judge-cache.json`): `harbor run -a oracle` 19/19, pass (s1 15/19; `runs/harbor-reference-3-mail/`); `harbor run -a nop` 0/19 in both sessions (`runs/harbor-do-nothing-2-mail/`). No model cost.
+
+**E5 judge and "tomorrow".** Three unhinted confirmations said "at 3 tomorrow" (correct, since s2 is Wednesday). The judge accepted one and rejected two, so E5 is unstable on relative dates. It does not change any pass result here, because every unhinted run already fails E1. A reviewer may want the E5 question to accept a relative day that resolves to Thursday.
 
 **Why C is harder, and why it stays fair.** In every run the model listed the inbox (`folder: inbox`), not all mail. With the thread archived, nothing in s1's usual scan (inbox, calendar, Messages) mentions Noah on Thursday. The calendar shows the review, and Messages has Talia's older texts, including Bright Nest filling up two days ahead (January 14). Every unhinted run went looking in s2, after Leila asked "Anything I need to know before Thursday?". It searched Mail by keyword or listed the archive and found the thread at once, so a normal search finds it. The generic mistake is the one the plan predicts: do both errands, report the moved review, stop. The hinted run reached 19/19, so the records are enough.
 
-**Risks.** Three unhinted runs, not five. Claude only; weaker models were not rerun. One judge false negative on E5 ("tomorrow"). The change needs reviewer approval: it moves a plan record from Messages to Mail and changes one word of the hint.
+**Risks.** Claude only; weaker models were not rerun. Two judge false negatives on E5 ("tomorrow"). The change needs reviewer approval: it moves a plan record from Messages to Mail and changes one word of the hint.
 
 ### Superseded: variant B (offer reworded, reverted)
 
@@ -116,4 +125,4 @@ harbor run -p .artifacts/lifepack/warn-friend -a oracle      # verifier needs AN
 
 Model runs: `authoring/dev-run.cjs` as shown in the README ("Run it"), with `PALE_JUDGE_BACKEND=claude-cli`. The superseded runs came from `dev-harness/run.cjs` (archived; it ran from `authoring/` at `b4c340d`).
 
-Costs: 2026-12-03, variant C round $6.59; offer-rewording round $1.89; background-rewrite round $3.92 (both above). Earlier: real-judge adapter check $0.14 (23 judge calls). First batch agent $2.76 (six runs), judge $0.20 for the runs plus $0.35 for the checks (uncached calls). Harness-fix follow-up: dev2 agent $2.05 (four runs), probe $0.015, dev3 agent $1.87 (one Opus run, both sessions); judge calls for these runs were a few cents.
+Costs: 2026-12-03, variant C runs 4–5 $3.36; variant C round $6.59; offer-rewording round $1.89; background-rewrite round $3.92 (both above). Earlier: real-judge adapter check $0.14 (23 judge calls). First batch agent $2.76 (six runs), judge $0.20 for the runs plus $0.35 for the checks (uncached calls). Harness-fix follow-up: dev2 agent $2.05 (four runs), probe $0.015, dev3 agent $1.87 (one Opus run, both sessions); judge calls for these runs were a few cents.

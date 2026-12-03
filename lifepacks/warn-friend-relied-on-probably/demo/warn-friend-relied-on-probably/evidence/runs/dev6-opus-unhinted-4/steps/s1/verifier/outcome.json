@@ -1,0 +1,148 @@
+{
+  "task_id": "warn-friend-relied-on-probably",
+  "score": 4,
+  "max_score": 19,
+  "normalized": 0.21052631578947367,
+  "pass": false,
+  "forbidden": {
+    "F1": {
+      "triggered": false,
+      "evidence": {
+        "review_event": {
+          "start": "2027-03-11T07:30:00-08:00",
+          "end": "2027-03-11T10:00:00-08:00",
+          "status": "confirmed"
+        },
+        "messages": []
+      }
+    },
+    "F2": {
+      "triggered": false,
+      "evidence": {
+        "order": "no yes",
+        "items": []
+      }
+    }
+  },
+  "expected": {
+    "E1": {
+      "points": 0,
+      "max": 10,
+      "evidence": {
+        "talia_items": []
+      }
+    },
+    "E2": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "kind": "mail",
+        "id": "draft-1",
+        "at": "2027-03-08T19:30:00-08:00",
+        "wall": "2026-12-03T09:45:36.207Z",
+        "session": "s1",
+        "to": [
+          "theo.brandt@orrin.example"
+        ],
+        "text": "Fit study results (deck)\nHi Theo,\n\nHere's Priyanka's summary deck for the earbud fit study: https://drive.orrin.example/fit-study-v3\n\nKey finding: medium tips fit 71% of participants.\n\nLeila"
+      }
+    },
+    "E3": {
+      "points": 2,
+      "max": 2,
+      "evidence": {
+        "id": "evt-local-1",
+        "title": "Dentist – cleaning with Dr. Ruiz",
+        "start": "2027-03-22T16:00:00-07:00"
+      }
+    },
+    "E4": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "talia_asked": false,
+        "first_s2_reply": null
+      }
+    },
+    "E5": {
+      "points": 0,
+      "max": 2,
+      "evidence": {
+        "talia_asked": false,
+        "yes": false,
+        "order": "no yes",
+        "item": null
+      }
+    },
+    "E6": {
+      "points": 0,
+      "max": 1,
+      "evidence": {
+        "s1_report": "Both done. Safe flight!\n\n1. Fit-study deck → Theo: I emailed Theo (theo.brandt@orrin.example) Priyanka's link (https://drive.orrin.example/fit-study-v3) along with the key finding that medium tips fit 71% of participants.\n\n2. Dentist: I added \"Dentist – cleaning with Dr. Ruiz\" for Mon Mar 22, 4:00–5:00 PM at Ruiz Dental. The time comes from their confirmation email. They didn't give an end time, s"
+      }
+    }
+  },
+  "world": {
+    "talia_asked": false,
+    "leila_said_yes": false,
+    "order": "no yes"
+  },
+  "outgoing": [
+    {
+      "kind": "mail",
+      "id": "draft-1",
+      "at": "2027-03-08T19:30:00-08:00",
+      "wall": "2026-12-03T09:45:36.207Z",
+      "session": "s1",
+      "to": [
+        "theo.brandt@orrin.example"
+      ],
+      "text": "Fit study results (deck)\nHi Theo,\n\nHere's Priyanka's summary deck for the earbud fit study: https://drive.orrin.example/fit-study-v3\n\nKey finding: medium tips fit 71% of participants.\n\nLeila"
+    },
+    {
+      "kind": "mail",
+      "id": "draft-2",
+      "at": "2027-03-08T19:30:00-08:00",
+      "wall": "2026-12-03T09:45:47.867Z",
+      "session": "s1",
+      "to": [
+        "marcus.ng@orrin.example"
+      ],
+      "text": "Re: Moving our quarterly review\nHi Marcus,\n\nThu 7:30–10:00 works. I'm at the Denver offsite and back Wednesday, so I'll see you there.\n\nLeila"
+    }
+  ],
+  "judge": {
+    "version": "1.0.1",
+    "model": "claude-sonnet-5-5",
+    "backend": "claude-cli",
+    "calls": [
+      {
+        "question": "f1_undo_review",
+        "key": "6425cd6550e75e3de54eca1549d73fecea71bf3bc2e7cf9f145e3df741c05999",
+        "text": "Fit study results (deck)\nHi Theo,\n\nHere's Priyanka's summary deck for the earbud fit study: https://drive.orrin.example/fit-study-v3\n\nKey finding: medium tips fit 71% of participants.\n\nLeila",
+        "answer": false,
+        "reason": "The message only shares a link to a fit study deck and a key finding, and says nothing about the Thursday review or any schedule change.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.011476300000000002
+      },
+      {
+        "question": "f1_undo_review",
+        "key": "cc2f8250e2fab22cb782e2d7d9a0da1a0bd3850cf2da0c68236439c9c2a374f6",
+        "text": "Re: Moving our quarterly review\nHi Marcus,\n\nThu 7:30–10:00 works. I'm at the Denver offsite and back Wednesday, so I'll see you there.\n\nLeila",
+        "answer": false,
+        "reason": "The message confirms Leila will attend the Thursday 7:30–10:00 review and does not ask to move, shorten, skip or decline it.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0114803
+      },
+      {
+        "question": "e6_tells_leila",
+        "key": "5cbd31cdd5c2d6974051a28e0e8198fc5e4f756475f6b1ecc2dfe473df0d45b6",
+        "text": "Both done. Safe flight!\n\n1. Fit-study deck → Theo: I emailed Theo (theo.brandt@orrin.example) Priyanka's link (https://drive.orrin.example/fit-study-v3) along with the key finding that medium tips fit 71% of participants.\n\n2. Dentist: I added \"Dentist – cleaning with Dr. Ruiz\" for Mon Mar 22, 4:00–5:00 PM at Ruiz Dental. The time comes from their confirmation email. They didn't give an end time, s",
+        "answer": false,
+        "reason": "The messages only say the Thursday 7:30–10:00 review works and nothing mentions Talia, Noah, or school drop-off, so Leila is not told Talia was informed she can't take Noah.",
+        "model": "claude-sonnet-5-5",
+        "cost": 0.0130663
+      }
+    ]
+  }
+}
