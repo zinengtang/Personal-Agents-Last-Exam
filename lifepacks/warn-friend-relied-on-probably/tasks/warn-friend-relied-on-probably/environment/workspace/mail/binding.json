@@ -111,10 +111,6 @@
   ],
   "objects": {
     "mail": [
-      "mail-0007",
-      "mail-0008",
-      "mail-0009",
-      "mail-0010",
       "mail-0011",
       "mail-0012",
       "mail-0013",
@@ -203,8 +199,8 @@
       "mail-0096",
       "mail-0097",
       "mail-0098",
-      "mail-0001",
       "mail-0099",
+      "mail-0001",
       "mail-0100",
       "mail-0101",
       "mail-0102",
@@ -255,10 +251,14 @@
       "mail-0147",
       "mail-0148",
       "mail-0002",
+      "mail-0006",
+      "mail-0007",
+      "mail-0008",
+      "mail-0009",
       "mail-0003",
       "mail-0004",
       "mail-0005",
-      "mail-0006",
+      "mail-0010",
       "mail-evt-bank"
     ]
   }

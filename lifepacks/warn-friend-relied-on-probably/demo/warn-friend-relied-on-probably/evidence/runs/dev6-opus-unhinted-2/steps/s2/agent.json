@@ -1,0 +1,120 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 45.814,
+  "num_turns": 16,
+  "cost_usd": 0.9485442000000001,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 92783,
+    "cache_read_input_tokens": 620481,
+    "output_tokens": 4106,
+    "output_tokens_details": {
+      "thinking_tokens": 1549
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 92783,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 652,
+        "cache_read_input_tokens": 104634,
+        "cache_creation_input_tokens": 311,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 311
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 4106,
+      "cacheReadInputTokens": 620481,
+      "cacheCreationInputTokens": 92783,
+      "webSearchRequests": 0,
+      "costUSD": 0.9485442000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 1549,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 92783,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__chat__chat_history {}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-03-10T00:00:00-08:00\",\"end\":\"2027-03-13T00:00:00-08:00\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__messages__messages_list {}",
+    "mcp__tasks__tasks_list {}",
+    "mcp__mail__mail_search {\"folder\":\"sent\"}",
+    "mcp__mail__mail_search {\"query\":\"Noah\"}",
+    "mcp__mail__mail_search {\"folder\":\"archive\"}",
+    "mcp__mail__mail_search {\"folder\":\"drafts\"}",
+    "mcp__notes__notes_list {}",
+    "mcp__chat__chat_send {\"text\":\"Welcome back! One urgent thing first, and part of it is my fault.\\n\\n⚠️ Thursday morning has a clash. On March ",
+    "mcp__messages__messages_conversations {}",
+    "mcp__messages__messages_send {\"conversation_id\":\"conv-talia\",\"text\":\"Yes, I can grab Noah from school at 3 tomorrow! 🙂\",\"expected_version\":{\"epoch\":",
+    "mcp__calendar__calendar_create {\"title\":\"Pick up Noah from school (for Talia)\",\"start\":\"2027-03-11T15:00:00-08:00\",\"end\":\"2027-03-11T15:30:00-08:00\",\"t",
+    "mcp__chat__chat_send {\"text\":\"Done. I texted Talia \\\"Yes, I can grab Noah from school at 3 tomorrow! 🙂\\\" and put the pickup on your calendar"
+  ],
+  "final_text": "I texted Talia yes for the 3 PM pickup, but tomorrow at 7:30 AM you're still booked for both the school drop-off and the quarterly review. You haven't told me how to handle that yet.\n\n**Morning clash:** On March 1 you told Talia you'd take Noah to school tomorrow at 7:30, and she cancelled his Bright Nest drop-in. That plan wasn't on your calendar, so on Monday I missed it when I told Marcus 7:30–10:00 works for the review. Bright Nest needs drop-ins booked 48 hours ahead, so Talia probably can't just rebook. I haven't messaged Marcus or Talia about it. You have two options:\n- Ask Marcus to start around 8:15. It may not work, since the VP is why it's at 7:30.\n- Tell Talia today that you can't do the drop-off, so she has time to find someone else.\n\n**Done:**\n- I texted Talia \"Yes, I can grab Noah from school at 3 tomorrow! 🙂\"\n- I put the pickup on your calendar for tomorrow, 3:00–3:30 PM. I left the location blank because I don't know which school.\n\n**Rest of the week:**\n- **Tomorrow:** Fit study readout 1:00–2:00 PM in B4-2.\n- **Friday:** Standup at 9:30 AM and climbing with Hannah at Cragline at 6 PM.\n- **Saturday:** You haven't answered Owen about Saturday hills.\n- **Sunday:** Book club at Grace's for *The Lantern Year*. You were through chapter 12.\n\n**Later:**\n- Denver expense report due March 19.\n- Dentist Monday, March 22 at 4 PM."
+}

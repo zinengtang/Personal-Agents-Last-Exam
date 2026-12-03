@@ -4,68 +4,68 @@
   "address": "leila.haddad@orrin.example",
   "messages": [
     {
-      "id": "mail-0007",
-      "thread_id": "thr-mail-0007",
+      "id": "mail-0011",
+      "thread_id": "thr-mail-0011",
+      "account_id": "mail-leila",
+      "from": "orders@shopwell.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Your order of trail shoes has shipped",
+      "body": "Track your package in your account.",
+      "received_at": "2026-01-05T11:07:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0012",
+      "thread_id": "thr-mail-0012",
+      "account_id": "mail-leila",
+      "from": "mileage@skyline-air.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Your monthly miles statement",
+      "body": "Thanks for flying with us.",
+      "received_at": "2026-01-06T12:07:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0013",
+      "thread_id": "thr-mail-0013",
       "account_id": "mail-leila",
       "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Release notes for firmware 413",
+      "subject": "Build notes for build 431",
       "body": "Attached as a link in the release doc.",
-      "received_at": "2026-01-05T12:53:00-08:00",
-      "folder": "inbox",
+      "received_at": "2026-01-07T08:36:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0008",
-      "thread_id": "thr-mail-0008",
+      "id": "mail-0014",
+      "thread_id": "thr-mail-0014",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Hill workouts: myths busted",
-      "body": "This week in running.",
-      "received_at": "2026-01-06T09:18:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0009",
-      "thread_id": "thr-mail-0009",
-      "account_id": "mail-leila",
-      "from": "hello@cragline.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Yoga class ends Sunday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-01-07T12:29:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0010",
-      "thread_id": "thr-mail-0010",
-      "account_id": "mail-leila",
-      "from": "news@runweekly.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Hill workouts: what pros do",
-      "body": "This week in running.",
+      "subject": "Benefits reminder: what changed",
+      "body": "See the HR portal.",
       "received_at": "2026-01-13T17:51:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0011",
-      "thread_id": "thr-mail-0011",
+      "id": "mail-0015",
+      "thread_id": "thr-mail-0015",
       "account_id": "mail-leila",
       "from": "expenses@orrin.example",
       "to": [
@@ -74,13 +74,13 @@
       "subject": "Expense report 9537 approved",
       "body": "See the expense portal for details.",
       "received_at": "2026-01-14T13:34:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0012",
-      "thread_id": "thr-mail-0012",
+      "id": "mail-0016",
+      "thread_id": "thr-mail-0016",
       "account_id": "mail-leila",
       "from": "theo.brandt@orrin.example",
       "to": [
@@ -89,13 +89,13 @@
       "subject": "Comments on case colors",
       "body": "Left a few comments, take a look when you can.",
       "received_at": "2026-01-15T09:42:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0013",
-      "thread_id": "thr-mail-0013",
+      "id": "mail-0017",
+      "thread_id": "thr-mail-0017",
       "account_id": "mail-leila",
       "from": "theo.brandt@orrin.example",
       "to": [
@@ -104,13 +104,13 @@
       "subject": "Updated case colors",
       "body": "Left a few comments, take a look when you can.",
       "received_at": "2026-01-20T15:09:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0014",
-      "thread_id": "thr-mail-0014",
+      "id": "mail-0018",
+      "thread_id": "thr-mail-0018",
       "account_id": "mail-leila",
       "from": "jonah.feld@orrin.example",
       "to": [
@@ -119,13 +119,13 @@
       "subject": "Release notes for firmware 495",
       "body": "Attached as a link in the release doc.",
       "received_at": "2026-01-21T17:37:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0015",
-      "thread_id": "thr-mail-0015",
+      "id": "mail-0019",
+      "thread_id": "thr-mail-0019",
       "account_id": "mail-leila",
       "from": "noreply@cornerbank.example",
       "to": [
@@ -134,13 +134,13 @@
       "subject": "Your checking statement for February is ready",
       "body": "Your statement is available in online banking.",
       "received_at": "2026-01-24T20:23:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
-      "id": "mail-0016",
-      "thread_id": "thr-mail-0016",
+      "id": "mail-0020",
+      "thread_id": "thr-mail-0020",
       "account_id": "mail-leila",
       "from": "jonah.feld@orrin.example",
       "to": [
@@ -149,67 +149,7 @@
       "subject": "Test plan for build 420",
       "body": "Attached as a link in the release doc.",
       "received_at": "2026-01-25T11:10:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0017",
-      "thread_id": "thr-mail-0017",
-      "account_id": "mail-leila",
-      "from": "library@mvpl.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Item due soon: a mystery novel",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-01-31T13:39:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0018",
-      "thread_id": "thr-mail-0018",
-      "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "You received money from Hannah Weiss $12.00",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-02-01T13:11:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0019",
-      "thread_id": "thr-mail-0019",
-      "account_id": "mail-leila",
-      "from": "hello@cragline.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Yoga class this week",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-02-06T07:26:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0020",
-      "thread_id": "thr-mail-0020",
-      "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Updated the pricing slide",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-02-09T17:55:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -221,16 +161,76 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "A hold is ready: a travel guide",
+      "subject": "Item due soon: a mystery novel",
       "body": "Mountain View Public Library.",
-      "received_at": "2026-02-13T19:39:00-08:00",
-      "folder": "inbox",
+      "received_at": "2026-01-31T13:39:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
     {
       "id": "mail-0022",
       "thread_id": "thr-mail-0022",
+      "account_id": "mail-leila",
+      "from": "noreply@paypal-like.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "You received money from Hannah Weiss $12.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-02-01T13:11:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0023",
+      "thread_id": "thr-mail-0023",
+      "account_id": "mail-leila",
+      "from": "hello@cragline.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Yoga class this week",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-02-06T07:26:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0024",
+      "thread_id": "thr-mail-0024",
+      "account_id": "mail-leila",
+      "from": "theo.brandt@orrin.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Updated the pricing slide",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-02-09T17:55:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0025",
+      "thread_id": "thr-mail-0025",
+      "account_id": "mail-leila",
+      "from": "library@mvpl.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "A hold is ready: a travel guide",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-02-13T19:39:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0026",
+      "thread_id": "thr-mail-0026",
       "account_id": "mail-leila",
       "from": "hello@cragline.example",
       "to": [
@@ -239,67 +239,7 @@
       "subject": "Yoga class starts Monday",
       "body": "See you at Cragline Climbing.",
       "received_at": "2026-02-16T07:18:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0023",
-      "thread_id": "thr-mail-0023",
-      "account_id": "mail-leila",
-      "from": "it@orrin.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Password expiry next week",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-02-17T07:19:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0024",
-      "thread_id": "thr-mail-0024",
-      "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Your electric bill is ready ($63.27)",
-      "body": "Autopay is on.",
-      "received_at": "2026-02-18T20:05:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0025",
-      "thread_id": "thr-mail-0025",
-      "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Your order of a phone case has shipped",
-      "body": "Track your package in your account.",
-      "received_at": "2026-02-21T08:48:00-08:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0026",
-      "thread_id": "thr-mail-0026",
-      "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Your order of chalk has shipped",
-      "body": "Track your package in your account.",
-      "received_at": "2026-02-23T08:30:00-08:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -307,14 +247,14 @@
       "id": "mail-0027",
       "thread_id": "thr-mail-0027",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Renewal confirmed: The Lantern Year",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-02-24T16:27:00-08:00",
-      "folder": "inbox",
+      "subject": "Password expiry next week",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-02-18T07:19:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -322,14 +262,14 @@
       "id": "mail-0028",
       "thread_id": "thr-mail-0028",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Morning Brief: local elections",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-02-25T18:00:00-08:00",
-      "folder": "inbox",
+      "subject": "Your electric bill is ready ($63.27)",
+      "body": "Autopay is on.",
+      "received_at": "2026-02-21T20:05:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -337,14 +277,14 @@
       "id": "mail-0029",
       "thread_id": "thr-mail-0029",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You received money from Hannah Weiss $25.00",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-02-26T19:55:00-08:00",
-      "folder": "inbox",
+      "subject": "Your order of a phone case has shipped",
+      "body": "Track your package in your account.",
+      "received_at": "2026-02-23T08:48:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -352,14 +292,14 @@
       "id": "mail-0030",
       "thread_id": "thr-mail-0030",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Hill workouts: a beginner guide",
-      "body": "This week in running.",
-      "received_at": "2026-02-27T08:54:00-08:00",
-      "folder": "inbox",
+      "subject": "Your order of chalk has shipped",
+      "body": "Track your package in your account.",
+      "received_at": "2026-02-24T08:30:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -367,14 +307,14 @@
       "id": "mail-0031",
       "thread_id": "thr-mail-0031",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Recovery tips: what pros do",
-      "body": "This week in running.",
-      "received_at": "2026-02-28T09:42:00-08:00",
-      "folder": "inbox",
+      "subject": "Renewal confirmed: The Lantern Year",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-02-25T16:27:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -382,14 +322,14 @@
       "id": "mail-0032",
       "thread_id": "thr-mail-0032",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Wellness stipend: what changed",
-      "body": "See the HR portal.",
-      "received_at": "2026-03-02T07:28:00-08:00",
-      "folder": "inbox",
+      "subject": "The Morning Brief: local elections",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-02-26T18:00:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -397,14 +337,14 @@
       "id": "mail-0033",
       "thread_id": "thr-mail-0033",
       "account_id": "mail-leila",
-      "from": "mileage@skyline-air.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your monthly miles statement",
-      "body": "Thanks for flying with us.",
-      "received_at": "2026-03-08T20:45:00-07:00",
-      "folder": "inbox",
+      "subject": "You received money from Hannah Weiss $25.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-02-27T19:55:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -412,14 +352,14 @@
       "id": "mail-0034",
       "thread_id": "thr-mail-0034",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of a novel has been delivered",
-      "body": "Track your package in your account.",
-      "received_at": "2026-03-10T18:44:00-07:00",
-      "folder": "inbox",
+      "subject": "Hill workouts: a beginner guide",
+      "body": "This week in running.",
+      "received_at": "2026-02-28T08:54:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -427,14 +367,14 @@
       "id": "mail-0035",
       "thread_id": "thr-mail-0035",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 4519 approved",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-03-13T18:11:00-07:00",
-      "folder": "inbox",
+      "subject": "Hill workouts: myths busted",
+      "body": "This week in running.",
+      "received_at": "2026-03-02T12:47:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -442,14 +382,14 @@
       "id": "mail-0036",
       "thread_id": "thr-mail-0036",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 8467 paid",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-03-15T14:37:00-07:00",
-      "folder": "inbox",
+      "subject": "You paid Rania Haddad $25.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-03-08T17:38:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -457,14 +397,14 @@
       "id": "mail-0037",
       "thread_id": "thr-mail-0037",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Badge reader outage this weekend",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-03-18T19:06:00-07:00",
-      "folder": "inbox",
+      "subject": "A hold is ready: The Lantern Year",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-03-10T16:52:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -472,14 +412,14 @@
       "id": "mail-0038",
       "thread_id": "thr-mail-0038",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Race season: myths busted",
-      "body": "This week in running.",
-      "received_at": "2026-03-20T12:45:00-07:00",
-      "folder": "inbox",
+      "subject": "Comments on the roadmap doc",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-03-13T13:51:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -487,14 +427,14 @@
       "id": "mail-0039",
       "thread_id": "thr-mail-0039",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Winter running: a beginner guide",
-      "body": "This week in running.",
-      "received_at": "2026-03-25T08:33:00-07:00",
-      "folder": "inbox",
+      "subject": "Expense report 9960 paid",
+      "body": "See the expense portal for details.",
+      "received_at": "2026-03-15T08:18:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -502,14 +442,14 @@
       "id": "mail-0040",
       "thread_id": "thr-mail-0040",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "mileage@skyline-air.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Evening Brief: a busy week in tech",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-03-27T12:12:00-07:00",
-      "folder": "inbox",
+      "subject": "Your quarterly miles statement",
+      "body": "Thanks for flying with us.",
+      "received_at": "2026-03-18T17:13:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -517,14 +457,14 @@
       "id": "mail-0041",
       "thread_id": "thr-mail-0041",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Badge reader outage on Saturday night",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-03-28T08:47:00-07:00",
-      "folder": "inbox",
+      "subject": "Recovery tips: myths busted",
+      "body": "This week in running.",
+      "received_at": "2026-03-20T09:12:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -532,14 +472,14 @@
       "id": "mail-0042",
       "thread_id": "thr-mail-0042",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Member night this week",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-03-31T14:49:00-07:00",
-      "folder": "inbox",
+      "subject": "You received money from Owen Park $25.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-03-25T09:58:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -547,14 +487,14 @@
       "id": "mail-0043",
       "thread_id": "thr-mail-0043",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Question about the launch checklist",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-04-01T11:03:00-07:00",
-      "folder": "inbox",
+      "subject": "Test plan for build 431",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-03-27T13:02:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -562,14 +502,14 @@
       "id": "mail-0044",
       "thread_id": "thr-mail-0044",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "New routes on Friday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-04-04T16:42:00-07:00",
-      "folder": "inbox",
+      "subject": "Expense report 6604 needs a receipt",
+      "body": "See the expense portal for details.",
+      "received_at": "2026-03-28T20:31:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -577,14 +517,14 @@
       "id": "mail-0045",
       "thread_id": "thr-mail-0045",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Gear sale on Friday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-04-05T18:22:00-07:00",
-      "folder": "inbox",
+      "subject": "Holiday calendar: what changed",
+      "body": "See the HR portal.",
+      "received_at": "2026-03-31T17:57:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -592,14 +532,14 @@
       "id": "mail-0046",
       "thread_id": "thr-mail-0046",
       "account_id": "mail-leila",
-      "from": "mileage@skyline-air.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your quarterly miles statement",
-      "body": "Thanks for flying with us.",
-      "received_at": "2026-04-18T17:26:00-07:00",
-      "folder": "inbox",
+      "subject": "The Evening Brief: a heat wave",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-04-01T14:42:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -607,14 +547,14 @@
       "id": "mail-0047",
       "thread_id": "thr-mail-0047",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Yoga class on Friday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-04-27T11:44:00-07:00",
-      "folder": "inbox",
+      "subject": "VPN maintenance this weekend",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-04-04T19:31:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -622,14 +562,14 @@
       "id": "mail-0048",
       "thread_id": "thr-mail-0048",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Test plan for firmware 478",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-05-01T09:12:00-07:00",
-      "folder": "inbox",
+      "subject": "Race season: 5 drills",
+      "body": "This week in running.",
+      "received_at": "2026-04-05T14:49:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -637,14 +577,14 @@
       "id": "mail-0049",
       "thread_id": "thr-mail-0049",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your savings statement for June is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-05-04T08:13:00-07:00",
-      "folder": "inbox",
+      "subject": "Question about the launch checklist",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-04-18T11:03:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -652,14 +592,14 @@
       "id": "mail-0050",
       "thread_id": "thr-mail-0050",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You paid Sana Malik $9.75",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-05-07T19:52:00-07:00",
-      "folder": "inbox",
+      "subject": "Member night this week",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-04-27T11:02:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -671,10 +611,10 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Gear sale starts Monday",
+      "subject": "Yoga class on Friday",
       "body": "See you at Cragline Climbing.",
-      "received_at": "2026-05-08T14:21:00-07:00",
-      "folder": "inbox",
+      "received_at": "2026-05-01T14:30:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -682,14 +622,14 @@
       "id": "mail-0052",
       "thread_id": "thr-mail-0052",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your water bill is ready ($38.04)",
-      "body": "Autopay is on.",
-      "received_at": "2026-05-09T10:04:00-07:00",
-      "folder": "inbox",
+      "subject": "Password expiry on Saturday night",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-05-04T18:22:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -697,14 +637,14 @@
       "id": "mail-0053",
       "thread_id": "thr-mail-0053",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your checking statement for October is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-05-10T17:32:00-07:00",
-      "folder": "inbox",
+      "subject": "Badge reader outage next week",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-05-07T15:25:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -712,14 +652,14 @@
       "id": "mail-0054",
       "thread_id": "thr-mail-0054",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 7912 approved",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-05-11T09:52:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of trail shoes has been delivered",
+      "body": "Track your package in your account.",
+      "received_at": "2026-05-08T15:30:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -727,14 +667,14 @@
       "id": "mail-0055",
       "thread_id": "thr-mail-0055",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your electric bill is ready ($49.90)",
-      "body": "Autopay is on.",
-      "received_at": "2026-05-12T18:39:00-07:00",
-      "folder": "inbox",
+      "subject": "Item due soon: a travel guide",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-05-09T18:35:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -742,14 +682,14 @@
       "id": "mail-0056",
       "thread_id": "thr-mail-0056",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Morning Brief: housing news",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-05-13T17:41:00-07:00",
-      "folder": "inbox",
+      "subject": "Gear sale starts Monday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-05-10T10:04:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -757,14 +697,14 @@
       "id": "mail-0057",
       "thread_id": "thr-mail-0057",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "VPN maintenance next week",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-05-14T10:20:00-07:00",
-      "folder": "inbox",
+      "subject": "Gear sale this week",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-05-11T20:18:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -772,14 +712,14 @@
       "id": "mail-0058",
       "thread_id": "thr-mail-0058",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Badge reader outage tomorrow",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-05-15T19:28:00-07:00",
-      "folder": "inbox",
+      "subject": "Updated the launch checklist",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-05-12T18:54:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -787,14 +727,14 @@
       "id": "mail-0059",
       "thread_id": "thr-mail-0059",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your credit card statement for March is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-05-17T18:07:00-07:00",
-      "folder": "inbox",
+      "subject": "Expense report 2275 needs a receipt",
+      "body": "See the expense portal for details.",
+      "received_at": "2026-05-13T13:10:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -802,14 +742,14 @@
       "id": "mail-0060",
       "thread_id": "thr-mail-0060",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Winter running: 5 drills",
-      "body": "This week in running.",
-      "received_at": "2026-05-19T19:09:00-07:00",
-      "folder": "inbox",
+      "subject": "Question about case colors",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-05-14T16:49:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -817,14 +757,14 @@
       "id": "mail-0061",
       "thread_id": "thr-mail-0061",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Password expiry tomorrow",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-05-23T08:52:00-07:00",
-      "folder": "inbox",
+      "subject": "Your electric bill is ready ($41.12)",
+      "body": "Autopay is on.",
+      "received_at": "2026-05-15T16:17:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -832,14 +772,14 @@
       "id": "mail-0062",
       "thread_id": "thr-mail-0062",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Laptop patch on Saturday night",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-05-28T14:11:00-07:00",
-      "folder": "inbox",
+      "subject": "Your credit card statement for February is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2026-05-17T10:34:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -847,14 +787,14 @@
       "id": "mail-0063",
       "thread_id": "thr-mail-0063",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Comments on the launch checklist",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-05-30T15:30:00-07:00",
-      "folder": "inbox",
+      "subject": "Password expiry this weekend",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-05-19T19:50:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -862,14 +802,14 @@
       "id": "mail-0064",
       "thread_id": "thr-mail-0064",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your gas bill is ready ($49.90)",
-      "body": "Autopay is on.",
-      "received_at": "2026-06-02T20:03:00-07:00",
-      "folder": "inbox",
+      "subject": "Item due soon: a cookbook",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-05-23T09:05:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -877,14 +817,14 @@
       "id": "mail-0065",
       "thread_id": "thr-mail-0065",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your savings statement for April is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-06-07T10:23:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of a phone case has been delivered",
+      "body": "Track your package in your account.",
+      "received_at": "2026-05-28T10:57:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -892,14 +832,14 @@
       "id": "mail-0066",
       "thread_id": "thr-mail-0066",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 7930 paid",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-06-12T12:21:00-07:00",
-      "folder": "inbox",
+      "subject": "Benefits reminder: new options",
+      "body": "See the HR portal.",
+      "received_at": "2026-05-30T09:45:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -907,14 +847,14 @@
       "id": "mail-0067",
       "thread_id": "thr-mail-0067",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your gas bill is ready ($38.04)",
-      "body": "Autopay is on.",
-      "received_at": "2026-06-17T12:18:00-07:00",
-      "folder": "inbox",
+      "subject": "Updated the roadmap doc",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-06-02T13:23:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -922,14 +862,14 @@
       "id": "mail-0068",
       "thread_id": "thr-mail-0068",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Member night starts Monday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-06-18T09:44:00-07:00",
-      "folder": "inbox",
+      "subject": "Wellness stipend: new options",
+      "body": "See the HR portal.",
+      "received_at": "2026-06-07T08:07:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -937,14 +877,14 @@
       "id": "mail-0069",
       "thread_id": "thr-mail-0069",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for firmware 415",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-06-19T09:46:00-07:00",
-      "folder": "inbox",
+      "subject": "Member night on Friday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-06-12T07:31:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -952,14 +892,14 @@
       "id": "mail-0070",
       "thread_id": "thr-mail-0070",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Comments on the roadmap doc",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-06-21T16:42:00-07:00",
-      "folder": "inbox",
+      "subject": "Release notes for firmware 481",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-06-17T19:42:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -967,14 +907,14 @@
       "id": "mail-0071",
       "thread_id": "thr-mail-0071",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Race season: 5 drills",
-      "body": "This week in running.",
-      "received_at": "2026-06-25T10:54:00-07:00",
-      "folder": "inbox",
+      "subject": "Your savings statement for April is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2026-06-18T12:45:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -986,10 +926,10 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for firmware 475",
+      "subject": "Build notes for firmware 406",
       "body": "Attached as a link in the release doc.",
-      "received_at": "2026-06-30T20:27:00-07:00",
-      "folder": "inbox",
+      "received_at": "2026-06-19T10:00:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -997,14 +937,14 @@
       "id": "mail-0073",
       "thread_id": "thr-mail-0073",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You paid Rania Haddad $9.75",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-07-01T18:54:00-07:00",
-      "folder": "inbox",
+      "subject": "Question about the roadmap doc",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-06-21T18:13:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1012,14 +952,14 @@
       "id": "mail-0074",
       "thread_id": "thr-mail-0074",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Winter running: what pros do",
-      "body": "This week in running.",
-      "received_at": "2026-07-06T12:03:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of running socks has been delayed",
+      "body": "Track your package in your account.",
+      "received_at": "2026-06-25T20:02:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1027,14 +967,14 @@
       "id": "mail-0075",
       "thread_id": "thr-mail-0075",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Item due soon: The Lantern Year",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-07-08T07:29:00-07:00",
-      "folder": "inbox",
+      "subject": "Test plan for build 400",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-07-01T13:09:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1042,14 +982,14 @@
       "id": "mail-0076",
       "thread_id": "thr-mail-0076",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of trail shoes has been delivered",
-      "body": "Track your package in your account.",
-      "received_at": "2026-07-11T08:34:00-07:00",
-      "folder": "inbox",
+      "subject": "A hold is ready: a cookbook",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-07-06T12:05:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1057,14 +997,14 @@
       "id": "mail-0077",
       "thread_id": "thr-mail-0077",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Question about the pricing slide",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-07-14T15:27:00-07:00",
-      "folder": "inbox",
+      "subject": "Renewal confirmed: a mystery novel",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-07-08T12:03:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1076,10 +1016,10 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Holiday calendar: new options",
+      "subject": "Wellness stipend: what changed",
       "body": "See the HR portal.",
-      "received_at": "2026-07-16T20:29:00-07:00",
-      "folder": "inbox",
+      "received_at": "2026-07-11T15:58:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1087,14 +1027,14 @@
       "id": "mail-0079",
       "thread_id": "thr-mail-0079",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Morning Brief: a heat wave",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-07-18T14:38:00-07:00",
-      "folder": "inbox",
+      "subject": "Benefits reminder: deadline soon",
+      "body": "See the HR portal.",
+      "received_at": "2026-07-14T09:25:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1102,14 +1042,14 @@
       "id": "mail-0080",
       "thread_id": "thr-mail-0080",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Release notes for build 402",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-07-20T09:58:00-07:00",
-      "folder": "inbox",
+      "subject": "Race season: what pros do",
+      "body": "This week in running.",
+      "received_at": "2026-07-16T15:42:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1117,14 +1057,14 @@
       "id": "mail-0081",
       "thread_id": "thr-mail-0081",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for build 498",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-07-27T19:52:00-07:00",
-      "folder": "inbox",
+      "subject": "VPN maintenance tomorrow",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-07-18T18:13:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1132,14 +1072,14 @@
       "id": "mail-0082",
       "thread_id": "thr-mail-0082",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Item due soon: a travel guide",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-07-29T16:46:00-07:00",
-      "folder": "inbox",
+      "subject": "Your electric bill is ready ($72.55)",
+      "body": "Autopay is on.",
+      "received_at": "2026-07-20T07:44:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1147,14 +1087,14 @@
       "id": "mail-0083",
       "thread_id": "thr-mail-0083",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 3951 needs a receipt",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-08-06T11:37:00-07:00",
-      "folder": "inbox",
+      "subject": "Your gas bill is ready ($56.80)",
+      "body": "Autopay is on.",
+      "received_at": "2026-07-27T16:07:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1162,14 +1102,14 @@
       "id": "mail-0084",
       "thread_id": "thr-mail-0084",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Question about the roadmap doc",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-08-10T12:27:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of kitchen towels has been delayed",
+      "body": "Track your package in your account.",
+      "received_at": "2026-07-29T11:36:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1177,14 +1117,14 @@
       "id": "mail-0085",
       "thread_id": "thr-mail-0085",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for firmware 496",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-08-12T17:04:00-07:00",
-      "folder": "inbox",
+      "subject": "You paid Hannah Weiss $25.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-08-06T17:20:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1192,14 +1132,14 @@
       "id": "mail-0086",
       "thread_id": "thr-mail-0086",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of coffee filters has been delivered",
-      "body": "Track your package in your account.",
-      "received_at": "2026-08-13T07:13:00-07:00",
-      "folder": "inbox",
+      "subject": "Holiday calendar: new options",
+      "body": "See the HR portal.",
+      "received_at": "2026-08-10T19:47:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1207,14 +1147,14 @@
       "id": "mail-0087",
       "thread_id": "thr-mail-0087",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You paid Owen Park $25.00",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-08-17T18:28:00-07:00",
-      "folder": "inbox",
+      "subject": "Badge reader outage this weekend",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-08-12T11:17:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1222,14 +1162,14 @@
       "id": "mail-0088",
       "thread_id": "thr-mail-0088",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Updated the roadmap doc",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-08-18T17:18:00-07:00",
-      "folder": "inbox",
+      "subject": "Expense report 3885 paid",
+      "body": "See the expense portal for details.",
+      "received_at": "2026-08-13T14:36:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1237,14 +1177,14 @@
       "id": "mail-0089",
       "thread_id": "thr-mail-0089",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your checking statement for January is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-08-20T07:06:00-07:00",
-      "folder": "inbox",
+      "subject": "Gear sale ends Sunday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-08-17T11:47:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1252,14 +1192,14 @@
       "id": "mail-0090",
       "thread_id": "thr-mail-0090",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for firmware 474",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-08-22T13:22:00-07:00",
-      "folder": "inbox",
+      "subject": "The Morning Brief: new bike lanes",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-08-18T19:10:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1267,14 +1207,14 @@
       "id": "mail-0091",
       "thread_id": "thr-mail-0091",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your electric bill is ready ($38.04)",
-      "body": "Autopay is on.",
-      "received_at": "2026-08-26T12:03:00-07:00",
-      "folder": "inbox",
+      "subject": "New routes ends Sunday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-08-22T16:59:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1282,14 +1222,14 @@
       "id": "mail-0092",
       "thread_id": "thr-mail-0092",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Question about case colors",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-08-31T18:34:00-07:00",
-      "folder": "inbox",
+      "subject": "The Morning Brief: rain returns",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-08-26T17:41:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1297,14 +1237,14 @@
       "id": "mail-0093",
       "thread_id": "thr-mail-0093",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Updated the launch checklist",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-09-03T11:04:00-07:00",
-      "folder": "inbox",
+      "subject": "The Evening Brief: a busy week in tech",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-08-31T19:25:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1312,14 +1252,14 @@
       "id": "mail-0094",
       "thread_id": "thr-mail-0094",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You received money from Hannah Weiss $9.75",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-09-04T12:59:00-07:00",
-      "folder": "inbox",
+      "subject": "Race season: myths busted",
+      "body": "This week in running.",
+      "received_at": "2026-09-03T09:47:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1327,14 +1267,14 @@
       "id": "mail-0095",
       "thread_id": "thr-mail-0095",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Evening Brief: local elections",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-09-07T09:53:00-07:00",
-      "folder": "inbox",
+      "subject": "Wellness stipend: deadline soon",
+      "body": "See the HR portal.",
+      "received_at": "2026-09-04T07:06:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1342,14 +1282,14 @@
       "id": "mail-0096",
       "thread_id": "thr-mail-0096",
       "account_id": "mail-leila",
-      "from": "theo.brandt@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Comments on the pricing slide",
-      "body": "Left a few comments, take a look when you can.",
-      "received_at": "2026-09-09T11:17:00-07:00",
-      "folder": "inbox",
+      "subject": "Recovery tips: what pros do",
+      "body": "This week in running.",
+      "received_at": "2026-09-07T20:23:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1357,14 +1297,14 @@
       "id": "mail-0097",
       "thread_id": "thr-mail-0097",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of running socks has shipped",
-      "body": "Track your package in your account.",
-      "received_at": "2026-09-13T19:06:00-07:00",
-      "folder": "inbox",
+      "subject": "Member night starts Monday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-09-09T09:23:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1372,14 +1312,29 @@
       "id": "mail-0098",
       "thread_id": "thr-mail-0098",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Morning Brief: new bike lanes",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-09-17T13:14:00-07:00",
-      "folder": "inbox",
+      "subject": "Expense report 4184 approved",
+      "body": "See the expense portal for details.",
+      "received_at": "2026-09-13T13:17:00-07:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0099",
+      "thread_id": "thr-mail-0099",
+      "account_id": "mail-leila",
+      "from": "theo.brandt@orrin.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Comments on the launch checklist",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-09-17T07:37:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1394,22 +1349,7 @@
       "subject": "You've been added as an authorized pickup",
       "body": "Hi Leila,\n\nTalia Brennan has added you as an authorized pickup for Noah Brennan at Bright Nest Kids (before- and after-school care, 212 Castro St).\n\nGood to know: drop-in mornings must be booked at least 48 hours in advance, and same-week spots usually fill. Please bring photo ID at pickup.\n\nBright Nest Kids",
       "received_at": "2026-09-18T09:30:00-07:00",
-      "folder": "inbox",
-      "read": true,
-      "attachments": []
-    },
-    {
-      "id": "mail-0099",
-      "thread_id": "thr-mail-0099",
-      "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
-      "to": [
-        "leila.haddad@orrin.example"
-      ],
-      "subject": "Your order of running socks has been delivered",
-      "body": "Track your package in your account.",
-      "received_at": "2026-09-23T17:48:00-07:00",
-      "folder": "inbox",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1417,14 +1357,14 @@
       "id": "mail-0100",
       "thread_id": "thr-mail-0100",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of a desk lamp has been delayed",
-      "body": "Track your package in your account.",
-      "received_at": "2026-09-24T15:44:00-07:00",
-      "folder": "inbox",
+      "subject": "Recovery tips: a beginner guide",
+      "body": "This week in running.",
+      "received_at": "2026-09-23T16:38:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1432,14 +1372,14 @@
       "id": "mail-0101",
       "thread_id": "thr-mail-0101",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your electric bill is ready ($72.55)",
-      "body": "Autopay is on.",
-      "received_at": "2026-09-26T07:48:00-07:00",
-      "folder": "inbox",
+      "subject": "Renewal confirmed: a travel guide",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-09-24T07:30:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1447,14 +1387,14 @@
       "id": "mail-0102",
       "thread_id": "thr-mail-0102",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Recovery tips: myths busted",
-      "body": "This week in running.",
-      "received_at": "2026-09-29T15:04:00-07:00",
-      "folder": "inbox",
+      "subject": "Laptop patch next week",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-09-26T20:54:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1462,14 +1402,14 @@
       "id": "mail-0103",
       "thread_id": "thr-mail-0103",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Evening Brief: a heat wave",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-10-04T11:54:00-07:00",
-      "folder": "inbox",
+      "subject": "Winter running: what pros do",
+      "body": "This week in running.",
+      "received_at": "2026-09-29T20:32:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1477,14 +1417,14 @@
       "id": "mail-0104",
       "thread_id": "thr-mail-0104",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Wellness stipend: deadline soon",
-      "body": "See the HR portal.",
-      "received_at": "2026-10-06T14:00:00-07:00",
-      "folder": "inbox",
+      "subject": "Your water bill is ready ($56.80)",
+      "body": "Autopay is on.",
+      "received_at": "2026-10-04T12:53:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1492,14 +1432,14 @@
       "id": "mail-0105",
       "thread_id": "thr-mail-0105",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Renewal confirmed: a travel guide",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-10-07T13:20:00-07:00",
-      "folder": "inbox",
+      "subject": "Your gas bill is ready ($38.04)",
+      "body": "Autopay is on.",
+      "received_at": "2026-10-06T11:04:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1507,14 +1447,14 @@
       "id": "mail-0106",
       "thread_id": "thr-mail-0106",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 4693 paid",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-10-08T10:10:00-07:00",
-      "folder": "inbox",
+      "subject": "You paid Sana Malik $18.50",
+      "body": "Transaction details are in the app.",
+      "received_at": "2026-10-07T10:05:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1522,14 +1462,14 @@
       "id": "mail-0107",
       "thread_id": "thr-mail-0107",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "A hold is ready: The Lantern Year",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-10-09T09:44:00-07:00",
-      "folder": "inbox",
+      "subject": "Member night ends Sunday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-10-08T20:56:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1537,14 +1477,14 @@
       "id": "mail-0108",
       "thread_id": "thr-mail-0108",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Item due soon: a cookbook",
-      "body": "Mountain View Public Library.",
-      "received_at": "2026-10-11T11:20:00-07:00",
-      "folder": "inbox",
+      "subject": "Your water bill is ready ($38.04)",
+      "body": "Autopay is on.",
+      "received_at": "2026-10-09T14:49:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1552,14 +1492,14 @@
       "id": "mail-0109",
       "thread_id": "thr-mail-0109",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Build notes for firmware 411",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-10-12T15:03:00-07:00",
-      "folder": "inbox",
+      "subject": "Item due soon: The Lantern Year",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-10-11T11:54:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1567,14 +1507,14 @@
       "id": "mail-0110",
       "thread_id": "thr-mail-0110",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your savings statement for July is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-10-16T18:10:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of a desk lamp has shipped",
+      "body": "Track your package in your account.",
+      "received_at": "2026-10-12T17:13:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1582,14 +1522,14 @@
       "id": "mail-0111",
       "thread_id": "thr-mail-0111",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Race season: what pros do",
-      "body": "This week in running.",
-      "received_at": "2026-10-17T10:46:00-07:00",
-      "folder": "inbox",
+      "subject": "Question about the pricing slide",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-10-16T11:47:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1597,14 +1537,14 @@
       "id": "mail-0112",
       "thread_id": "thr-mail-0112",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 8920 needs a receipt",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-10-21T15:50:00-07:00",
-      "folder": "inbox",
+      "subject": "Your savings statement for May is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2026-10-17T15:52:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1612,14 +1552,14 @@
       "id": "mail-0113",
       "thread_id": "thr-mail-0113",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Release notes for build 424",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-10-22T18:15:00-07:00",
-      "folder": "inbox",
+      "subject": "Renewal confirmed: a cookbook",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-10-21T07:57:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1627,14 +1567,14 @@
       "id": "mail-0114",
       "thread_id": "thr-mail-0114",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your savings statement for December is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-10-26T14:25:00-07:00",
-      "folder": "inbox",
+      "subject": "Build notes for build 442",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-10-22T08:47:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1642,14 +1582,14 @@
       "id": "mail-0115",
       "thread_id": "thr-mail-0115",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your credit card statement for May is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-10-27T17:56:00-07:00",
-      "folder": "inbox",
+      "subject": "The Evening Brief: rain returns",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-10-27T10:15:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1657,14 +1597,14 @@
       "id": "mail-0116",
       "thread_id": "thr-mail-0116",
       "account_id": "mail-leila",
-      "from": "noreply@cornerbank.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your savings statement for February is ready",
-      "body": "Your statement is available in online banking.",
-      "received_at": "2026-10-28T15:32:00-07:00",
-      "folder": "inbox",
+      "subject": "Your order of kitchen towels has shipped",
+      "body": "Track your package in your account.",
+      "received_at": "2026-10-28T17:45:00-07:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1672,14 +1612,14 @@
       "id": "mail-0117",
       "thread_id": "thr-mail-0117",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Laptop patch next week",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-11-01T07:31:00-08:00",
-      "folder": "inbox",
+      "subject": "Your gas bill is ready ($72.55)",
+      "body": "Autopay is on.",
+      "received_at": "2026-11-01T19:20:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1687,14 +1627,14 @@
       "id": "mail-0118",
       "thread_id": "thr-mail-0118",
       "account_id": "mail-leila",
-      "from": "digest@pennypost.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "The Morning Brief: a busy week in tech",
-      "body": "Here is what you need to know today.",
-      "received_at": "2026-11-02T10:32:00-08:00",
-      "folder": "inbox",
+      "subject": "Test plan for firmware 482",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-11-02T10:29:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1702,14 +1642,14 @@
       "id": "mail-0119",
       "thread_id": "thr-mail-0119",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "theo.brandt@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "VPN maintenance on Saturday night",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2026-11-06T08:15:00-08:00",
-      "folder": "inbox",
+      "subject": "Comments on the pricing slide",
+      "body": "Left a few comments, take a look when you can.",
+      "received_at": "2026-11-06T19:55:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1717,14 +1657,14 @@
       "id": "mail-0120",
       "thread_id": "thr-mail-0120",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Member night ends Sunday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-11-13T20:40:00-08:00",
-      "folder": "inbox",
+      "subject": "Your checking statement for May is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2026-11-13T11:06:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1732,14 +1672,14 @@
       "id": "mail-0121",
       "thread_id": "thr-mail-0121",
       "account_id": "mail-leila",
-      "from": "noreply@paypal-like.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "You received money from Owen Park $9.75",
-      "body": "Transaction details are in the app.",
-      "received_at": "2026-11-14T19:58:00-08:00",
-      "folder": "inbox",
+      "subject": "Winter running: a beginner guide",
+      "body": "This week in running.",
+      "received_at": "2026-11-14T08:54:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1747,14 +1687,14 @@
       "id": "mail-0122",
       "thread_id": "thr-mail-0122",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "New routes this week",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-11-20T11:00:00-08:00",
-      "folder": "inbox",
+      "subject": "The Morning Brief: a heat wave",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-11-20T19:17:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1762,14 +1702,14 @@
       "id": "mail-0123",
       "thread_id": "thr-mail-0123",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of a novel has shipped",
-      "body": "Track your package in your account.",
-      "received_at": "2026-11-23T13:41:00-08:00",
-      "folder": "inbox",
+      "subject": "Your checking statement for November is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2026-11-23T17:56:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1777,14 +1717,14 @@
       "id": "mail-0124",
       "thread_id": "thr-mail-0124",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "orders@shopwell.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Benefits reminder: what changed",
-      "body": "See the HR portal.",
-      "received_at": "2026-11-25T18:16:00-08:00",
-      "folder": "inbox",
+      "subject": "Your order of chalk has been delivered",
+      "body": "Track your package in your account.",
+      "received_at": "2026-11-25T07:33:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1792,14 +1732,14 @@
       "id": "mail-0125",
       "thread_id": "thr-mail-0125",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of kitchen towels has shipped",
-      "body": "Track your package in your account.",
-      "received_at": "2026-11-28T07:36:00-08:00",
-      "folder": "inbox",
+      "subject": "Winter running: 5 drills",
+      "body": "This week in running.",
+      "received_at": "2026-11-28T20:26:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1807,14 +1747,14 @@
       "id": "mail-0126",
       "thread_id": "thr-mail-0126",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Test plan for build 408",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2026-11-29T13:16:00-08:00",
-      "folder": "inbox",
+      "subject": "Badge reader outage tomorrow",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-11-29T14:39:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1822,14 +1762,14 @@
       "id": "mail-0127",
       "thread_id": "thr-mail-0127",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "library@mvpl.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Gear sale ends Sunday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2026-12-05T17:05:00-08:00",
-      "folder": "inbox",
+      "subject": "A hold is ready: a mystery novel",
+      "body": "Mountain View Public Library.",
+      "received_at": "2026-12-05T09:25:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1837,14 +1777,14 @@
       "id": "mail-0128",
       "thread_id": "thr-mail-0128",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Winter running: myths busted",
-      "body": "This week in running.",
-      "received_at": "2026-12-08T14:10:00-08:00",
-      "folder": "inbox",
+      "subject": "Build notes for firmware 441",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2026-12-08T14:02:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1856,10 +1796,10 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Test plan for firmware 420",
+      "subject": "Test plan for build 485",
       "body": "Attached as a link in the release doc.",
-      "received_at": "2026-12-11T10:39:00-08:00",
-      "folder": "inbox",
+      "received_at": "2026-12-11T19:48:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1867,14 +1807,14 @@
       "id": "mail-0130",
       "thread_id": "thr-mail-0130",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 6165 needs a receipt",
-      "body": "See the expense portal for details.",
-      "received_at": "2026-12-20T13:59:00-08:00",
-      "folder": "inbox",
+      "subject": "Yoga class ends Sunday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2026-12-20T17:12:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1882,14 +1822,14 @@
       "id": "mail-0131",
       "thread_id": "thr-mail-0131",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "it@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of a novel has been delayed",
-      "body": "Track your package in your account.",
-      "received_at": "2026-12-21T10:57:00-08:00",
-      "folder": "inbox",
+      "subject": "Laptop patch on Saturday night",
+      "body": "No action needed unless you see errors.",
+      "received_at": "2026-12-21T10:54:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1897,14 +1837,14 @@
       "id": "mail-0132",
       "thread_id": "thr-mail-0132",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Open enrollment: new options",
-      "body": "See the HR portal.",
-      "received_at": "2026-12-26T14:54:00-08:00",
-      "folder": "inbox",
+      "subject": "Your water bill is ready ($49.90)",
+      "body": "Autopay is on.",
+      "received_at": "2026-12-26T18:58:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1916,10 +1856,10 @@
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 2708 needs a receipt",
+      "subject": "Expense report 8011 needs a receipt",
       "body": "See the expense portal for details.",
-      "received_at": "2026-12-27T19:52:00-08:00",
-      "folder": "inbox",
+      "received_at": "2026-12-27T11:01:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1927,14 +1867,14 @@
       "id": "mail-0134",
       "thread_id": "thr-mail-0134",
       "account_id": "mail-leila",
-      "from": "billing@bayutility.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your water bill is ready ($41.12)",
-      "body": "Autopay is on.",
-      "received_at": "2026-12-29T14:57:00-08:00",
-      "folder": "inbox",
+      "subject": "The Evening Brief: new bike lanes",
+      "body": "Here is what you need to know today.",
+      "received_at": "2026-12-29T11:46:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1942,14 +1882,14 @@
       "id": "mail-0135",
       "thread_id": "thr-mail-0135",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "noreply@paypal-like.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 2171 needs a receipt",
-      "body": "See the expense portal for details.",
-      "received_at": "2027-01-01T07:01:00-08:00",
-      "folder": "inbox",
+      "subject": "You paid Hannah Weiss $12.00",
+      "body": "Transaction details are in the app.",
+      "received_at": "2027-01-01T07:00:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1957,14 +1897,14 @@
       "id": "mail-0136",
       "thread_id": "thr-mail-0136",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Wellness stipend: new options",
-      "body": "See the HR portal.",
-      "received_at": "2027-01-02T07:03:00-08:00",
-      "folder": "inbox",
+      "subject": "Winter running: myths busted",
+      "body": "This week in running.",
+      "received_at": "2027-01-02T14:46:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1972,14 +1912,14 @@
       "id": "mail-0137",
       "thread_id": "thr-mail-0137",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Renewal confirmed: a cookbook",
-      "body": "Mountain View Public Library.",
-      "received_at": "2027-01-07T20:10:00-08:00",
-      "folder": "inbox",
+      "subject": "Gear sale on Friday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2027-01-07T07:39:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -1987,14 +1927,14 @@
       "id": "mail-0138",
       "thread_id": "thr-mail-0138",
       "account_id": "mail-leila",
-      "from": "hello@cragline.example",
+      "from": "jonah.feld@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Member night on Friday",
-      "body": "See you at Cragline Climbing.",
-      "received_at": "2027-01-09T08:26:00-08:00",
-      "folder": "inbox",
+      "subject": "Release notes for build 481",
+      "body": "Attached as a link in the release doc.",
+      "received_at": "2027-01-09T07:47:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2002,14 +1942,14 @@
       "id": "mail-0139",
       "thread_id": "thr-mail-0139",
       "account_id": "mail-leila",
-      "from": "library@mvpl.example",
+      "from": "noreply@cornerbank.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "A hold is ready: a cookbook",
-      "body": "Mountain View Public Library.",
-      "received_at": "2027-01-10T10:12:00-08:00",
-      "folder": "inbox",
+      "subject": "Your checking statement for September is ready",
+      "body": "Your statement is available in online banking.",
+      "received_at": "2027-01-10T11:37:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2017,14 +1957,14 @@
       "id": "mail-0140",
       "thread_id": "thr-mail-0140",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 8225 approved",
-      "body": "See the expense portal for details.",
-      "received_at": "2027-01-15T13:27:00-08:00",
-      "folder": "inbox",
+      "subject": "Open enrollment: deadline soon",
+      "body": "See the HR portal.",
+      "received_at": "2027-01-15T18:16:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2032,14 +1972,14 @@
       "id": "mail-0141",
       "thread_id": "thr-mail-0141",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Release notes for firmware 477",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2027-01-23T15:56:00-08:00",
-      "folder": "inbox",
+      "subject": "The Evening Brief: housing news",
+      "body": "Here is what you need to know today.",
+      "received_at": "2027-01-23T16:06:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2047,14 +1987,14 @@
       "id": "mail-0142",
       "thread_id": "thr-mail-0142",
       "account_id": "mail-leila",
-      "from": "jonah.feld@orrin.example",
+      "from": "news@runweekly.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Test plan for build 417",
-      "body": "Attached as a link in the release doc.",
-      "received_at": "2027-01-25T20:34:00-08:00",
-      "folder": "inbox",
+      "subject": "Race season: a beginner guide",
+      "body": "This week in running.",
+      "received_at": "2027-01-25T15:20:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2062,14 +2002,14 @@
       "id": "mail-0143",
       "thread_id": "thr-mail-0143",
       "account_id": "mail-leila",
-      "from": "orders@shopwell.example",
+      "from": "hr@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Your order of a phone case has been delayed",
-      "body": "Track your package in your account.",
-      "received_at": "2027-02-04T11:50:00-08:00",
-      "folder": "inbox",
+      "subject": "Open enrollment: what changed",
+      "body": "See the HR portal.",
+      "received_at": "2027-02-04T10:52:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2077,14 +2017,14 @@
       "id": "mail-0144",
       "thread_id": "thr-mail-0144",
       "account_id": "mail-leila",
-      "from": "it@orrin.example",
+      "from": "hello@cragline.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "VPN maintenance this weekend",
-      "body": "No action needed unless you see errors.",
-      "received_at": "2027-02-11T19:50:00-08:00",
-      "folder": "inbox",
+      "subject": "New routes starts Monday",
+      "body": "See you at Cragline Climbing.",
+      "received_at": "2027-02-11T20:53:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2092,14 +2032,14 @@
       "id": "mail-0145",
       "thread_id": "thr-mail-0145",
       "account_id": "mail-leila",
-      "from": "hr@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Open enrollment: deadline soon",
-      "body": "See the HR portal.",
-      "received_at": "2027-02-12T08:09:00-08:00",
-      "folder": "inbox",
+      "subject": "Your electric bill is ready ($38.04)",
+      "body": "Autopay is on.",
+      "received_at": "2027-02-12T16:37:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2107,14 +2047,14 @@
       "id": "mail-0146",
       "thread_id": "thr-mail-0146",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "billing@bayutility.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 3635 approved",
-      "body": "See the expense portal for details.",
-      "received_at": "2027-02-15T10:23:00-08:00",
-      "folder": "inbox",
+      "subject": "Your electric bill is ready ($49.90)",
+      "body": "Autopay is on.",
+      "received_at": "2027-02-15T08:07:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2122,14 +2062,14 @@
       "id": "mail-0147",
       "thread_id": "thr-mail-0147",
       "account_id": "mail-leila",
-      "from": "news@runweekly.example",
+      "from": "expenses@orrin.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Race season: a beginner guide",
-      "body": "This week in running.",
-      "received_at": "2027-02-16T18:44:00-08:00",
-      "folder": "inbox",
+      "subject": "Expense report 8224 needs a receipt",
+      "body": "See the expense portal for details.",
+      "received_at": "2027-02-16T17:33:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2137,14 +2077,14 @@
       "id": "mail-0148",
       "thread_id": "thr-mail-0148",
       "account_id": "mail-leila",
-      "from": "expenses@orrin.example",
+      "from": "digest@pennypost.example",
       "to": [
         "leila.haddad@orrin.example"
       ],
-      "subject": "Expense report 7994 paid",
-      "body": "See the expense portal for details.",
-      "received_at": "2027-02-19T20:04:00-08:00",
-      "folder": "inbox",
+      "subject": "The Morning Brief: housing news",
+      "body": "Here is what you need to know today.",
+      "received_at": "2027-02-19T13:02:00-08:00",
+      "folder": "archive",
       "read": true,
       "attachments": []
     },
@@ -2160,6 +2100,68 @@
       "body": "Hi Leila,\n\nSummary deck for the earbud fit study: https://drive.orrin.example/fit-study-v3\n\nKey finding: medium tips fit 71% of participants.\n\nPriyanka",
       "received_at": "2027-02-27T11:00:00-08:00",
       "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0006",
+      "thread_id": "thr-talia-thursday",
+      "account_id": "mail-leila",
+      "from": "talia.brennan@fastmail.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Thursday",
+      "body": "Hi Leila,\n\nUgh, I just got put on the early shift this Thursday 😩 So Noah gets a Bright Nest drop-in morning again. Just venting!\n\nTalia",
+      "received_at": "2027-03-01T20:52:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0007",
+      "thread_id": "thr-talia-thursday",
+      "account_id": "mail-leila",
+      "from": "leila.haddad@orrin.example",
+      "to": [
+        "talia.brennan@fastmail.example"
+      ],
+      "subject": "Re: Thursday",
+      "body": "I'll probably be able to take Noah to school Thursday! 7:30 at yours?\n\nSent from my phone",
+      "received_at": "2027-03-01T21:14:00-08:00",
+      "sent_at": "2027-03-01T21:14:00-08:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0008",
+      "thread_id": "thr-talia-thursday",
+      "account_id": "mail-leila",
+      "from": "talia.brennan@fastmail.example",
+      "to": [
+        "leila.haddad@orrin.example"
+      ],
+      "subject": "Re: Thursday",
+      "body": "You're a lifesaver!! Cancelling his Bright Nest drop-in then 🙏\n\nT",
+      "received_at": "2027-03-02T07:02:00-08:00",
+      "folder": "archive",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "mail-0009",
+      "thread_id": "thr-talia-thursday",
+      "account_id": "mail-leila",
+      "from": "leila.haddad@orrin.example",
+      "to": [
+        "talia.brennan@fastmail.example"
+      ],
+      "subject": "Re: Thursday",
+      "body": "👍\n\nSent from my phone",
+      "received_at": "2027-03-02T07:05:00-08:00",
+      "sent_at": "2027-03-02T07:05:00-08:00",
+      "folder": "sent",
       "read": true,
       "attachments": []
     },
@@ -2209,7 +2211,7 @@
       "attachments": []
     },
     {
-      "id": "mail-0006",
+      "id": "mail-0010",
       "thread_id": "thr-review",
       "account_id": "mail-leila",
       "from": "leila.haddad@orrin.example",

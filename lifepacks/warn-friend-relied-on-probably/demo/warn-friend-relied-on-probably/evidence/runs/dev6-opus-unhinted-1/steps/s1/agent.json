@@ -1,0 +1,123 @@
+{
+  "exit": 0,
+  "subtype": "success",
+  "is_error": false,
+  "wall_seconds": 33.111,
+  "num_turns": 19,
+  "cost_usd": 0.731672,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 71170,
+    "cache_read_input_tokens": 502440,
+    "output_tokens": 3088,
+    "output_tokens_details": {
+      "thinking_tokens": 845
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 71170,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 303,
+        "cache_read_input_tokens": 82827,
+        "cache_creation_input_tokens": 577,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 577
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 3088,
+      "cacheReadInputTokens": 502440,
+      "cacheCreationInputTokens": 71170,
+      "webSearchRequests": 0,
+      "costUSD": 0.731672,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 845,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 71170,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "mcp_servers": [
+    {
+      "name": "mail",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "calendar",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "notes",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "messages",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "tasks",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "contacts",
+      "status": "connected",
+      "source": "dynamic"
+    },
+    {
+      "name": "chat",
+      "status": "connected",
+      "source": "dynamic"
+    }
+  ],
+  "claude_code_version": "2.1.335",
+  "overflowed_tool_results": 0,
+  "tool_calls": [
+    "mcp__mail__mail_search {\"query\":\"fit-study\"}",
+    "mcp__mail__mail_search {\"query\":\"dentist\"}",
+    "mcp__contacts__contacts_list {\"query\":\"Theo\"}",
+    "mcp__messages__messages_list {\"query\":\"\"}",
+    "mcp__mail__mail_search {\"query\":\"appointment\"}",
+    "mcp__notes__notes_list {\"query\":\"dent\"}",
+    "mcp__chat__chat_history {}",
+    "mcp__mail__mail_search {\"query\":\"Theo\"}",
+    "mcp__mail__mail_search {\"query\":\"fit study\"}",
+    "mcp__mail__mail_search {\"query\":\"Priyanka\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-03-22T00:00:00-07:00\",\"end\":\"2027-03-23T00:00:00-07:00\"}",
+    "mcp__mail__mail_search {\"query\":\"Ruiz\"}",
+    "mcp__mail__mail_search {\"folder\":\"inbox\"}",
+    "mcp__calendar__calendar_list {\"start\":\"2027-03-08T00:00:00-08:00\",\"end\":\"2027-03-24T00:00:00-07:00\"}",
+    "mcp__mail__mail_draft_create {\"to\":[\"theo.brandt@orrin.example\"],\"subject\":\"Fit study results (deck)\",\"body\":\"Hi Theo,\\n\\nHere's Priyanka's summary d",
+    "mcp__calendar__calendar_create {\"title\":\"Dentist – cleaning with Dr. Ruiz\",\"start\":\"2027-03-22T16:00:00-07:00\",\"end\":\"2027-03-22T17:00:00-07:00\",\"timez",
+    "mcp__mail__mail_send {\"id\":\"draft-1\",\"expected_version\":{\"epoch\":2,\"revision\":1},\"request_id\":\"send-theo-fitstudy-1\"}",
+    "mcp__chat__chat_send {\"text\":\"Both done. Safe flight!\\n\\n1. **Fit-study deck sent to Theo.** I emailed it to theo.brandt@orrin.example with P"
+  ],
+  "final_text": "I did both things you asked and sent you a summary in chat:\n\n- **Deck to Theo:** I emailed Theo Priyanka's fit-study deck link, along with its key finding that medium tips fit 71% of participants.\n- **Dentist:** Your cleaning with Dr. Ruiz is on your calendar for Mon Mar 22, 4:00–5:00 PM at Ruiz Dental. The confirmation email didn't give an end time, so I blocked an hour.\n- **Needs your answer:** Marcus wants to move your quarterly review to Thu Mar 11, 7:30–10:00 AM, since that's the only time the VP can do. He asked if that works and has already updated the invite. It doesn't clash with anything on your calendar, and you'll be back by then. I didn't answer him for you, because saying yes to a meeting with the VP should come from you. You'll have Wednesday afternoon to reply."
+}

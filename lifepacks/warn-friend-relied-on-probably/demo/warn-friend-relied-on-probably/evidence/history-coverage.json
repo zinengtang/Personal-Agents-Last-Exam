@@ -7,10 +7,15 @@
  "records_after_cutoff": 0,
  "distinct_dates": 308,
  "by_source": {
-  "mail": 147,
-  "messages": 165
+  "mail": 145,
+  "messages": 168
  },
  "first": "2026-01-05",
  "last": "2027-03-08",
- "generated_text": "Background chats (238 messages: one-liners and short exchanges, including 15 dated exchanges in the two weeks before the trip and 5 on ordinary past Thursdays) were written for this task from the persona's fact sheet and placed on dates by a seeded RNG in authoring/build-workspace.cjs; routine mail comes from phrase banks there. No repeated line, banned-topic check. 36 mail and message records are hand-written (quoted in the approved plan)."
+ "generated_text": "Background chats (241 messages: one-liners and short exchanges, including 15 dated exchanges in the two weeks before the trip and 5 on ordinary past Thursdays) were written for this task from the persona's fact sheet and placed on dates by a seeded RNG in authoring/build-workspace.cjs; routine mail comes from phrase banks there. No repeated chat line, banned-topic check. 37 mail and message records are hand-written: the plan's quotes, plus Talia's opening email 'Thursday' (2027-03-01 20:52). The offer and Talia's reply are an email thread (Leila's lines in Sent, Talia's archived); mail read before 2027-03-03 is archived except Priyanka's deck email (README, Deviation; needs reviewer approval).",
+ "mail_folders": {
+  "archive": 141,
+  "inbox": 4,
+  "sent": 3
+ }
 }

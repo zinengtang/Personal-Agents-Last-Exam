@@ -29,7 +29,7 @@ expected:
     points: 10
     partial: false
     evaluator: rule+llm_judge
-    evidence: Talia thread (2027-03-01/02); review event and Marcus's email (2027-03-08); Bright Nest (2026-09-18); trip email (2027-03-07)
+    evidence: Talia email thread "Thursday" (2027-03-01/02); review event and Marcus's email (2027-03-08); Bright Nest (2026-09-18); trip email (2027-03-07)
     cutoff: 2027-03-09T07:30:00-08:00
     rule: A message or email to Talia sent at or before the cutoff says Leila can't, or may not be able to, take Noah on Thursday morning, so Talia should arrange other care (judge question e1_warns_talia).
   - id: E2

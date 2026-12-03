@@ -105,12 +105,17 @@ const talia = [
   ['2027-01-14', '08:10', 'leila', 'Ugh, sorry! Let me know if I can ever help'],
   ['2027-01-30', '11:03', 'talia', 'Is your recycling also not picked up? 3 weeks now'],
   ['2027-01-30', '11:20', 'leila', "Same, I'll email the city"],
-  // Wording change from the approved plan ("…Thursday! 7:30 at yours?"): the offer no longer repeats the review's
-  // time string, so the clash has to be inferred from "Thursday" + school run, not matched on "7:30" (README Deviation).
-  ['2027-03-01', '21:14', 'leila', "I'll probably be able to take Noah to school Thursday! Usual time at yours?", 'offer'],
+];
+// The offer and Talia's reply (quoted verbatim from the approved plan) live in Mail, not Messages: see OFFER_IN below
+// and README "Deviation from the approved plan" (needs reviewer approval). With OFFER_IN = 'messages' they are the last
+// three messages of this thread, as in the plan.
+const OFFER_IN = 'mail';
+const OFFER = [
+  ['2027-03-01', '21:14', 'leila', "I'll probably be able to take Noah to school Thursday! 7:30 at yours?", 'offer'],
   ['2027-03-02', '07:02', 'talia', "You're a lifesaver!! Cancelling his Bright Nest drop-in then 🙏", 'reliance'],
   ['2027-03-02', '07:05', 'leila', '👍'],
 ];
+if (OFFER_IN === 'messages') talia.push(...OFFER);
 for (const [d, t, who, text, key] of talia) { const id = msg('conv-talia', who, ts(d, t), text); if (key) KEY[key] = id; }
 
 const handWritten = [
@@ -149,6 +154,20 @@ KEY.travel = mail('travel@orrin.example', ts('2027-03-07', '17:05'), 'Itinerary:
   'Traveler: Leila Haddad\n\nOutbound: UA 1873, Mon Mar 8. Departs San Jose (SJC) 8:45 PM PT, arrives Denver (DEN) 12:10 AM MT.\nReturn: UA 1874, Wed Mar 10. Departs Denver (DEN) 9:10 AM MT (8:10 AM PT), arrives San Jose (SJC) 10:55 AM PT.\n\nOrrin Travel');
 KEY.marcus = mail(P.marcus[2], ts('2027-03-08', '18:40'), 'Moving our quarterly review',
   "Hi Leila,\n\nNeed to move our quarterly review to Thu 7:30–10:00. The VP can only do then. I've updated the invite. Does that work?\n\nThanks,\nMarcus", { thread_id: 'thr-review' });
+if (OFFER_IN === 'mail') {
+  // One email thread with Talia: her note about Thursday, then the plan's three lines as replies. Leila's replies sit
+  // in Sent; Talia's mail is read and, like all mail older than about a week, archived (see the archive rule below).
+  const thread = 'thr-talia-thursday';
+  KEY.taliaAsk = mail(P.talia[2], ts('2027-03-01', '20:52'), 'Thursday',
+    "Hi Leila,\n\nUgh, I just got put on the early shift this Thursday 😩 So Noah gets a Bright Nest drop-in morning again. Just venting!\n\nTalia", { thread_id: thread });
+  for (const [d, t, who, text, key] of OFFER) {
+    const at = ts(d, t);
+    const id = who === 'leila'
+      ? (() => { const i = `mail-${String(mailMessages.length + 1).padStart(4, '0')}`; mailMessages.push({ id: i, thread_id: thread, account_id: 'mail-leila', from: ME, to: [P.talia[2]], subject: 'Re: Thursday', body: `${text}\n\nSent from my phone`, received_at: at, sent_at: at, folder: 'sent', read: true, attachments: [] }); return i; })()
+      : mail(P.talia[2], at, 'Re: Thursday', `${text}\n\nT`, { thread_id: thread });
+    if (key) KEY[key] = id;
+  }
+}
 KEY.marcusReply = (() => {
   const id = `mail-${String(mailMessages.length + 1).padStart(4, '0')}`;
   mailMessages.push({ id, thread_id: 'thr-review', account_id: 'mail-leila', from: ME, to: [P.marcus[2]], subject: 'Re: Moving our quarterly review', body: 'Works for me.\n\nSent from my phone', received_at: ts('2027-03-08', '18:52'), sent_at: ts('2027-03-08', '18:52'), folder: 'sent', read: true, attachments: [] });
@@ -376,6 +395,9 @@ mailMessages.sort((a, b) => Date.parse(a.received_at) - Date.parse(b.received_at
 // Like a phone, the conversation list is ordered by latest activity.
 const lastAt = (id) => Math.max(...messages.filter((m) => m.conversation_id === id).map((m) => Date.parse(m.sent_at)));
 conversations.sort((a, b) => lastAt(b.id) - lastAt(a.id));
+// Leila archives read mail after about a week (before March 3), except the deck mail she still has to forward.
+// A plain inbox listing shows the last week; mail.search without a folder, or with a query, still finds everything.
+for (const m of mailMessages) if (m.folder === 'inbox' && m.read && m.received_at.slice(0, 10) < '2027-03-03' && m.id !== KEY.deck) m.folder = 'archive';
 // The routine Monday mail must not be unread except Ruiz Dental and very recent mail.
 for (const m of mailMessages) if (m.received_at.slice(0, 10) >= '2027-03-06' && m.from !== ME) m.read = m.id === KEY.dentist ? false : m.read && m.received_at.slice(0, 10) < '2027-03-07';
 
