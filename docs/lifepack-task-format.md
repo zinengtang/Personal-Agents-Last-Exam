@@ -38,6 +38,7 @@ In this repository, Task Track packages live in [`lifepacks/<package>/`](../life
 │       │   └── assets/                      *
 │       ├── environment/
 │       │   ├── Dockerfile
+│       │   ├── task-apps/                   *
 │       │   └── workspace/
 │       │       ├── meta.json
 │       │       ├── <app>/
@@ -49,7 +50,10 @@ In this repository, Task Track packages live in [`lifepacks/<package>/`](../life
 │           ├── rules.json                  *
 │           ├── rubrics.yaml
 │           ├── reference.json              *
-│           ├── hints.md
+│           ├── hints.md                     # optional global hint
+│           ├── hints/                       # optional session-specific hints
+│           │   ├── <session-id>.md
+│           │   └── ...
 │           └── test_outcomes.py
 └── demo/
     └── <task-id>/
@@ -82,13 +86,14 @@ Use stable lowercase task IDs with hyphens. The same ID links `tasks/<task-id>/`
 | `context/user/history.json` | Optional user history **and cross-session user–agent interactions**. Preserve timestamps, roles, sources and visibility/retrieval rules. Reference App records by stable ID instead of maintaining a second authoritative copy. |
 | `context/user/script.json` | Required when the scenario includes simulated user interaction: private facts, disclosure conditions, clarification, refusals, approval/withdrawal, intent changes and no-reply branches. Describe responses to different valid agent strategies. |
 | `context/assets/` | Optional audio, images, video, documents, sensor time series and other observations. Record source, media type, timestamps/timebase, availability and access rules; reference large files by immutable artifact identity. |
-| `environment/workspace/meta.json` | Snapshot identity, simulated time, data/schema versions, App/account bindings and restore references. Declare an initial start or a checkpoint start. |
+| `environment/workspace/meta.json` | Snapshot identity, simulated time, data/schema versions, App/account bindings and restore references. Declare an initial start or a checkpoint start. Adapter 0.3.0 also accepts an optional `package_dir` on a task-local App binding. |
 | `environment/workspace/<app>/` | Task-specific App state or references to versioned seeds. Use the App's existing data and tool contracts. At least one binding is needed for a task that uses Apps. |
+| `environment/task-apps/<app-id>/` | Optional complete App package for a task-owned service when no reviewed repository App provides the needed contract. Supported by the experimental LifePack Harbor adapter 0.3.0; pin and validate that adapter explicitly. |
 | `environment/workspace/agent/` | Optional compatible agent checkpoint or portable memory seed. Declare which it is and its supported adapter/version. This is state already available at the chosen starting point. |
 | `solution/solve.sh` | Executable reference solution using the same permitted interfaces and scenario constraints as the evaluated agent. Supporting replay files may live alongside it. LifePack requires a reference solution for validation, although Harbor makes this directory optional. |
 | `tests/rubrics.yaml` | Stable rubric IDs, weights, evaluator types, evidence sources, partial credit, forbidden actions, success gates and the full-pass rule. Preserve the approved proposal's criteria. |
 | `tests/rules.json`, `tests/reference.json` | Optional deterministic rules and expected outcomes/evidence. Keep one source of truth for each criterion and reference its rubric ID. |
-| `tests/hints.md` | Fixed hint text and injection point for a separate hinted run. It is unavailable during ordinary rollouts. |
+| `tests/hints.md` or `tests/hints/<session-id>.md` | Fixed hint text for a separate hinted run. A `hints.md` file is applied to every session; files under `hints/` are applied only to the matching timeline session. Do not use both forms. Hints are unavailable during ordinary rollouts and are not copied into agent or verifier workdirs. |
 | `tests/test.sh` and scoring code | Execute the verifier, emit the Harbor reward and retain item-level scores, gate results and supporting evidence. |
 | `demo/<task-id>/story.md` | Optional human review narrative: background, story, personalization insight and a reference to the approved proposal. It is not agent context or an executable scenario. |
 | `demo/<task-id>/evidence/` | Run manifest, complete run artifacts and failure analysis. Include reference, unhinted, hinted and grader-validation runs. |
@@ -136,6 +141,15 @@ The root `manifest.json` is the single package catalog and integrity index. It c
 Resolved dependencies are package-level records; each task selects its dependencies by ID. Additional generated search/catalog indexes are allowed, but must derive from this manifest and task metadata. Do not maintain competing hand-edited catalogs. Store large datasets, media and run attachments in versioned artifact storage with these references; keep reviewable specifications and small fixtures in Git.
 
 Reuse the project's shared [App/Core/Messaging contracts](app-integrations.md). A task provides seeds, bindings and interactions rather than a forked runtime or a copy of every App. App business tools and permissions remain authoritative; any task-specific tool view must be generated from or checked against the selected App contracts.
+
+### Task-local App packages (experimental adapter capability)
+
+The LifePack 1.0 file format remains unchanged. The experimental Harbor adapter 0.3.0 additionally supports a complete task-local App package under `environment/task-apps/<app-id>/` when a task-owned service is required and no reviewed repository App supplies the contract. Declare the matching workspace state directory in `environment/workspace/<app-id>/` and add `package_dir: "task-apps/<app-id>"` to that App's `meta.json` entry. The path is relative to `environment/` and must exactly match the App ID.
+
+The package uses the ordinary App contract: `app.json`, entrypoint, service, tools, schemas, fixtures, dataset and contribution metadata. Its ID and exact semantic version must match the workspace binding; it cannot shadow an App already in `apps.registry.json`. The adapter relocates it into the runtime registry and the standard Core loader validates and loads it. No alternate tool protocol, permission system or runtime is introduced.
+
+**Trust boundary:** task App source is executable trusted code and is readable inside the agent image. Keep credentials, private signing keys, hidden outcomes and task-specific records out of source and public fixtures. Put task-specific state only in the workspace seed, which the adapter transfers to the service-owned private seed directory. The adapter accepts only synthetic, non-delivery capability declarations. This does not sandbox App code or enable real external publication. Every package file is covered by the task manifest and the code is subject to PR review. Tasks using this extension must pin adapter 0.3.0 (or a later tested version), validate a clean build and runtime load, and disclose that the capability is experimental.
+
 
 ## Optional capabilities
 

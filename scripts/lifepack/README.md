@@ -13,6 +13,7 @@ run records  -->  demo/<task-id>/evidence/ in the package
 ```
 
 **Status: experimental adapter 0.2.2.** This is a runnable format example, not an accepted benchmark task or a project-wide evaluation protocol. It does not accept or complete Task proposal #177. The earlier 0.2 adapter was tried on one task ([`examples/lifepacks/offer-start-date`](../../examples/lifepacks/offer-start-date/README.md)) with Harbor 0.27.0: the reference solution, a do-nothing agent, the isolation probe, and Gemini CLI with `gemini-4-carbon`. The field names below are versioned, adapter-specific choices; LifePack 1.0 does not prescribe them. Unsupported capabilities continue to fail explicitly.
+**Status: experimental adapter 0.3.0.** This is a runnable format example, not an accepted benchmark task or a project-wide evaluation protocol. It does not accept or complete Task proposal #177. The earlier 0.2 adapter was tried on one task ([`examples/lifepacks/offer-start-date`](../../examples/lifepacks/offer-start-date/README.md)) with Harbor 0.27.0: the reference solution, a do-nothing agent, the isolation probe, and Gemini CLI with `gemini-4-carbon`. The field names below are versioned, adapter-specific choices; LifePack 1.0 does not prescribe them. Unsupported capabilities continue to fail explicitly.
 
 ## Commands
 
@@ -40,6 +41,8 @@ node scripts/lifepack/manifest.cjs <package> [--check]
 
 `local-run.cjs` follows Harbor's order (image build step, then for each step: copy `workdir/`, run `setup.sh`, run the agent, take the snapshot, run the verifier) with plain processes under one account. It checks the task files. It is not evidence of a Harbor run and it has no isolation.
 
+`--hinted` adds a hint to each session's system instructions. Use `tests/hints/<session-id>.md` for session-specific hints; only the matching session receives that file. The older `tests/hints.md` remains supported as a global hint for every session. Do not provide both forms in one task. Hint files are included in package integrity checks but are never copied into the agent or verifier workdir.
+
 ## Reproducible inputs
 
 Before writing or replacing an output directory, the builder checks the package's complete file index and the content snapshots of the adapter, Core and Apps. Each dependency records an exact source commit and a SHA-256 snapshot covering the actual copied inputs. A different checkout is allowed only when those bytes and executable bits still match. A mismatch stops the build; `--force` does not bypass verification.
@@ -58,11 +61,12 @@ After a deliberate source update, review the dependency changes, record their re
 | `context/permissions.yaml` | `system_instructions`, the text every session starts with. The `apps` list is checked against the workspace. |
 | `context/user/script.json` | Opening messages of later sessions and the reply rules. |
 | `context/user/persona.json` | The user's name, for the "… writes:" line. |
-| `environment/` | Copied, except `workspace/`. The `Dockerfile` must install Node.js and `sudo`, copy `pale/` and `pale-task/`, and run `install.sh`. |
+| `environment/` | Copied except `workspace/` and `task-apps/`. The `Dockerfile` must install Node.js and `sudo`, copy `pale/` and `pale-task/`, and run `install.sh`. Task App packages are relocated under `pale/task-apps/`. |
 | `environment/workspace/meta.json` | The list of Apps and the starting time. |
 | `environment/workspace/<app>/` | `seed.json`, `binding.json`, `policies.json`, and for file contents `catalog.json`, `dataset.json` and `assets/`. Packed into one `env.load_seed` payload per App. |
+| `environment/task-apps/<app-id>/` | Optional complete task-scoped App package. The adapter copies it into the runtime registry after checking its identity, version, synthetic-only capabilities and confined package paths. The standard Core loader then validates its tools, schemas, fixtures and dependencies. |
 | `solution/` | Copied into every step. `solve.sh` is called with the session ID. |
-| `tests/` | Copied, except `hints.md`. `rubrics.yaml` is converted to `rubrics.json`, because the image has no YAML reader. |
+| `tests/` | Copied, except `hints.md`, `hints/` and `rubrics.yaml`. `rubrics.yaml` is converted to `rubrics.json`, because the image has no YAML reader. |
 
 `context/user/goals.json`, the rest of `permissions.yaml` and `demo/` are not read. They describe the task for people and for a later user simulator.
 
@@ -76,6 +80,24 @@ Settings the adapter adds to `task.toml`:
 | `[agent] user` | `"agent"` | The agent does not run as root. |
 | `[verifier] environment_mode` | `"separate"` | The tests and the rubric never enter the agent's container. |
 | `[[verifier.collect]]` and `artifacts` | snapshot command, run as root | Hands the state after each session to the verifier. |
+
+## Task-scoped App packages (adapter 0.3.0)
+
+A task may include a complete App package under `environment/task-apps/<app-id>/` when no reviewed repository App provides the required service. Add the matching workspace state directory under `environment/workspace/<app-id>/` and declare the App in `environment/workspace/meta.json`:
+
+```json
+{
+  "app_id": "release-workspace",
+  "version": "1.0.0",
+  "account_id": "release-workspace-imani",
+  "dir": "release-workspace",
+  "package_dir": "task-apps/release-workspace"
+}
+```
+
+`package_dir` is relative to the task's `environment/` directory and must be exactly `task-apps/<app-id>`. The package must contain a standard App `app.json`, `README.md`, `LICENSE`, entrypoint, service, tools, schemas, fixtures, dataset and contribution metadata. Its App ID and semantic version must match `meta.json`; it cannot shadow an App already present in `apps.registry.json`. The adapter copies the package into `environment/pale/task-apps/<app-id>` and appends it to the build's `apps.registry.json`. It does not add a second runtime, tool protocol or permission system: the ordinary Core registry loader validates the package and loads its plugin.
+
+**Trust and data boundary:** task App code is executable trusted code, not a sandbox. It is readable inside the agent image, like other App source. Keep credentials, signing keys, hidden outcomes and task-specific records out of the package source and public App fixtures. Put task-specific state only in the workspace seed, which the adapter moves to the service-owned private seed directory. Declare only synthetic, non-delivery capabilities; no real external service or publication is enabled by this feature. The task package manifest hashes every App file, and the code is subject to the same PR review as the task.
 
 ### `context/timeline.yaml` (`pale.timeline/0.1`)
 

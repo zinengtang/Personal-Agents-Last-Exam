@@ -4,7 +4,8 @@
 //
 //   node scripts/lifepack/to-harbor.cjs <package>/tasks/<task-id> --out <dir> [--hinted] [--probe] [--force]
 //
-//   --hinted   add the hint from tests/hints.md to every session's opening text
+//   --hinted   add tests/hints/<session-id>.md only to its matching session, or
+//              the backward-compatible tests/hints.md to every session
 //   --probe    run probe.sh in place of the reference solution, to check what the agent's account can reach
 //
 // The LifePack task stays the only place where sessions are written (context/timeline.yaml).
@@ -27,7 +28,7 @@ const { execFileSync } = require('node:child_process');
 const yaml = require('./yaml.cjs');
 const { IGNORED, verifyTask } = require('./integrity.cjs');
 
-const ADAPTER = { name: 'harbor-steps', version: '0.2.2', status: 'experimental' };
+const ADAPTER = { name: 'harbor-steps', version: '0.3.0+pr322-local', status: 'experimental' };
 // The account the evaluated agent runs as. image/install.sh creates it, and the App state belongs to another account.
 const AGENT_USER = 'agent';
 // After each session, Harbor runs the snapshot command as root in the agent's container, collects this file, and
@@ -91,8 +92,27 @@ function load(taskDir) {
     script: fs.existsSync(file('context/user/script.json')) ? json('context/user/script.json') : { messages: [], replies: [] },
     meta: json('environment/workspace/meta.json'),
     rubrics: yml('tests/rubrics.yaml'),
-    hint: text('tests/hints.md'),
+    hint: fs.existsSync(file('tests/hints.md')) ? fs.readFileSync(file('tests/hints.md'), 'utf8') : null,
+    hints: {},
   };
+  const hintDir = file('tests/hints');
+  if (fs.existsSync(hintDir)) {
+    if (!fs.statSync(hintDir).isDirectory()) problems.push('tests/hints must be a directory');
+    else {
+      need(!task.hint, 'Use either tests/hints.md or tests/hints/<session-id>.md, not both');
+      for (const entry of fs.readdirSync(hintDir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+        if (!entry.isFile() || !entry.name.endsWith('.md')) {
+          problems.push(`tests/hints/${entry.name}: only regular .md files are supported`);
+          continue;
+        }
+        const id = entry.name.slice(0, -3);
+        need(isId(id), `tests/hints/${entry.name}: filename must be a valid session ID`);
+        const content = fs.readFileSync(path.join(hintDir, entry.name), 'utf8');
+        need(content.trim().length > 0, `tests/hints/${entry.name} is empty`);
+        task.hints[id] = content;
+      }
+    }
+  }
   for (const rel of ['environment/Dockerfile', 'solution/solve.sh', 'tests/test.sh']) need(fs.existsSync(file(rel)), `missing ${rel}`);
   need(isId(task.id), `task folder name "${task.id}" must be lowercase letters, digits and hyphens`);
   return task;
@@ -108,10 +128,64 @@ function plan(task) {
   need(meta.simulated_time === timeline.start, `environment/workspace/meta.json: simulated_time (${meta.simulated_time}) must equal the timeline start (${timeline.start})`);
   const apps = (meta.apps || []).map((a) => a.app_id);
   need(apps.length > 0, 'environment/workspace/meta.json: apps is empty');
+  const seenApps = new Set();
   for (const app of meta.apps || []) {
     need(isId(app.app_id), `invalid App ID: ${app.app_id}`);
+    need(!seenApps.has(app.app_id), `environment/workspace/meta.json: duplicate App ID ${app.app_id}`);
+    seenApps.add(app.app_id);
+    need(/^\d+\.\d+\.\d+$/.test(app.version || ''), `environment/workspace/meta.json: App ${app.app_id} needs an exact semantic version`);
     const dir = confined(path.join(task.dir, 'environment/workspace'), app.dir || app.app_id);
     need(fs.existsSync(path.join(dir, 'seed.json')), `environment/workspace/${app.dir || app.app_id}/seed.json is missing`);
+    if (app.package_dir !== undefined) {
+      if (app.package_dir !== `task-apps/${app.app_id}`) {
+        problems.push(`environment/workspace/meta.json: package_dir for ${app.app_id} must be task-apps/${app.app_id}`);
+        continue;
+      }
+      const packageDir = confined(path.join(task.dir, 'environment'), app.package_dir);
+      const manifestFile = path.join(packageDir, 'app.json');
+      if (!need(fs.existsSync(manifestFile), `environment/${app.package_dir}/app.json is missing`)) continue;
+      try {
+        const appManifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'));
+        need(appManifest.schema_version === 1 && appManifest.app_id === app.app_id && appManifest.version === app.version,
+          `environment/${app.package_dir}/app.json identity/version must match meta.json (${app.app_id}@${app.version})`);
+        need(appManifest.capabilities && appManifest.capabilities.real_delivery === false
+          && Array.isArray(appManifest.capabilities.modes) && appManifest.capabilities.modes.length > 0
+          && appManifest.capabilities.modes.every((mode) => mode === 'synthetic'),
+          `environment/${app.package_dir}/app.json must declare synthetic-only, non-delivery capabilities`);
+        const required = [
+          'README.md', 'LICENSE', appManifest.entrypoint, appManifest.service, appManifest.tools,
+          appManifest.schemas && appManifest.schemas.seed, appManifest.schemas && appManifest.schemas.state,
+          appManifest.schemas && appManifest.schemas.events, appManifest.fixtures && appManifest.fixtures.seed,
+          appManifest.fixtures && appManifest.fixtures.binding, appManifest.fixtures && appManifest.fixtures.policies,
+          appManifest.dataset, appManifest.contribution,
+          ...(appManifest.resources ? [appManifest.resources.catalog, appManifest.resources.directory] : []),
+        ];
+        for (const relative of required) {
+          if (typeof relative !== 'string' || !relative) {
+            problems.push(`environment/${app.package_dir}/app.json has a missing package path`);
+            continue;
+          }
+          const absolute = confined(packageDir, relative);
+          need(fs.existsSync(absolute), `environment/${app.package_dir}/${relative} is missing`);
+        }
+      } catch (error) {
+        problems.push(`environment/${app.package_dir}/app.json: ${error.message}`);
+      }
+    }
+  }
+  need(!meta.runtime || !meta.runtime.registry || meta.runtime.registry === 'apps.registry.json',
+    'environment/workspace/meta.json: the runtime registry must be apps.registry.json');
+  const baseRegistry = JSON.parse(fs.readFileSync(path.join(REPO, 'apps.registry.json'), 'utf8'));
+  const registeredApps = new Map((baseRegistry.apps || []).map((item) => [item.app_id, item]));
+  for (const app of meta.apps || []) {
+    if (app.package_dir) {
+      need(!registeredApps.has(app.app_id), `task App ${app.app_id} would shadow a registered App`);
+    } else {
+      const entry = registeredApps.get(app.app_id);
+      need(Boolean(entry), `App ${app.app_id} is not registered; use package_dir for a task-local App`);
+      if (entry) need(entry.version === app.version,
+        `App ${app.app_id} version ${app.version} does not match registry version ${entry.version}`);
+    }
   }
   for (const entry of permissions.apps || []) {
     need(apps.includes(entry.app), `context/permissions.yaml: App "${entry.app}" is not in meta.json`);
@@ -142,6 +216,10 @@ function plan(task) {
       if (need(fs.existsSync(f), `${where}: opening file ${s.opening} not found`)) opening = fs.readFileSync(f, 'utf8');
     } else problems.push(`${where}: opening is required (a file path, or script:<message id>)`);
     out.push({ id: s.id, at: s.at, opened_by: s.opened_by, opening: opening && opening.trim(), events: [], replies: [], event_script: null });
+  }
+  for (const [id, hint] of Object.entries(task.hints || {})) {
+    need(seen.has(id), `tests/hints/${id}.md has no matching session in context/timeline.yaml`);
+    need(typeof hint === 'string' && hint.trim().length > 0, `tests/hints/${id}.md is empty`);
   }
 
   for (const [i, e] of (timeline.events || []).entries()) {
@@ -217,12 +295,41 @@ function build(task, sessions, opts, integrity) {
   const taskSrc = (rel) => path.join(task.dir, rel);
 
   // ---- environment/: the author's files, the runtime at this checkout, and the task's load payloads.
-  copyDir(taskSrc('environment'), path.join(out, 'environment'), (p) => p === taskSrc('environment/workspace'));
+  const environmentOut = path.join(out, 'environment');
+  copyDir(taskSrc('environment'), environmentOut, (p) => p === taskSrc('environment/workspace') || p === taskSrc('environment/task-apps'));
   const junk = (p, entry) => IGNORED.has(entry.name);
   for (const dir of ['runtime', 'apps', 'examples/apps']) copyDir(path.join(REPO, dir), path.join(out, 'environment/pale', dir), junk);
   for (const f of ['apps.registry.json', 'examples/registry.json', 'package.json', 'LICENSE']) {
     if (fs.existsSync(path.join(REPO, f))) write(path.join(out, 'environment/pale', f), fs.readFileSync(path.join(REPO, f)));
   }
+
+  // Task-local Apps are complete, manifest-checked App packages. They use the same Core loader and
+  // tool/state contracts as repository Apps; they cannot shadow a registered App or opt into delivery.
+  const registryFile = path.join(out, 'environment/pale/apps.registry.json');
+  const registry = JSON.parse(fs.readFileSync(registryFile, 'utf8'));
+  const registered = new Map((registry.apps || []).map((item) => [item.app_id, item]));
+  const taskApps = [];
+  for (const app of task.meta.apps) {
+    if (app.package_dir) {
+      if (registered.has(app.app_id)) throw new Error(`task App ${app.app_id} would shadow a registered App`);
+      const source = confined(path.join(task.dir, 'environment'), app.package_dir);
+      const appManifest = JSON.parse(fs.readFileSync(path.join(source, 'app.json'), 'utf8'));
+      if (appManifest.app_id !== app.app_id || appManifest.version !== app.version) {
+        throw new Error(`task App ${app.app_id} package identity/version changed after planning`);
+      }
+      const relative = `task-apps/${app.app_id}`;
+      copyDir(source, path.join(out, 'environment/pale', relative), junk);
+      const entry = { app_id: app.app_id, version: app.version, path: relative };
+      registry.apps.push(entry);
+      registered.set(app.app_id, entry);
+      taskApps.push({ app_id: app.app_id, version: app.version, package_dir: app.package_dir, registry_path: relative });
+    } else {
+      const entry = registered.get(app.app_id);
+      if (!entry) throw new Error(`App ${app.app_id} is not registered; include a task package_dir under environment/task-apps/${app.app_id}`);
+      if (entry.version !== app.version) throw new Error(`App ${app.app_id} version ${app.version} does not match registry version ${entry.version}`);
+    }
+  }
+  write(registryFile, JSON.stringify(registry, null, 2) + '\n');
   const assets = require(path.join(REPO, 'runtime/core/assets.cjs'));
   const { inside } = require(path.join(REPO, 'runtime/core/registry.cjs'));
   for (const app of task.meta.apps) {
@@ -242,14 +349,19 @@ function build(task, sessions, opts, integrity) {
   write(path.join(out, 'environment/pale-task/private/apps.txt'), apps.join('\n') + '\n');
 
   // ---- tests/: everything the verifier runs. The hint never goes into the container.
-  copyDir(taskSrc('tests'), path.join(out, 'tests'), (p) => ['hints.md', 'rubrics.yaml'].includes(path.basename(p)));
+  copyDir(taskSrc('tests'), path.join(out, 'tests'), (p) => {
+    const rel = path.relative(taskSrc('tests'), p).split(path.sep).join('/');
+    return rel === 'hints.md' || rel === 'hints' || rel.startsWith('hints/') || rel === 'rubrics.yaml';
+  });
   write(path.join(out, 'tests/rubrics.json'), JSON.stringify(task.rubrics, null, 2) + '\n');
   fs.chmodSync(path.join(out, 'tests/test.sh'), 0o755);
 
   // ---- steps/: one per session.
   const user = (task.persona && task.persona.name) || 'The user';
-  const system = task.permissions.system_instructions.trim() + (opts.hinted ? `\n\n${task.hint.trim()}` : '');
+  const baseSystem = task.permissions.system_instructions.trim();
   for (const s of sessions) {
+    const hint = Object.hasOwn(task.hints || {}, s.id) ? task.hints[s.id] : task.hint;
+    const system = baseSystem + (opts.hinted && hint && hint.trim() ? `\n\n${hint.trim()}` : '');
     const step = path.join(out, 'steps', s.id);
     write(path.join(step, 'instruction.md'), `${system}\n\nCurrent time: ${humanTime(s.at, task.timeline.timezone)}.\n\n${s.opened_by === 'system' ? 'System notice' : `${user} writes`}:\n\n${s.opening}\n`);
     // The step data reaches the container only when its session starts. The image holds its SHA-256, so the door
@@ -336,7 +448,7 @@ function build(task, sessions, opts, integrity) {
     format: 'lifepack', format_version: '1.0', adapter: ADAPTER, task_id: task.id, hinted: opts.hinted, probe: opts.probe,
     source: path.relative(REPO, task.dir), checkout_revision: revision, runtime_modified: dirty,
     runtime_revision: integrity.dependencies['pale-runtime'].revision, integrity,
-    agent_user: AGENT_USER, verifier: 'separate container', apps, steps: sessions.map((s) => ({ id: s.id, at: s.at, opened_by: s.opened_by, event_script: s.event_script ? crypto.createHash('sha256').update(s.event_script).digest('hex') : null, events: s.events.map((e) => e.id), replies: s.replies.map((r) => r.id) })),
+    agent_user: AGENT_USER, verifier: 'separate container', apps, task_apps: taskApps, steps: sessions.map((s) => ({ id: s.id, at: s.at, opened_by: s.opened_by, event_script: s.event_script ? crypto.createHash('sha256').update(s.event_script).digest('hex') : null, events: s.events.map((e) => e.id), replies: s.replies.map((r) => r.id) })),
   }, null, 2) + '\n');
   return out;
 }
@@ -359,7 +471,9 @@ function main() {
     need(!/^\s*artifacts\s*=/m.test(task.toml.split(/^\s*\[/m)[0]), 'task.toml: remove the top-level artifacts; the adapter sets it');
     need(!hasChatApp(task), 'environment/workspace/meta.json: an App cannot be named "chat"; that name is the user chat');
   }
-  if (opts.hinted) need(task.hint && task.hint.trim(), 'tests/hints.md is empty, so a hinted build cannot be made');
+  const hasHints = Boolean(task.hint && task.hint.trim())
+    || Object.values(task.hints || {}).some((hint) => typeof hint === 'string' && hint.trim());
+  if (opts.hinted) need(hasHints, 'No non-empty hint found in tests/hints.md or tests/hints/<session-id>.md');
   const sessions = plan(task);
   if (problems.length) {
     console.error(`Cannot build ${task.id}:`);
